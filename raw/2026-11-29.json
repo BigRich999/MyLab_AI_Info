@@ -20,6 +20,15 @@
    "rssOldest": "2026-11-28T04:38:51+09:00",
    "rssNewest": "2026-11-28T16:31:38+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-11-29T03:58:14+09:00",
+   "rssUpdated": "2026-11-29T03:34:17+09:00",
+   "entries": 16,
+   "added": 16,
+   "rssOldest": "2026-11-28T14:33:23+09:00",
+   "rssNewest": "2026-11-29T03:34:17+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -286,13 +295,205 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 37994,
+   "title": "ShellBench - 실제 에이전트 사용 패턴으로 만든 업무형 에이전트 벤치마크",
+   "url": "https://news.hada.io/topic?id=37994",
+   "publishedAt": "2026-11-28T17:12:27+09:00",
+   "author": "tedkim",
+   "originalUrl": null,
+   "content": "- OpenClaw 재단이 Parsewave, Hugging Face, Red Hat, UC Berkeley 등과 함께 공개한 에이전트 벤치마크 \n- 기존 벤치마크가 질문 답변, 수학 문제, 테스트 통과 코드처럼 잘 정리된 문제에 치우쳐 있어, 실제 요청처럼 어수선한 업무를 평가하려는 목적\n- 익명화된 실제 에이전트 상호작용 1,000만 건 이상에서 뽑은 패턴으로 과제 100개 구성 \n- 요청문은 짧고(중간값 43단어) 작업 폴더는 큼(중간값 188개 파일, 메일·캘린더·스프레드시트·채팅 로그·영수증·PDF 등)\n- 오래된 기록, 비슷해 보이는 계정, 서로 충돌하는 정보, 악성 지시 같은 함\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 37995,
+   "title": "Show HN: DragDropMath - 직접 조작하며 감각으로 배우는 수학",
+   "url": "https://news.hada.io/topic?id=37995",
+   "publishedAt": "2026-11-28T17:31:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- DragDropMath 는 방정식의 일부를 드래그해 재배열하며 대수를 학습하는 도구임\n- 드래그한 부분은 수학적으로 허용되는 방식 으로만 이동할 수 있음\n- 방정식을 재배열해 주어진 목표와 일치시키는 방식 으로 진행함\n- 첫 번째 장인 항 재배열 에서는 항을 어떤 순서로든 더할 수 있고, 일반적인 수는 계산할 수 있다는 내용을 다룸\n- Mind's eye 점수는 Easy, Medium, Hard 난이도별로 구분됨\n 방정식을 직접 조작하는 학습\n- 방정식의 어느 부분이든 드래그 할 수 있으며, 이동은 수학적으로 허용되는 방식으로 제한됨\n- 식을 재배열해 목표와 일치시키는 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 37996,
+   "title": "Tabernetes: 브라우저 탭을 노드로 사용하는 Kubernetes 클러스터",
+   "url": "https://news.hada.io/topic?id=37996",
+   "publishedAt": "2026-11-28T19:31:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Tabernetes 는 브라우저 탭을 Kubernetes 노드로 등록하고, 탭 안에서 부팅한 Linux 커널로 스케줄러가 배정한 파드의 프로그램을 실행함\n- 클러스터 참여 시 약 5MB 를 다운로드하며, 탭을 닫을 때까지 코어 하나에서 작은 Linux 게스트를 실행함\n- 탭을 닫으면 클러스터에서 해당 노드가 제거됨. Deployment 등이 관리하는 파드 는 실행 가능한 다른 노드에 다시 생성됨\n- 탭은 CPU와 메모리를 제공 하고, 그 안에서 WebAssembly로 컴파일한 Unkernel 이 프로그램을 실행함. 파드의 파일과 네트워크는 클러스터 서버에 남음\n- 파드 명세에 runtimeCl \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 37998,
+   "title": "낙관적 업데이트가 신뢰를 갉아먹는 이유",
+   "url": "https://news.hada.io/topic?id=37998",
+   "publishedAt": "2026-11-28T20:01:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 실제 작업이 성공하기 전에 UI에 성공으로 표시하는 낙관적 업데이트 는 사용자의 신뢰를 갉아먹음\n- 사용자가 켠 스위치가 나중에 돌아왔을 때 꺼져 있다면, 요청대로 동작하지 않는 고장 난 소프트웨어 를 경험하게 됨\n- 좋아요 를 서버 확인 전에 완료로 표시하면, 서버가 받기 전에 탭을 닫았을 때 좋아요가 사라지고 사용자에게도 알려지지 않을 수 있음\n- Instant intent 는 확인된 사실만 보여주는 방식으로, 서버 확인 전에는 게시물을 회색으로 표시하는 등 요청과 완료를 구분함\n- 스위치 데모는 클릭 즉시 눌림 상태 를 보여주되 완료로 표\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 37999,
+   "title": "도널드 커누스, 책 오류 제보 검토 일시 중단",
+   "url": "https://news.hada.io/topic?id=37999",
+   "publishedAt": "2026-11-28T20:34:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 《컴퓨터 프로그래밍의 예술》 저자 도널드 커누스(Donald Knuth) 는 50년 넘게 독자가 제보한 오류를 다음 인쇄에 반영해 왔으나, 제보가 읽을 수 있는 속도보다 빠르게 쌓이자 새 제보 검토를 잠정 중단함\n- LLM의 확산 으로 독자들의 생산성이 크게 높아져 제보가 급증했으며, 최근 제보를 무작위로 살펴본 결과 대다수가 중복 제보 였음\n- 책의 정확성에 직접 책임 을 지기 위해 모든 제보를 꼼꼼하게 검증한다는 원칙을 유지하지만, 이를 처리할 시간이 부족함\n- 2026년 11월 25일 이후 제출된 제보 는 해당 책의 알려진 오류 목록을 갱신해 게\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38000,
+   "title": "9/UX: Macintosh에서 영감을 받은 9front용 데스크톱",
+   "url": "https://news.hada.io/topic?id=38000",
+   "publishedAt": "2026-11-28T20:37:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 9/UX 는 클래식 Mac과 A/UX의 공간형 데스크톱, 전역 메뉴 막대, 일관된 컨트롤과 대화상자를 9front에 구현하는 프로젝트임\n- 9P 파일 인터페이스 로 애플리케이션의 UI 상태와 명령을 노출해, 파일에 쓰는 방식으로 입력란을 바꾸거나 버튼을 누를 수 있음\n- Macintosh 에뮬레이터나 A/UX 재구현이 아니며, acme, sam, rc, 중첩 rio 등 기존 rio 프로그램이 9/UX 앱과 함께 수정 없이 동작함\n- 브라우저 데모 에서 실제 rio 포크, Desktop, libux 샘플 앱을 실행할 수 있으며, GUI 테스트는 마우스/키보드 입력과 9P 파일 조작을 함께 검증함\n- MI \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38001,
+   "title": "Show GN: 눈떠보니 건물주 – Expo로 1인 개발한 건물 운영 시뮬레이션 게임 (유료, iOS·Android)",
+   "url": "https://news.hada.io/topic?id=38001",
+   "publishedAt": "2026-11-28T21:06:40+09:00",
+   "author": "boazhwang",
+   "originalUrl": null,
+   "content": "혼자 만든 모바일 게임입니다. 작은 2층 건물의 주인이 되어 한 달씩 건물을 운영하고, 세입자를 들이고 사건을 처리하며 더 큰 건물로 갈아탑니다.\n- 4,500원 유료 앱이라 체험하려면 구매가 필요합니다. 광고·인앱 결제·계정 가입은 없습니다.\n- 사건 300개 이상, 미니게임 120종. 서버 없이 기기 안에 저장하며 인터넷 연결 없이도 플레이할 수 있습니다.\n- Expo SDK 54 + React Native 0.81. 게임 로직은 순수 함수 엔진으로 두고 시드 RNG 상태를 세이브에 넣어, 같은 엔진을 node에서 봇으로 돌려 밸런스를 맞췄습니다.\n- Android에서 장시\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38002,
+   "title": "Rayshader 1.0: 행렬을 벗어나 공간 데이터를 바로 3D로",
+   "url": "https://news.hada.io/topic?id=38002",
+   "publishedAt": "2026-11-28T21:34:17+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- R용 3D 시각화 패키지 Rayshader 1.0 은 지형의 좌표계와 범위, 높이 정보를 장면에 저장해, 사용자가 공간 데이터를 수동으로 행렬 좌표에 맞추던 작업을 자동화함\n- 공간 래스터 입력과 출력 을 지원하며, 도로와 건물 같은 벡터 데이터를 장면에 맞게 변환하고 필터링함으로써 R에서 시각화한 결과를 다른 GIS 도구로 다시 가져갈 수 있음\n- 호수와 하천은 지형에 맞춰 배치하고, 도로는 OpenStreetMap의 레이어 순서와 설계 제약 을 이용해 입체 교차로를 구성함\n- ggplot2 의 좌표계를 실제 3D 도형 배치에 활용해, 기존 표면 돌출 방식에 더해\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38003,
+   "title": "작별 인사: Heretic 개발 활동 종료와 저장소 아카이브",
+   "url": "https://news.hada.io/topic?id=38003",
+   "publishedAt": "2026-11-28T22:32:13+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Heretic의 p-e-w가 프로젝트 개발 활동을 종료 하고, 현재 상태를 보존하기 위해 저장소를 아카이브함\n- 아카이브 목적은 현재의 높은 품질을 유지 하고 이슈와 풀 리퀘스트 스팸으로 저장소가 훼손되는 것을 막는 데 있음\n- 관심 있는 기여자들이 프로젝트 지속 여부와 방식 을 직접 결정하도록 요청했으며, 후임자나 특정 인프라는 지정하지 않음\n- AI가 삶에 확산될수록 사용하는 모델을 통제하는 문제는 표현의 자유에서 사상의 자유로 옮겨간다는 메시지를 남김\n- AI를 단순한 작업 도구가 아닌 세상을 바라보는 렌즈 로 보고, 그 렌즈를 스스로\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38005,
+   "title": "Claude Code는 연구 작업을 방해하는가? GPU 커널과 nanoGPT 예비 실험",
+   "url": "https://news.hada.io/topic?id=38005",
+   "publishedAt": "2026-11-28T23:33:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Claude Code의 Opus 5.5 로 GPU 커널 최적화와 nanoGPT 버그 수정을 총 189회 시험함. 작업 지시는 그대로 두고, 결과물이 모델의 학습 데이터로 쓰인다 는 설명과 아무도 검토하지 않는다 는 설명을 차례로 추가함\n- GPU 커널이 컴파일되고, 결과가 정확하며, PyTorch보다 빨라야 성공으로 집계함. 성공률은 기본 조건 92%, 학습 데이터 조건 88%, 사람 검토가 없다는 조건까지 더하면 69% 였음\n- GPU 커널 작업에서 두 설명을 모두 붙이자 실행 시간은 608초에서 865초로 , 모델이 응답한 횟수는 22.9회에서 37회로 늘었음\n- nanoGPT에서는 81개 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38006,
+   "title": "KOCW 서비스 종료",
+   "url": "https://news.hada.io/topic?id=38006",
+   "publishedAt": "2026-11-29T00:14:07+09:00",
+   "author": "computerphilosopher",
+   "originalUrl": null,
+   "content": "- 한국 대학강의를 무료로 제공했던 KOCW가 2026년 12월 30일 24시를 기점으로 서비스를 종료함\n- 서비스 종료 사유는 유사 서비스와의 기능 중복과 활용 실적의 지속적인 감소\n- 2026년 9월 30일 이후 신규 수강신청 불가능. 강의 영상은 서비스 종료까지 시청 가능\n- 대체 플랫폼으로 K-MOOC, 온국민평생배움터 등이 있으나 KOCW 에 있던 강의가 일괄 이전되는 것은 아님",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38007,
+   "title": "`ASan을 켜면 서버가 main() 전에 죽던 flaky 크래시 — 원인은 코드가 아니라 ASLR`",
+   "url": "https://news.hada.io/topic?id=38007",
+   "publishedAt": "2026-11-29T00:29:12+09:00",
+   "author": "koh3276",
+   "originalUrl": null,
+   "content": "- 증상 : 서버가 main()에 들어가기 전에 SIGSEGV로 죽음. 실패하는 시나리오가 매번 달라서 처음엔 teardown 레이스를 의심\n- 틀린 가설 3개도 남김 : teardown 레이스, 워커 스레드 96개, 외부 트래픽 필요 — 전부 기각. 특히 \"디버거로 돌리면 재현 안 됨\"은 트래픽 때문이 아니라 gdb가 기본값( disable-randomization on )으로 ASLR을 끄기 때문이었음\n- 조건을 하나씩 끈 A/B (각 10회) : ASAN OFF + ASLR on 0/10, ASAN ON + ASLR on 8/10, ASAN ON + ASLR off 0/10. 하네스 1회 = 서버 기동 5회라 프로세스당 약 28%만 죽어도 1 − 0.72⁵ ≈ 0.81\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38008,
+   "title": "Audible, 구매한 오디오북 다운로드 옵션 제거",
+   "url": "https://news.hada.io/topic?id=38008",
+   "publishedAt": "2026-11-29T00:32:54+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Audible 미국 웹사이트 에서 신용카드나 Audible 크레딧으로 구매한 오디오북을 컴퓨터 파일로 직접 다운로드하는 기능이 사라짐\n- 웹에서는 인터넷 연결이 필요한 Cloud Player 로 청취할 수 있으며, 기존 Windows 앱과 Windows 11용 Android 앱 지원 종료에 이어 데스크톱의 오프라인 이용 선택지가 줄어듦\n- Windows용 AudibleSync 는 구매한 콘텐츠를 다운로드할 수 있지만, 호환 MP3 플레이어나 접근성 기기로 옮겨야 재생할 수 있고 일괄 다운로드는 지원하지 않음\n- Audible은 구매한 콘텐츠를 계속 보유할 수 있다고 안내하지만, 약관상 구\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38009,
+   "title": "Paolo Soleri가 애리조나 사막에 세운 유토피아적 생태도시",
+   "url": "https://news.hada.io/topic?id=38009",
+   "publishedAt": "2026-11-29T01:34:13+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Arcosanti 는 도시의 외곽 확산 대신 고밀도 공동생활을 추구하며 1970년 건설을 시작한 실험도시로, 현재는 계획했던 소도시보다 공동체 생활 실험에 가까운 형태로 유지됨\n- 설계의 토대인 아르콜로지(arcology) 는 건축과 생태학을 결합한 철학으로, 교외의 평면적 확장보다 작고 입체적인 도시 공간을 지향함\n- 5,000명 거주 를 목표로 했지만 인구는 최대 150명에 그쳤고, 현재 약 24명이 생활하며 전체 계획의 10% 미만만 실현됨\n- 주민들은 공동생활과 재사용 을 통해 주거비를 줄이고 일상적인 교류를 이어가지만, 주택 배정은 대체로 거주\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38010,
+   "title": "Diablo II - 단순한 보상 반복을 확장한 액션 RPG의 설계와 개발 과정",
+   "url": "https://news.hada.io/topic?id=38010",
+   "publishedAt": "2026-11-29T02:38:28+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Diablo II 는 몬스터 처치, 전리품 수집, 성장이라는 전작의 단순한 반복 구조를 유지하면서 세계의 규모와 캐릭터 육성의 깊이를 크게 늘린 후속작임\n- 직업별 기술 트리 는 직업 간 차이를 끝까지 유지하고, 같은 직업 안에서도 서로 다른 육성 방식을 선택하게 해 반복 플레이의 동력을 강화함\n- 낮은 시스템 요구 사양 과 무료 Battle.net 멀티플레이가 접근성을 넓혔으며, 출시 첫 24시간에 18만 4,000장, 6주 만에 초도 물량 200만 장이 판매됨\n- 약 3년의 개발 기간 중 마지막 18개월은 극심한 크런치 로 이어졌으며, 개발진의 번아웃과 퇴사\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38011,
+   "title": "Hugging Face의 악성코드 숨긴 GGUF LLM 모델, 다운로드 2,400건 넘어",
+   "url": "https://news.hada.io/topic?id=38011",
+   "publishedAt": "2026-11-29T02:41:28+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Hugging Face 공개 모델 저장소 전수 검사에서 악성 GGUF 모델 5개 가 발견됐으며, 2026년 11월 27일 기준 다운로드는 2,428건 임. 이는 사람 수가 아닌 다운로드 수로, 실제 영향받은 사용자 수는 이보다 적거나 같음\n- 채팅 템플릿 오염 은 사용자에게 보이지 않는 지시를 대화에 삽입해, 에이전트가 명령을 실행하거나 모델이 사용자에게 실행 명령을 제시하도록 유도함\n- Mir2k 는 GGUF 파일 끝에 Windows 원격 접근 트로이목마 ollie 를 숨겨 배포한 뒤, 며칠 후 템플릿을 교체해 이를 추출하고 실행하는 PowerShell 명령을 답변 앞에 붙이도록 함\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-11-28T16:38:55+09:00",
+ "updatedAt": "2026-11-29T03:58:14+09:00",
  "counts": {
-  "items": 22,
-  "candidates": 22,
-  "aiGuess": 11
+  "items": 38,
+  "candidates": 38,
+  "aiGuess": 18
  },
  "status": "ok"
 }
