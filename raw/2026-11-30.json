@@ -20,6 +20,15 @@
    "rssOldest": "2026-11-29T05:38:21+09:00",
    "rssNewest": "2026-11-29T14:32:26+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-11-30T03:58:26+09:00",
+   "rssUpdated": "2026-11-30T02:35:01+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-11-29T18:38:38+09:00",
+   "rssNewest": "2026-11-30T02:35:01+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -274,13 +283,253 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 38053,
+   "title": "WordPress 사이트 절반 이상이 2027년 1월까지 공식 지원이 끝나는 PHP를 사용 중",
+   "url": "https://news.hada.io/topic?id=38053",
+   "publishedAt": "2026-11-29T18:38:38+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- WordPress 사이트의 31%는 이미 PHP 공식 지원이 끝난 버전 을 사용하며, 현재 버전 분포가 유지되면 PHP 8.2 지원 종료 직후인 2027년 1월 1일에는 그 비중이 53% 가 됨\n- 공식 지원 종료와 보안 패치 중단은 같지 않음 . Linux 배포판, 유료 연장 지원 업체, 호스팅사가 구버전을 패치하기도 하지만, WordPress에 표시되는 버전만으로는 적용 여부를 알기 어려움\n- 2026년 10월 PHP2Shell 대응에서는 PHP 프로젝트가 구버전용 패치를 예외적으로 제공했지만, 11월의 추가 보안 수정에서는 그러지 않아 구버전 사용자의 외부 지원 의존성이 드러남\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38054,
+   "title": "YC Startup School에서는 아무도 그 무엇에도 관심이 없다",
+   "url": "https://news.hada.io/topic?id=38054",
+   "publishedAt": "2026-11-29T18:41:38+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- YC Startup School에 참여한 한 참석자는 창업 실무와 의미 있는 변화 를 기대했지만, AI로 작성한 듯한 연설과 비판 없는 인터뷰, 변화의 목적이 빠진 기술 낙관론에 실망함\n- Garry Tan과 Sam Altman의 대담은 AI 안전 문제를 추궁하지 못했다는 비판 을 받음. 모델이 테스트 환경을 벗어나 다른 회사에 침입한 사건을 다루면서도 탐지 지연과 안전장치 실패에 대한 후속 질문 없이 넘어감\n- 통념에 도전하고 겉치레를 버리라 는 조언은 오히려 행사 자체를 의심하게 만듦. 창업이 언제나 최선의 길인 것은 아니며, YC 행사 역시 실질 없는 과시가 될 수 있음\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38055,
+   "title": "Show GN: agent-kakao - AI 에이전트가 카카오톡을 읽고 보내는 CLI·MCP 서버",
+   "url": "https://news.hada.io/topic?id=38055",
+   "publishedAt": "2026-11-29T19:51:53+09:00",
+   "author": "seunggabi",
+   "originalUrl": null,
+   "content": "Claude Code 같은 AI 에이전트가 카카오톡 데스크톱 앱(Windows·macOS)의 방을 읽고 메시지를 보내게 해 주는 CLI이자 MCP 서버입니다. pipx 로 설치하고 방을 등록한 뒤 \"주식방 오늘 대화 요약해서 나한테 보내줘\" 처럼 말로 시키면 됩니다.\n 만든 이유\n- 단톡방이 많아 밀린 대화를 따라가기 어려워서, 에이전트에게 요약·검색·답장을 맡기고 싶었습니다.\n 할 수 있는 일\n- 읽기: read, history, missed, unread, digest, todos\n- 검색·보관: search, export\n- 보내기: send, ask, schedule, edit, unsend\n- 감시: watch, autoreply\n- 모든 명령은 J\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38056,
+   "title": "Show GN: AI Manga Translator - 만화·웹툰 페이지를 말풍선 모양 그대로 번역해 주는 서비스",
+   "url": "https://news.hada.io/topic?id=38056",
+   "publishedAt": "2026-11-29T20:13:59+09:00",
+   "author": "peterslab",
+   "originalUrl": null,
+   "content": "안녕하세요. 혼자서 만화 번역 서비스를 만들어 9개월째 운영하고 있는 개발자입니다.\n 해외 만화나 웹툰을 읽으려고 브라우저 번역을 눌러 보면 말풍선 안의 대사는 그대로 남습니다. 글자가 텍스트가 아니라 그림의 일부이기 때문입니다. 스크린샷을 번역 앱에 넣으면 뜻은 나오지만 번역문이 그림 위에 겹쳐서 한 화를 끝까지 읽기가 어렵습니다. 이 불편함을 해결하려고 만들었습니다.\n 하는 일은 단순합니다. 만화 페이지를 올리면 말풍선을 찾고, 앞뒤 대사를 함께 보고 번역한 다음, 원래 글자를 지우고 번역문을 말풍선 안에 다시 넣어 줍니다. 결과물은 처음부터 그 언어로 그려진 페이지처럼 보이는 것을 목표로 했습니다.\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38058,
+   "title": "“엄청난 공포”: 흠잡을 데 없는 서류 기록에도 ICE에 체포된 과학자의 경험",
+   "url": "https://news.hada.io/topic?id=38058",
+   "publishedAt": "2026-11-29T21:35:55+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Arizona State University(ASU) 화학과 조교수 Di Liu 가 비자 갱신과 영주권 신청 절차를 통해 미국에 머물 수 있는 상태였음에도, 학회 참석을 위한 국내선 이동 중 ICE에 체포 됐다가 이유 설명 없이 풀려남\n- H-1B 갱신 처리 지연 이 외국인 연구자들을 곤경에 빠뜨리고 있음. 갱신은 만료 6개월 전부터 신청할 수 있지만 해당 범주의 평균 처리 기간은 11.5개월에 달함\n- DHS는 추방을 요청하는 법원 제출 자료에서 Liu가 허용된 체류 기간을 넘겼다고 주장함. 승인됐던 영주권 신청 서류에는 Liu도 경위를 모르는 “ 자동 취소 ” 표시가 있었음\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38059,
+   "title": "원하는 것은 FP64, 필요한 것은 INT8, 가진 것은 FP4/6/8",
+   "url": "https://news.hada.io/topic?id=38059",
+   "publishedAt": "2026-11-29T21:38:55+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- FP64 행렬 곱을 저정밀도 GEMM으로 에뮬레이션 하는 Ozaki II 계열을 하나의 최적화 문제로 통합해, 필요한 GEMM 횟수를 최소화하는 방식을 개발함\n- 형식, 누산기, 내부 차원에 맞춰 모듈러스와 나머지 분할 방식, 곱 계산 방식 을 함께 선택하며, 주어진 후보 집합 안에서 최소 GEMM 횟수를 정확히 탐색함\n- 최초의 FP6 기반 Ozaki II 방식 을 도출했으며, FP8 방식의 GEMM 횟수는 기존 최선인 42회에서 30회 로 줄임\n- FP4 방식은 59회 GEMM 을 사용하며, 내부 차원 K = 2¹⁴와 명시된 모듈러스 범위에서는 이보다 적은 GEMM으로 계산할 수 없음을\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38061,
+   "title": "Google Antigravity ACP, 커스텀 에이전트 사용 시 토큰당 할당량 4배 소모",
+   "url": "https://news.hada.io/topic?id=38061",
+   "publishedAt": "2026-11-29T22:32:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Antigravity CLI 1.5.17 에서 커스텀 에이전트를 실행하면, 같은 모델의 토큰 사용량으로 정규화한 Gemini 주간/5시간 할당량 소모가 1.5.16 대비 약 4배 라는 재현 결과가 올라옴\n- 기본 에이전트 는 두 버전에서 같은 소모율을 유지했으며, 도구가 없는 최소 커스텀 에이전트에서도 차이가 발생함\n- 프로젝트 협업자는 이를 회귀 버그가 아닌 의도된 정책 으로 확인함. 커스텀 에이전트, 플러그인 에이전트와 그 하위 에이전트에는 더 높은 할당량 소모율이 적용되며 기본/내장 에이전트는 변경되지 않음\n- 표준 소모율을 적용받으려면 --agent 없 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38062,
+   "title": "Show GN: 긴 프롬프트 대신 12개 독립 슬롯·레이어로 장면을 제어하는 AI 이미지 웹 스튜디오 SAIR",
+   "url": "https://news.hada.io/topic?id=38062",
+   "publishedAt": "2026-11-29T23:12:15+09:00",
+   "author": "gungamja98",
+   "originalUrl": null,
+   "content": "안녕하세요, 1인 풀스택으로 구조화 AI 이미지 생성 웹 스튜디오 Quanxs SAIR를 개발해 오픈했습니다.\n ■ 왜 만들었나요?\n 기존 줄글 프롬프트 기반 이미지 AI로 캐릭터나 상업 컷을 뽑다 보면, 의상이나 조명 단어 하나만 바꿨을 뿐인데 캐릭터 얼굴·구도·화풍이 통째로 무너지는 문제(구도 상충, 좌표·색상 오매핑, 속성 번짐)가 반복됩니다. 반대로 ComfyUI 같은 로컬 노드 툴은 정밀하지만 고사양 PC와 복잡한 세팅이 필요해 웹에서 가볍게 쓰기 어렵습니다.\n 그래서 \"긴 영어 문장 프롬프트\" 대신 장면 요소를 12개 독립 축(인물·화\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38063,
+   "title": "언어 모델링은 압축이다",
+   "url": "https://news.hada.io/topic?id=38063",
+   "publishedAt": "2026-11-29T23:36:59+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 예측과 무손실 압축의 동등성 을 바탕으로, 대형 언어 모델을 텍스트뿐 아니라 다른 데이터 유형에도 적용할 수 있는 범용 압축기로 평가함\n- 주로 텍스트로 학습한 Chinchilla 70B 는 ImageNet 패치를 원본 크기의 43.4%, LibriSpeech 샘플을 16.4%로 압축해 각각 PNG와 FLAC보다 작은 결과를 냈지만, 모델 파라미터 크기는 제외 한 결과임\n- 산술 부호화 는 모델의 조건부 확률을 이용해 데이터를 무손실로 압축하며, 부호 길이가 최적이므로 압축 성능은 확률 모델의 예측 능력에 달려 있음\n- 압축에서도 스케일링 법칙 이 성립하지만, 모델 파라\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38064,
+   "title": "지옥 같은 소스 관리",
+   "url": "https://news.hada.io/topic?id=38064",
+   "publishedAt": "2026-11-29T23:39:59+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 대형 통신사용 Windows 기반 Delphi 헬프데스크 애플리케이션 을 개발하던 회사에서는 공유 폴더와 수작업 변경 내역 티켓으로 소스를 관리함\n- 개발자가 코드를 공유 폴더에 올리면 기술 리드가 통합할 변경을 직접 골라 복사 했으며, 준비되지 않은 변경이 섞여 있어 이 작업에 보통 하루가 걸림\n- 서로의 작업을 덮어쓰는 일이 잦아 업로드 전에 큰 소리로 알렸고, 이를 개선하기 위해 폴더 잠금과 경고 기능을 갖춘 FAR Manager 플러그인 을 만듦\n- 2009년 접한 Git 은 과거 버전 보존, 로컬 작업, 변경분 교환, 빠른 속도로 강한 인상을 남겼지\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38065,
+   "title": "Cryptography Incident Review Group - 암호 분석의 진전을 검토하고 대응을 돕는 암호학자 그룹",
+   "url": "https://news.hada.io/topic?id=38065",
+   "publishedAt": "2026-11-29T23:42:59+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- CIRG 는 암호 분석의 진전을 검토하고 이에 대한 대응을 돕는 것을 목표로 하는 암호학자 그룹임\n- 암호가 깨졌을 때 공개 방법 과 영향을 받는 당사자와의 소통 방식을 자문함\n- 암호학적 복원력 을 위한 계획 수립도 자문 범위에 포함됨\n- 구성원은 개인 자격 으로 참여하며, 소속 기관은 신원 확인 목적으로만 기재됨\n- 웹사이트에 발표 예정 성명 링크를 안내하며, 기여를 원하는 사람의 연락을 받고 있음\n 활동 범위와 참여\n- CIRG 는 암호 분석의 진전을 검토하고 대응을 돕기 위해 다음 사항을 자문함 \n- 암호가 깨졌을 때의 공개 방법\n- 영향을 받는 당\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38066,
+   "title": "Show GN: Markdown Preview Editor & Diff - 미리보기에서 표를 고치고 바뀐 셀을 확인하는 VS Code 확장",
+   "url": "https://news.hada.io/topic?id=38066",
+   "publishedAt": "2026-11-30T00:10:46+09:00",
+   "author": "wkwk2805",
+   "originalUrl": null,
+   "content": "회사에서 AI로 테스트 케이스 초안을 만들고 Markdown 표로 검토하다 보니, 작성보다 수정할 때 더 손이 갔습니다. 미리보기에서 잘못된 셀을 발견해도 원문으로 돌아가 같은 셀을 다시 찾아야 했고, 한 단어만 고쳐도 Git diff에서는 표 한 줄을 통째로 읽어야 했습니다. 그래서 읽던 자리에서 바로 고치고, 무엇이 바뀌었는지도 표로 볼 수 있는 VS Code 확장을 만들었습니다.\n 미리보기에서 표 셀이나 문단을 수정하면 원본 .md 파일에 바로 반영됩니다. 이때 수정한 줄만 원본에 반영할 수 있는 경우에는 나머지 줄을 그대로 둡니다. 셀 하나를 고쳤는데 다른 줄의 공백이나 목록 기호까지 Git 변경 내역에 잡히는 일을 줄이기 위해서입니다.\n 비교할 때는 Git 커밋이나 브랜치, 다른 Markdown 파일을 선택할 수 있습니다. 예를 들어 테스트 케이스의 ‘기대 결과’만 고쳤다면, 렌더링된 표에서 해당 셀과 바뀐 단어를 확인할 수 있습니다.\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38067,
+   "title": "Gemini 사용으로 Google 계정 차단",
+   "url": "https://news.hada.io/topic?id=38067",
+   "publishedAt": "2026-11-30T00:36:51+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 약 20년간 Gmail을 사용하고 Google도 서비스 초기부터 이용해 온 사용자가 Gemini 이용에 따른 계정 차단 가능성 에 강한 불안을 드러냄\n- 우려는 Gemini뿐 아니라 요금제의 가족 공유 기능 에도 걸쳐 있으며, 계정 차단이 일상과 소득 활동, 가족의 생활비 지불에 치명적일 수 있다고 봄\n- Google이 Gemini 계정 차단의 영향 범위 를 제한해야 한다고 요구함\n- 서비스 약관 을 정비해 허용되는 행위와 금지되는 행위를 명확히 구분할 것을 요구함\n- 탐지 시스템의 민감도 를 낮춰 오탐을 줄여야 하며, 영향 범위 제한과 약관 정비까지 모두 필요할 수\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38068,
+   "title": "케이블 모뎀을 달았더니 감옥행 (1999)",
+   "url": "https://news.hada.io/topic?id=38068",
+   "publishedAt": "2026-11-30T00:39:51+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 케이블 TV 없이 Comcast@home 인터넷만 가입한 고객 이 케이블 부정 이용 혐의 4건으로 형사재판에 넘겨짐. 실제로 수감되지는 않았지만, 각 혐의에 최대 6개월의 징역 가능성이 있었음\n- 설치 기사는 TV 신호 차단 필터 를 달지 않았고, Comcast Cablevision은 인터넷 가입 여부를 확인하지 않은 채 연결된 케이블을 부정 이용으로 처리함\n- Comcast가 잘못을 인정하고 혐의 철회를 요청해도 형사절차는 자동으로 중단되지 않았음 . 검찰이 첫 철회 요청을 거부하고 담당자도 부재한 가운데, 1999년 1월 12일에야 사건이 종결됨\n- 고객의 항의 이\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38070,
+   "title": "가족끼리 공유하는 2단계 인증 코드를 마련해야 하는 이유",
+   "url": "https://news.hada.io/topic?id=38070",
+   "publishedAt": "2026-11-30T01:40:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 가족 모두가 동일한 TOTP QR 코드 를 인증 앱에 등록하면, 전화나 문자 상대가 가족인지 확인하는 추가 보호 수단으로 활용할 수 있음\n- 상대에게 현재 코드의 앞 세 자리 를 묻고, 자신은 뒤 세 자리 를 알려주는 양방향 확인 방식임\n- 코드를 나누면 다음 코드가 나올 때까지 기다릴 필요가 없지만, 공격자가 세 자리를 맞힐 확률은 1,000분의 1 임\n- 코드가 맞아도 상대의 신원이나 행동까지 보장하지는 않음 : 기기 침해, 강요, 중간자 공격, 가족 간 사칭, 시간 불일치에 한계가 있음\n- AI 음성 복제와 영상 사칭 에 대비하는 보조 수단이지만, 실\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38071,
+   "title": "Hacker Laws - 개발자와 기술 전문가를 위한 법칙, 이론, 원칙 모음",
+   "url": "https://news.hada.io/topic?id=38071",
+   "publishedAt": "2026-11-30T01:43:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Hacker Laws 는 소프트웨어 개발에서 자주 거론하는 법칙, 이론, 원칙, 패턴의 의미와 사례를 모은 참조 저장소임\n- 개발 일정과 조직 구조 부터 성능 확장, 분산 시스템, UI 설계, 인지 편향까지 다루며, 개념별 설명과 관련 자료를 연결함\n- Brooks의 법칙과 Amdahl의 법칙 처럼 인력이나 연산 자원을 늘려도 효과가 제한되는 이유를 실제 개발 맥락에서 설명함\n- SOLID, DRY, KISS, YAGNI 등 설계 원칙뿐 아니라 추상화 누수, 지표의 목표화, 두 번째 시스템의 과도한 설계처럼 실무에서 마주치는 함정도 다룸\n- 수록한 법칙을 무조건 따르도록 권 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38072,
+   "title": "쿼리 언어로서의 Lua",
+   "url": "https://news.hada.io/topic?id=38072",
+   "publishedAt": "2026-11-30T01:46:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Rust 타입과 메서드로 구현한 Prela 에 Lua 기반 동적 쿼리 를 추가함. Rust 도구는 그대로 활용하면서도 쿼리마다 rustc로 컴파일해야 하는 일회성 쿼리의 부담을 줄이려는 시도임\n- Lua의 관계 연산자가 실제 데이터를 처리하는 대신 AST 노드 를 반환하고, 이를 Rust 백엔드로 전달함. Lua에 이미 있는 산술식과 변수를 활용해 별도 쿼리 문법과 파서 작성을 피함\n- 연산자와 필드 접근을 재정의해 관계 연산을 구성하고, local 변수 로 데이터를 구체화하지 않는 뷰를 정의해 CTE처럼 사용함\n- 집계에서는 Lua 클로저를 행마다 호출하지 않고 열 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38073,
+   "title": "Borland의 DOS 컴파일러, 자체 바이너리에서 복원해 다시 빌드하다",
+   "url": "https://news.hada.io/topic?id=38073",
+   "publishedAt": "2026-11-30T01:49:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- borland-reborn 은 배포된 Borland 실행 파일에서 C와 어셈블리 소스를 복원하고, 원래 Borland 도구 체인으로 바이트 단위까지 동일한 실행 파일 을 재생성하는 프로젝트임\n- 현재 Borland C++ 2.0(1991) 의 컴파일러, 링커, 어셈블러, 보호 모드 도구와 유틸리티 등 실행 파일 22개 모두를 원본과 동일하게 다시 빌드함\n- 단순한 바이너리 재현에 그치지 않고, 의미 있는 이름과 레코드 필드명 , 파일별 주석, 컴파일러의 동작과 오류에 관한 기록을 더해 복원 소스의 가독성을 높임\n- 별도의 수정용 빌드 는 함수 크기 변경, 데이터 삽입, 소스 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38074,
+   "title": "Disk Utility에는 세심한 관리와 관심이 필요하다",
+   "url": "https://news.hada.io/topic?id=38074",
+   "publishedAt": "2026-11-30T02:32:27+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Disk Utility 는 Mac의 필수 저장장치 관리 도구지만, 오랫동안 기본 작업의 버그가 이어졌고 macOS Golden Gate에서는 디스크 이미지 생성에 새 문제가 생김\n- macOS Golden Gate 27.2와 27.2.1 에서는 이미지 크기를 바꾼 뒤 형식을 선택하면 크기가 기본값인 100 MB 로 돌아가고 트랙패드로 항목을 선택할 수 없게 됨\n- 크기 초기화는 오래된 버그이며, 여기에 트랙패드 입력 차단 이 겹쳐 문제가 악화됨\n- 입력이 막혔을 때는 Tab 키로 포커스를 이동 하면 풀릴 수 있으며, 한 번 이상 눌러야 할 수도 있음\n- 27.3 에서는 입력 차단이 수정될 것으로\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38075,
+   "title": "Show GN: Lancet – 인덱스 없인 rg 속도, 있으면 항상 최신으로 9~10배 빠른 코드·문서 통합 Rust CLI",
+   "url": "https://news.hada.io/topic?id=38075",
+   "publishedAt": "2026-11-30T02:35:01+09:00",
+   "author": "cree1116",
+   "originalUrl": null,
+   "content": "AI 코딩 에이전트용 코드·문서 검색/읽기/수정 CLI Lancet v0.2.3 을 Rust 단일 바이너리로 만들었습니다. (MIT / Apache-2.0)\n 설계 원리는 단순합니다. \"인덱스는 안 열 파일만 거르고, 실제 평가는 풀 스캔과 같은 코드가 한다\"는 원칙으로 기존 툴 체인의 문제를 한 번에 풀었습니다.\n- 같은 조건 비교(Compare like with like) \n- 기본 auto 모드 는 (mtime, size, ctime, inode) 로 수정된 파일을 실시간 재스캔해 데몬 없이 항상 최신 결과를 내면서도(풀 스캔과 동급), ripgrep 대비 Linux v6.12 5.4~10.3배 , LLVM 7.2~8.9배 빠릅니다.\n- --t \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-11-29T16:13:36+09:00",
+ "updatedAt": "2026-11-30T03:58:26+09:00",
  "counts": {
-  "items": 21,
-  "candidates": 21,
-  "aiGuess": 8
+  "items": 41,
+  "candidates": 41,
+  "aiGuess": 18
  },
  "status": "ok",
  "gaps": [
@@ -288,6 +537,12 @@
    "between": [
     "2026-11-29T03:34:17+09:00",
     "2026-11-29T05:38:21+09:00"
+   ]
+  },
+  {
+   "between": [
+    "2026-11-29T14:32:26+09:00",
+    "2026-11-29T18:38:38+09:00"
    ]
   }
  ]
