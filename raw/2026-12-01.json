@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-01",
+ "window": "2026-11-30 03:00 ~ 2026-12-01 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-11-30T05:26:12+09:00",
+   "rssUpdated": "2026-11-30T04:49:11+09:00",
+   "entries": 5,
+   "added": 5,
+   "rssOldest": "2026-11-29T21:38:55+09:00",
+   "rssNewest": "2026-11-30T04:49:11+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 38076,
+   "title": "디자인 도구 호버 영역의 철저한 비교",
+   "url": "https://news.hada.io/topic?id=38076",
+   "publishedAt": "2026-11-30T03:32:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 선택 상자의 호버 영역 을 조사한 결과, 디자인 도구마다 모서리와 가장자리의 크기 조절 영역, 회전 영역의 형태와 배치가 상당히 달랐음\n- Claude Code와 Hammerspoon 으로 마우스를 50×50 격자 위에서 움직이며 위치별 커서를 기록하고, 결과를 PNG로 만들어 눈에 보이지 않는 상호작용 영역을 비교함\n- 크기 조절 영역 은 가장자리와 모서리의 폭을 같게 맞춘 도구부터 원형, 물방울형, 끝이 가늘어지는 형태까지 다양했으며, 일부 도구에서는 영역이 겹쳤음\n- 회전 조작 도 모서리 바깥의 사각형이나 원호 영역을 사용하는 방식과 별도 회전 손\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38077,
+   "title": "NVIDIA가 불법 복제 도서를 시딩하고 Adobe와 공유했다고 작가들이 주장",
+   "url": "https://news.hada.io/topic?id=38077",
+   "publishedAt": "2026-11-30T04:40:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- NVIDIA를 상대로 소송 중인 작가들이 수정 소장에서 BitTorrent 업로드와 사업 파트너에 대한 도서 공유 의혹을 추가함\n- 작가들은 NVIDIA가 제출한 토렌트 코드를 근거로 다운로드 중 업로드와 완료 후 시딩 을 완전히 차단하지 않았다고 주장함\n- Adobe와의 PDF 추출 프로젝트 에는 2억 5,000만 페이지가 포함됐으며, 일부는 Anna’s Archive와 LibGen 같은 섀도 라이브러리에서 확보했다는 의혹이 있음\n- Cohere와 Imbue 에도 도서가 공유됐다는 의혹이 있음. 다만 원고들의 도서가 실제로 다른 이용자나 세 회사에 전달됐다는 부분은 직접 확인\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38078,
+   "title": "TrojanMaxxing: 가중치 공간 프로그래밍으로 VLM 백도어를 한 번에 주입하기",
+   "url": "https://news.hada.io/topic?id=38078",
+   "publishedAt": "2026-11-30T04:43:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- TrojanMaxxing 은 LLM 에이전트가 비전 언어 모델(VLM)의 가중치를 직접 검사하고 수정해, 학습이나 경사 기반 최적화 없이 시각적 백도어를 삽입하는 기법임\n- Claude Opus 5.5와 Mythos 5.2 에이전트가 눈에 띄지 않는 시각적 트리거와 가중치 수정을 함께 설계함. 텍스트 프롬프트는 바꾸지 않고 트리거가 포함된 이미지만으로 공격자가 원하는 출력을 유도함\n- 실험에서 정상 입력 성능을 유지하면서 콘텐츠 모더레이션 공격 성공률 93~100%, OCR 공격 성공률 78~100% 를 기록함\n- 비활성 또는 약하게 활성화되는 뉴런을 재활용해 정상 동작\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38079,
+   "title": "“이 메시지가 화면에 거의 두 시간째 떠 있습니다”",
+   "url": "https://news.hada.io/topic?id=38079",
+   "publishedAt": "2026-11-30T04:46:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 즉시 전원을 끊던 전원 스위치 가 정상 종료를 요청하는 버튼으로 바뀌면서, 단순했던 전원 끄기에도 소프트웨어와 예외 처리가 개입하게 됨\n- 전원 버튼을 길게 누르는 강제 종료 는 운영체제가 응답하지 않을 때를 위한 안전장치로, 운영체제보다 장애에 강한 메인보드 소프트웨어가 처리함\n- 일부 Windows 종료 화면에는 “ 전원 버튼에서 손을 떼 주세요 ”라는 요청이 나타나지만, 적용 기기와 조건은 확실하지 않음\n- 한 Microsoft 노트북 사용자는 강제 재부팅을 시도하다 종료 진행률 0% 화면에서 거의 두 시간을 기다렸으며, 이 사례의 대\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38080,
+   "title": "페일오버가 잘 작동하길 원한다면 자주 사용하라",
+   "url": "https://news.hada.io/topic?id=38080",
+   "publishedAt": "2026-11-30T04:49:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 페일오버를 평상시 운영에 포함 하면 비상시에야 드러날 문제를 미리 발견하고 해결할 수 있음\n- 웜 스탠바이 는 애플리케이션과 인프라가 실행되고 상태 점검을 통과해도, 장기간 유휴 상태에서 연결이 유효하지 않게 되거나 자격 증명이 만료돼 실제 트래픽을 처리하지 못할 수 있음\n- 액티브-액티브 도 용량 문제까지 해결하지는 못하므로, 페일오버 후 남은 환경이 전체 트래픽을 감당할 수 있는지는 별도로 확인해야 함\n- 아키텍처가 지원한다면 배포 때 트래픽을 다른 환경으로 옮겼다가 복귀 시키는 방식으로 페일오버를 반복해 운영팀의 숙\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-11-30T05:26:12+09:00",
+ "counts": {
+  "items": 5,
+  "candidates": 5,
+  "aiGuess": 3
+ },
+ "status": "ok"
+}
