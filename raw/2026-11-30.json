@@ -11,6 +11,15 @@
    "rssOldest": "2026-11-28T14:33:23+09:00",
    "rssNewest": "2026-11-29T03:34:17+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-11-29T16:13:36+09:00",
+   "rssUpdated": "2026-11-29T14:32:26+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-11-29T05:38:21+09:00",
+   "rssNewest": "2026-11-29T14:32:26+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -25,13 +34,261 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 38017,
+   "title": "컴퓨터병",
+   "url": "https://news.hada.io/topic?id=38017",
+   "publishedAt": "2026-11-29T05:38:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "컴퓨터병",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38018,
+   "title": "Show HN: Luciole Mono - 가독성을 고려해 설계한 터미널 글꼴",
+   "url": "https://news.hada.io/topic?id=38018",
+   "publishedAt": "2026-11-29T05:41:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Luciole Mono 는 시각장애 독자를 위해 설계된 Luciole의 디자인을 고정폭 격자에 맞춘 터미널/코드용 글꼴임\n- 혼동하기 쉬운 문자를 구분하도록 숫자 0에 빗금 을 넣고 대문자 O보다 좁게 만들었으며, i , j , l , r 에는 세리프를 추가함\n- 620유닛 격자 에 맞춰 넓은 글자는 압축한 뒤 획 두께를 복원하고, 좁은 글자는 다시 그림\n- Regular, Bold, Italic, BoldItalic을 제공하며, Bold는 더 가벼운 세미볼드 로 만들어 글자 내부 공간이 열린 상태를 유지함\n- Luciole의 독립적인 파생 프로젝트 로, 원본 제작자가 만들거나 승인한 프로젝트는 아니며\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38019,
+   "title": "Physics Breakthrough Simulator - AI에 “계속해”를 반복해 물리학을 뒤집는 풍자 클릭 게임",
+   "url": "https://news.hada.io/topic?id=38019",
+   "publishedAt": "2026-11-29T05:44:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI 도우미에게 “yes, keep going”을 반복 해 물리학의 돌파구에 도달한다는 설정의 풍자 클릭 게임임\n- 돌파구에 도달하기 위한 목표는 프롬프트 2,000회 임\n- 진행하면서 수면 부채 와 정신증 수치를 살펴야 함\n- 늦은 밤 아이디어가 떠오르고 AI 도우미가 도움을 줄 준비가 된 상황에서 시작함\n- 풍자임을 명시 하며, 등장하는 물리학 내용은 의도적으로 터무니없게 구성됨\n 게임 설정과 진행\n- Physics Breakthrough Simulator 는 AI 도우미에게 “yes, keep going”을 2,000번 말하면 돌파구를 얻는다는 설정임\n- 화면에는 수면 부채 와 정신증 수치, \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38020,
+   "title": "Google, 곧 Android 개발자 주소를 전 세계에 공개",
+   "url": "https://news.hada.io/topic?id=38020",
+   "publishedAt": "2026-11-29T05:47:22+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Google은 2027년 3월 1일 부터 거래 사업자(trader)로 분류된 Android 개발자의 전화번호와 주소를 앱과 함께 전 세계 사용자에게 공개할 예정임\n- 개발자는 영국 법률과 EU 디지털서비스법(DSA) 에 따른 거래 사업자 해당 여부를 2027년 2월 1일 까지 신고해야 함\n- 요구사항을 준수하지 않으면 앱 업데이트 배포가 차단 될 수 있으며, 최종적으로 유럽뿐 아니라 전 세계 Play 스토어에서 앱이 삭제될 수 있음\n- 집에서 일하는 소규모 개발자는 자택 주소 노출 을 우려하며, 일부는 주소 공개를 피하려고 사무실을 임차하고 있음\n- Google은 Apple과\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38021,
+   "title": "AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고",
+   "url": "https://news.hada.io/topic?id=38021",
+   "publishedAt": "2026-11-29T05:50:22+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 최근 몇 주간 AI가 인간이 수십 년 동안 풀지 못했던 수학 문제를 수십 개 해결하면서, 주요 수학자들이 현대 암호화 기술의 근간이 되는 수학적 난제 도 곧 풀릴 수 있다고 경고함\n- 필즈상 수상자 Peter Scholze는 공개키 암호를 깨는 것이 최근 Anthropic의 AI가 해결한 것으로 보도된 리만 가설보다 수학적으로 어렵지 않다고 평가함\n- 일부 수학자들은 OpenAI와 Anthropic 등이 이미 효율적인 소인수분해 알고리듬 이나 암호 해독 방법을 발견했지만, 사회적 혼란을 우려해 비공개로 유지하거나 정부에 판매했을 가능성을 제기함\n- RSA와 타\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38022,
+   "title": "AI 개발 경쟁은 불가피하지 않다",
+   "url": "https://news.hada.io/topic?id=38022",
+   "publishedAt": "2026-11-29T06:33:04+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 지난해에는 AI의 도움을 받아도 디자인의 세부까지 직접 손봐야 했지만, 이제는 원하는 것을 설명하면 완성된 결과가 돌아옴 . 만드는 일이 쉬워지면서, 그 과정에서 사람이 직접 판단하고 관여하는 역할도 줄어듦\n- 대형 AI 연구소들이 추구하는 재귀적 자기 개선 은 지능이 더 많은 지능을 만들다가 인간이 무슨 일이 일어나는지 이해하지 못하는 지점으로 이어질 수 있음\n- 경쟁사의 선점, 기업의 생존, 이미 투입된 자금은 속도를 높이는 이유가 되지만, 경쟁은 불가피한 운명이 아니라 예산 승인과 개발 방향에 관한 결정들 로 이루어짐\n- 잠\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38023,
+   "title": "Gmail의 외부 주소 ‘다른 주소로 메일 보내기’, 2027년 1월 종료",
+   "url": "https://news.hada.io/topic?id=38023",
+   "publishedAt": "2026-11-29T07:37:57+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Gmail이 2027년 1월부터 Google이 호스팅하지 않는 주소의 ‘Send as’ 기능 을 웹과 모바일 앱에서 제거함. Cloudflare Email Routing으로 전달받는 자체 도메인 주소도 대상임\n- Gmail로의 메일 전달과 기존 메일은 유지 되지만, Gmail 안에서 자체 도메인 주소로 답장할 수 없게 됨. 다른 Gmail 주소와 Google Workspace 별칭의 Send as는 계속 지원됨\n- 대안은 Cloudflare SMTP와 데스크톱 메일 앱 조합 , 메일함 호스팅 서비스로 이전, Google Workspace 전환, 자체 Cloudflare 계정 안의 메일함 운영 등 네 가지임\n- Cloudflare SMTP로 일반\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38024,
+   "title": "Patrick Collison, 거리 시설물에 대해서는 틀렸습니다!",
+   "url": "https://news.hada.io/topic?id=38024",
+   "publishedAt": "2026-11-29T07:40:57+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 거리 시설물이 투박해진 이유는 문화적 타락보다 유지관리 인건비 에서 찾을 수 있음. 장식을 싸게 생산할 수 있어도 청소와 수리에 필요한 노동까지 줄어드는 것은 아님\n- 보몰의 비용 질병 은 생산성이 크게 높아지지 않는 관리 업무에도 임금 상승 압력이 작용하는 현상으로, 아름다운 시설물을 계속 운영하는 데 제약이 됨\n- 대학 안내 표지판 사업에서는 설계와 제작 예산이 넉넉했지만, 제한된 관리 인력과 고압 세척 요건 때문에 정교한 디자인을 포기해야 했음\n- 전통적인 빨간 전화 부스는 아름답지만 청소, 재도장, 제설, 접근성 등을 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38025,
+   "title": "Tiny Hat: 레트로 게임 개발을 위한 새로운 Linux 배포판",
+   "url": "https://news.hada.io/topic?id=38025",
+   "publishedAt": "2026-11-29T08:01:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Tiny Hat 은 32비트/64비트 x86 컴퓨터에서 레트로 게임 실행과 개발을 위한 Linux 배포판임\n- DOS, GBA, SNES, NES, TIC-80, CHIP-8, C64, ZX Spectrum 을 대상으로 하며, 여러 플랫폼용 프로그램을 쉽게 컴파일하고 실행할 수 있는 환경을 갖춤\n- 부팅 후 메모리 사용량은 32비트 버전 87M, 64비트 버전 100M을 조금 넘는 수준 이며, 1G 메모리 스틱에서도 온전히 사용 가능함\n- 서명되고 완전히 재현 가능한 이미지 를 제공하며, SDL3, Pipewire, Raylib 같은 최신 라이브러리와 dwl, Wayland를 사용함\n- i686 버전의 일부 애플리케이션은 현재 SS \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38026,
+   "title": "Show HN: SFO 공항의 작은 실시간 복제 모형을 만들었습니다",
+   "url": "https://news.hada.io/topic?id=38026",
+   "publishedAt": "2026-11-29T08:33:40+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Tiny SFO 는 SFO 공항을 작게 재현한 실시간 모형으로, 비행기와 열차, 항공교통관제(ATC) 등 대부분의 요소가 실시간으로 작동함\n- 실제 항공편이 착륙하고 게이트까지 지상 이동한 뒤 이륙 하는 모습을 베이 지역의 안개와 함께 재현함\n- 착륙/출발 활주로와 폐쇄 여부 , 공중과 지상의 항공기 현황, 게이트 점유 상태를 표시함\n- Caltrain 위치는 실시간 추적이 아닌 시간표 기반 추정값 이며, 모든 교통수단이 실시간 데이터인 것은 아님\n- 모형 곳곳에 이스터 에그 가 있어 탐색하며 찾아볼 수 있음\n 공항 모형과 실시간 정보\n- Tiny SFO 는 비행기, \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38027,
+   "title": "캘리포니아 Manhattan Beach 남서쪽 5km에서 규모 5.0 지진 발생",
+   "url": "https://news.hada.io/topic?id=38027",
+   "publishedAt": "2026-11-29T08:36:41+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 2026년 11월 28일 오전 9시 30분 현지 시각 , 캘리포니아 Manhattan Beach 인근에서 규모 5.0 지진이 발생했으며 진원 깊이는 12.8km 임\n- USGS는 이번 지진으로 피해가 발생했을 가능성이 낮다 고 평가했으며, 피해 추정 시스템 PAGER는 녹색 등급을 표시함\n- 주민 체감 신고 기반 Did You Feel It? 의 진도는 MMI VI, ShakeMap 의 추정 진도는 MMI V임\n- 향후 1주일 내 규모 5 이상 여진 이 최소 한 차례 발생할 확률은 5%, 규모 4 이상은 41%로 예측됨\n- ShakeAlert 지진 조기경보 시스템 이 작동했으며 일부 주민이 경보를 받았을 수 있음\n 발생 위치\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38029,
+   "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
+   "url": "https://news.hada.io/topic?id=38029",
+   "publishedAt": "2026-11-29T09:04:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 게임 개발 경험이 없던 Optima Arch 김민 대표 가 AI로 첫 게임 《슬롯바운드》를 만들어, 개발 시작 392일 만에 스팀에 직접 출시 함\n- 3×3 슬롯을 돌려 유닛을 소환 하고, 유닛을 합쳐 키운 군대로 몰려오는 적을 막는 오토배틀러 디펜스 게임\n- 코드는 대부분 AI가 작성했고, 개발자는 직접 플레이, 자동 테스트, 스크린샷 검사 로 결과를 확인함. 데모부터 출시 전까지 10번, 출시 후 3일 반 동안 9번 업데이트함\n- 스팀 데모는 출시 126일 전 에 공개됐고, 출시 47일 전 위시리스트 10만 건 을 넘김\n- 출시 48시간만에 매출 4억 7,000만 원 , 3일 반 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38030,
+   "title": "Minecraft, Bukkit, GPL에 관한 이야기 (2020)",
+   "url": "https://news.hada.io/topic?id=38030",
+   "publishedAt": "2026-11-29T09:05:39+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Minecraft 서버 프로젝트 Bukkit 은 GPLv3와 플러그인 API를 기반으로 성장했지만, 2014년 수익화 규정 갈등과 비공개 소유권 이전, 저작권 삭제 요청이 겹치며 개발과 커뮤니티가 큰 타격을 받음\n- Bukkit은 공식 서버보다 널리 쓰였으나, 배포 코드에 Minecraft의 역공학 코드 가 포함돼 있었음에도 수년간 저작권 문제 없이 운영됨\n- Mojang이 Bukkit을 소유하고 있다는 사실 은 프로젝트 책임자가 개발 종료를 선언한 뒤 공개됐으며, 독립적인 자원봉사 프로젝트라고 믿었던 운영진과 기여자들이 충격을 받음\n- Mojang에 고용되지 않은 주요 기\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38031,
+   "title": "내 게임을 C3로 다시 작성했다",
+   "url": "https://news.hada.io/topic?id=38031",
+   "publishedAt": "2026-11-29T09:08:40+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Traction Point 의 Zig 게임 코드를 모두 C3로 교체함. 핫 리로드 가 개발 흐름의 핵심이 되면서, Windows에서의 긴 빌드 시간을 줄이는 것이 전환의 주된 이유였음\n- 10만 줄이 조금 넘는 Zig 디버그 빌드는 전체 빌드에 약 24초 , 캐시가 준비된 상태에서 한 줄만 바꿔도 15초 이상 걸렸지만, C3는 캐시 없이 전체 게임을 약 3초 에 컴파일함\n- C3 는 GC와 RAII가 없는 메모리 모델, 모드 지원에 필요한 WASM 컴파일, 빠른 실행과 컴파일이라는 요구에 부합했으며, 기존 코드 개념 대부분을 일대일로 옮길 수 있었음\n- 기존 모딩 SDK 에서 C3 지원을\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38033,
+   "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
+   "url": "https://news.hada.io/topic?id=38033",
+   "publishedAt": "2026-11-29T09:30:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- npx npkill 을 실행하면 현재 폴더 아래에서 node_modules , .next , .nuxt 등 디스크를 차지하는 개발 폴더 를 찾음\n- 터미널에서 폴더 용량과 프로젝트의 마지막 변경 시점 을 보고, 지울 항목만 골라 한꺼번에 삭제\n- 1.0부터 Python, Rust, Java, Unity 등 20개 프로필 을 제공. Python의 .venv , Rust의 target , Unity의 Library 까지 검색 가능\n- 같은 이름의 폴더를 구분하기 위해, 예를 들어 Rust의 target 은 옆에 Cargo.toml 이 있을 때 검색 결과에 표시\n- 경로나 정규식으로 결과를 좁히거나, 90일 넘게 수정하지 않은 프로젝트 만 골라 볼 수 있\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38035,
+   "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
+   "url": "https://news.hada.io/topic?id=38035",
+   "publishedAt": "2026-11-29T09:40:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Grok Bot 팀의 Lauren Tan은 한 달에 PR 약 3,000건을 프로덕션에 반영 함. 자는 동안에도 에이전트가 PR을 병합할 수 있는 환경을 갖추는 데 6개월이 걸렸음\n- 에이전트는 기존 코드의 편법도 표준처럼 따라 하므로, 반복되는 리뷰 지적을 API 설계와 린트 규칙에 반영 함. 예를 들어 Dune에서는 React의 useEffect 를 제품 코드에서 막아 같은 오용을 반복해서 잡는 일을 줄임\n- 에이전트가 앱을 직접 실행해 변경 사항을 검증하고, 리뷰어는 동작 영상, 스크린샷, 테스트 결과 를 확인함. 알림 흐름에는 TLA+를, 일부 알고리듬 검증에는 Lean을 실험적으로 사용함\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38039,
+   "title": "PocketBase가 GitHub를 떠남",
+   "url": "https://news.hada.io/topic?id=38039",
+   "publishedAt": "2026-11-29T10:31:37+09:00",
+   "author": "neo",
+   "originalUrl": "https://ganigeorgiev.com/pocketbase/pocketbase",
+   "content": "- PocketBase 저장소 가 별도의 새 사이트로 이전함\n- 앞으로 신규 개발 은 새 사이트에서만 진행됨\n- GitHub 미러 는 제공하지 않으며, 적어도 공지 작성자가 직접 유지 관리하는 미러는 없을 예정임\n- 기존 저장소에서 새 릴리스 알림 을 받던 사용자는 새 사이트에서 다시 구독해야 함\n- 보안 업데이트 알림 을 받던 사용자도 새 사이트에서 다시 구독해야 함\n 저장소 이전과 개발 위치\n- PocketBase 저장소가 새 저장소 로 이전함 \n- 앞으로 신규 개발 은 새 개발 사이트 에서만 진행됨\n- GitHub 미러 는 없을 예정이며, 공지 작성자는 적어도 자신이 유지 관리하\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38044,
+   "title": "도대체 무슨 일이 벌어지는지 이해하는 것의 중요성",
+   "url": "https://news.hada.io/topic?id=38044",
+   "publishedAt": "2026-11-29T12:33:26+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 소프트웨어 엔지니어의 중요한 역량은 예상 밖의 동작을 우연이나 신비로 받아들이지 않고, 원인을 끝까지 조사하는 능력 에 있음\n- 사소한 변경으로 오래된 버그가 사라지거나 시스템이 무작위로 작업을 누락한다면, 이를 넘어가도 된다는 신호가 아니라 더 깊은 문제의 단서 로 봐야 함\n- 문제를 곧바로 Claude에 넘기기보다 , 해답 주변의 실패 조건과 작동 원리를 직접 탐구해야 더 많이 배울 수 있음\n- 즉각적인 해결을 원하는 상사의 이해관계와 엔지니어 자신의 장기적 경력은 어긋날 수 있으므로, 학습할 여지 를 스스로 확보해야 함\n- 과거에\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38046,
+   "title": "유출된 Rosstat 데이터에서 러시아군 전쟁 사망자 50만 명 드러나",
+   "url": "https://news.hada.io/topic?id=38046",
+   "publishedAt": "2026-11-29T13:35:26+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 러시아 통계청 Rosstat 유출 자료 에서 2026년 9월 말까지 공식 사망 등록이 완료된 러시아군 전쟁 사망자 최소 49만 명 이 확인됨\n- Mediazona와 Meduza는 실명 사망자 명단, 상속 등록부, 다른 민사 등록 자료, 법원 판결, 공식 통계와의 교차 검증 을 근거로 유출 데이터가 진본이라고 판단함\n- 군인 사망자는 단일 항목으로 집계되지 않아 사망 원인, 직업, 법원 사망 선고, 사망 장소 를 조합해 식별했으며, 2022년 LPR와 DPR 민병대의 손실은 집계에서 거의 빠져 있음\n- 사망 등록 지연과 실종자 를 반영한 실제 러시아군 사망자 추정치는 202\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38048,
+   "title": "Kmart 쇼핑객 여러분, 매장 방송으로 흘러나오던 음악",
+   "url": "https://news.hada.io/topic?id=38048",
+   "publishedAt": "2026-11-29T14:32:26+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Kmart는 매달 새 테이프 를 받아 매장 방송으로 하루 종일 재생했으며, 이 사이트에서 당시 테이프를 들을 수 있음\n- 1989~1999년 Kmart에서 근무한 전 직원 이 테이프 대부분을 보관했다가 Internet Archive 에 업로드함\n- 초기 공급사는 Tape-Athon 이었으며, 1991년 12월부터 Tower Sound & Communications 가 테이프를 공급함\n- 1990년에는 약 75분 분량의 이지 리스닝 카세트가 매달 도착했고, 1992년에는 약 90분짜리 월간 카세트와 주간 테이프가 공급됨\n- 테이프를 선택하면 Internet Archive에서 직접 스트리밍 하며, Blue Light Special 은 임\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-11-29T03:58:14+09:00",
+ "updatedAt": "2026-11-29T16:13:36+09:00",
  "counts": {
-  "items": 1,
-  "candidates": 1,
-  "aiGuess": 1
+  "items": 21,
+  "candidates": 21,
+  "aiGuess": 8
  },
- "status": "ok"
+ "status": "ok",
+ "gaps": [
+  {
+   "between": [
+    "2026-11-29T03:34:17+09:00",
+    "2026-11-29T05:38:21+09:00"
+   ]
+  }
+ ]
 }
