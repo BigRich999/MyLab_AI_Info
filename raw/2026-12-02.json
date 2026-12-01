@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-02",
+ "window": "2026-12-01 03:00 ~ 2026-12-02 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-01T10:51:33+09:00",
+   "rssUpdated": "2026-12-01T10:00:03+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-12-01T05:43:38+09:00",
+   "rssNewest": "2026-12-01T10:00:03+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 38145,
+   "title": "Anthropic의 암호분석 결과, 논문 제목 유출",
+   "url": "https://news.hada.io/topic?id=38145",
+   "publishedAt": "2026-12-01T05:43:38+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anthropic의 암호분석 결과 와 관련해 유출된 논문 제목이 공개됨\n- 제목은 준다항 시간 양자 알고리듬 을 다룸\n- 알고리듬의 대상으로 정수 격자(integral lattices) 가 포함됨\n- 또 다른 대상은 낮은 랭크의 모듈 격자(module lattices) 임\n- 모듈 격자의 기반 환은 2의 거듭제곱 차수 원분환(power-of-two cyclotomic rings) 으로 한정됨",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38146,
+   "title": "다리오 아모데이: 우리는 최첨단 AI 개발의 속도를 조절해야 한다, 2부",
+   "url": "https://news.hada.io/topic?id=38146",
+   "publishedAt": "2026-12-01T05:46:38+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anthropic은 모델 가중치 보호와 안전성을 높이기 위해 차기 모델의 사전학습을 11월에서 1월로 최소 6주 연기 함. 기준을 충족하지 못하면 더 미룰 수 있으며, 소규모 내부 연구는 계속함\n- 새 최첨단 모델의 학습을 마친 뒤 첫 14일 동안 그 모델을 후속 모델의 성능을 높이는 연구에 투입하지 않는 실험 을 시작할 예정임\n- 업계에는 같은 용도의 대기 기간을 60~90일로 법제화 하자고 제안함. 모델이 다음 모델을 만드는 주기가 빨라질수록 사람이 검토하고 안전장치를 보강할 시간을 확보하려는 취지임\n- 공개 출시뿐 아니라 기업 내부의 모델 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38147,
+   "title": "RTX 5090 하나에 1972년까지 전 세계에서 생산한 것보다 많은 트랜지스터가 들어 있음",
+   "url": "https://news.hada.io/topic?id=38147",
+   "publishedAt": "2026-12-01T05:49:38+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- RTX 5090 의 로직 트랜지스터 922억 개는 전 세계 누적 생산량 추정 곡선의 약 1972년 수준 에 해당함\n- 스마트폰, PC, GPU, 슈퍼컴퓨터의 트랜지스터 수를 역대 전 세계 누적 생산량 과 비교해, 기기 하나가 과거 어느 시점까지의 생산량과 맞먹는지 계산함\n- 전 세계 생산량은 실측 전수조사가 아니라 공개 기준점 5개 사이의 로그 선형 보간 으로 추정하며, 2018년 이후는 외삽함\n- 로직 수와 기기 전체 추정치 를 구분하며, 전체 수치에는 DRAM, NAND 등도 반영함\n- 비교 연도는 근삿값 이며, 생산량의 불확실성이 약 2~10배에 이르므로 소수점 연도\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38148,
+   "title": "AI는 이제 나보다 똑똑하다",
+   "url": "https://news.hada.io/topic?id=38148",
+   "publishedAt": "2026-12-01T05:52:38+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- tinygrad를 만든 조지 호츠(지오핫)는 작은 코드 블록에서는 Astra 6.2가, GPU 커널 작성에서는 Gemini Neon이 자신보다 나은 결과 를 냈다고 봄. 같은 프로그래밍 과제를 맡긴 모델 중 Astra만 숨겨진 테스트를 모두 통과함\n- Fable 5.2가 여러 Opus 에이전트를 지휘 해 tinygrad 기반 서버를 만들었고, 벤치마크를 반복하며 개선한 끝에 호츠가 제한된 시간 안에 직접 만들 수 있는 것보다 성능이 좋은 결과를 냄\n- GPT-5.4 / Opus 4.8 시기에 예상했던 성능 정체를 재고하며, 강화학습 환경 개선 과 데이터 효율 향상 에 여전히 큰 여지가 있다고 판단함\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38149,
+   "title": "Heretic 개발자 필립 에마누엘 바이트만, 숨진 채 발견",
+   "url": "https://news.hada.io/topic?id=38149",
+   "publishedAt": "2026-12-01T06:33:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "Heretic 개발자 필립 에마누엘 바이트만, 숨진 채 발견",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38150,
+   "title": "Heretic 개발자 Philip Emanuel Weidmann, 보팔에서 숨진 채 발견",
+   "url": "https://news.hada.io/topic?id=38150",
+   "publishedAt": "2026-12-01T06:36:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 인도 보팔에서 약 10년간 거주한 45세 독일인 IT 엔지니어 Philip 이 자택의 잠긴 방에서 숨진 채 발견됨\n- 경찰은 자살 가능성 을 의심하고 있으나, 정확한 사망 경위는 부검 결과와 다른 증거를 검토한 뒤 확인할 예정임\n- 아내가 장시간 응답이 없는 남편을 경찰에 신고했으며, 출동한 경찰이 잠긴 문을 강제로 열고 시신을 발견함\n- 아내는 잦은 다툼과 사건 이틀 전 이혼 요구를 진술했지만, 경찰은 부부 갈등을 확정된 원인으로 보지 않고 모든 가능성을 조사 중임\n- 현장에서 유서는 발견되지 않았으며 , 경찰은 변사 사건으로 등록해 가족과\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38151,
+   "title": "CrowdGPT - 커뮤니티가 함께 학습시키는 AI",
+   "url": "https://news.hada.io/topic?id=38151",
+   "publishedAt": "2026-12-01T07:07:12+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- CrowdGPT 는 사람들이 이미 보유한 컴퓨터의 연산 자원으로 하나의 공유 AI 모델을 학습하는 커뮤니티 프로젝트로, 새 데이터센터 없이 완전히 개방된 AI를 만드는 것을 목표로 함\n- 참여 기기는 공개 데이터로 로컬 학습 을 수행하고 가중치 변화량만 서버에 전송하며, 서버는 검증을 통과한 업데이트를 평균해 전역 모델에 반영함\n- 개인 파일이나 브라우저 기록 대신 공개 데이터셋의 10MB 조각 을 사용하며, 클라이언트 소스와 모델 가중치를 누구나 확인할 수 있도록 공개함\n- Windows, Linux, macOS에서 참여할 수 있고 여러 GPU 백엔드를 지\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38152,
+   "title": "DoorDash, 정확도 손실 없이 LLM 검색 비용 98% 절감",
+   "url": "https://news.hada.io/topic?id=38152",
+   "publishedAt": "2026-12-01T07:10:07+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- DoorDash는 추론과 검색을 분리한 DSG(Decoupled Search Grounding) 를 구축해 검색 의도 이해(QIU) 평가에서 내장 검색과 같거나 소폭 높은 정확도를 유지하면서 검색 비용을 98% 이상 절감 함\n- MCP 호환 공용 게이트웨이 에서 검색 제공자, 장애 시 대체 순서, 캐시 정책, 검색 깊이를 관리해 추론 모델과 검색 백엔드를 독립적으로 교체할 수 있음\n- 검색 전에 정확 일치 캐시와 의미 기반 캐시 를 확인하고 여러 워크로드가 결과를 공유하며, 캐시가 채워진 평가에서는 평균 지연 시간이 68% 줄어듦 \n- 검색 근거를 구조화된 도구 응답 으로 반\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38153,
+   "title": "Behringer, 37년 만에 독일 개발센터 폐쇄",
+   "url": "https://news.hada.io/topic?id=38153",
+   "publishedAt": "2026-12-01T07:34:58+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 직원들에 따르면 Behringer와 Music Tribe가 독일 Willich 개발센터를 폐쇄 하며, 현지에서 근무하는 Wing 믹싱 콘솔 개발자들 도 영향을 받음\n- Amazona.de가 입수한 정보에 따르면 현지 전 직원이 해고 통지 를 받았으며, 상당수는 복귀 의무가 없는 근무 면제 상태에 들어간 것으로 전해짐\n- 직원들은 CEO Uli Behringer가 폐쇄 이유로 사업상 이유가 아닌 개인적 이유 를 들었다고 전함\n- 직원들은 기존에 없던 사업장 종업원평의회(works council) 설립을 추진 중이며, 과거에도 평의회를 만들려 하면 사업장을 폐쇄하겠다는 위협을 받았다고 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38154,
+   "title": "British Airways, SSL 인증서 만료로 오늘 Wi-Fi 이용 불가",
+   "url": "https://news.hada.io/topic?id=38154",
+   "publishedAt": "2026-12-01T07:37:58+09:00",
+   "author": "neo",
+   "originalUrl": "https://twitter.com/andrewjscott/status/2127358922671497266",
+   "content": "- Andrew J Scott이 당일 British Airways 기내 Wi-Fi 를 이용할 수 없었다고 전함\n- Scott이 지목한 장애 원인은 SSL 인증서 만료 이며, 인증서는 나흘 전에 만료됐다고 함\n- Scott은 해결에 정확히 5분 이면 충분하다며 CTO를 해고해야 한다고 비판함\n- 최근 잇따르는 사이버보안 문제 속에서 벌어진 상황이라 Scott은 특히 아이러니하게 받아들임\n- British Airways의 Starlink 전환 에는 안도감을 드러냄\n 기내 Wi-Fi 장애와 인증서 만료\n- Andrew J Scott은 X 게시물 에서 당일 British Airways 기내 Wi-Fi를 이용할 수 없었다고 전함\n- Scott에 따르면 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38155,
+   "title": "혼자 만든 웹 MMORPG가 누적 9만 시간을 넘기며 겪은 일들",
+   "url": "https://news.hada.io/topic?id=38155",
+   "publishedAt": "2026-12-01T08:44:12+09:00",
+   "author": "vanguard7578",
+   "originalUrl": null,
+   "content": "배경\n 3달 전 VPS 부하테스트(https://news.hada.io/topic?id=33027)를 올렸던 1인 개발자입니다.\n 스팀 출시 대신 “첫 게임을 끝까지 만들어 출시해 보는 것”을 목표로 무료 웹 MMORPG(모닥 온라인)를 열었습니다. 8월 중순 오픈 이후 12월 1일까지의 성과와, 혼자 라이브 서비스를 운영하며 어려웠던 점을 포스트모템으로 정리했습니다.\n 8월~12월 성과\n- 누적 9만 시간 돌파: 직업 레벨 10 이상 2,650개 계정에서 누적 95,060시간 달성 (초기 추정치 제외 실측 기준)\n- 대규모 월드 레이드: 최고 동접 239명 기록 이후 마장기·쌍둥이 사슴\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38156,
+   "title": "Advent of Code 2026 - 12월 1일 첫 퍼즐 공개 예정",
+   "url": "https://news.hada.io/topic?id=38156",
+   "publishedAt": "2026-12-01T09:02:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Advent of Code 2026 의 첫 퍼즐은 12월 1일에 공개될 예정임\n- 공개 시각은 자정 임\n- 시간 기준은 미국 동부 표준시(EST) 임\n- EST의 UTC 시차는 UTC-5 임\n- 페이지에는 공개까지 남은 시간을 보여주는 카운트다운 이 표시되어 있음\n 첫 퍼즐 공개 일정\n- 첫 퍼즐 은 12월 1일 자정 EST(UTC-5)에 열릴 예정임\n- 페이지에는 카운트다운 과 문자로 그린 그림이 표시되어 있음",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38158,
+   "title": "Show GN: Floaterm: Float AGI Project (플로텀) - 세션이 바뀌어도 기억과 할 일을 이어받는 맥용 터미널",
+   "url": "https://news.hada.io/topic?id=38158",
+   "publishedAt": "2026-12-01T09:17:04+09:00",
+   "author": "floatdo",
+   "originalUrl": null,
+   "content": "직접 만든 걸 올려요\n Floaterm: Float AGI Project, 한국어로는 플로텀이라고 불러요\n 써보면서 느낀 건 모델보다 AI가 이어받아 쓰는 기억이 더 중요하다는 거예요\n 그래서 세션이 바뀌거나 압축·재시작돼도 기억과 할 일을 그대로 이어받게 만들었어요\n 왜 만들었나요 \n Claude Code 세션을 여러 개 돌리다 보니 어느 창이 뭘 하는지, 누가 내 답을 기다리는지 놓치는 일이 잦았어요\n Ghostty를 포크해서 패널마다 Claude Code 세션을 띄우고, 컨트롤러로 정한 패널 하나가 나머지를 보게 했어요\n 기존 터미널·멀티플렉서와 다른 점은 세션 쪽\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38159,
+   "title": "Astrobook - Astro 기반의 가벼운 Storybook 대안",
+   "url": "https://news.hada.io/topic?id=38159",
+   "publishedAt": "2026-12-01T09:30:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 버튼, 입력창 같은 UI 컴포넌트를 앱 전체와 분리해 브라우저에서 확인 하는 도구\n- 컴포넌트의 상태나 설정을 예제로 만들어서 모아보는게 가능\n- React, Vue, Svelte, Solid, Preact, Lit, Astro 컴포넌트를 한 카탈로그에 담을 수 있음\n- .stories.* 파일을 자동으로 찾아 사이드바에 표시함. 예를 들어 버튼 하나에 기본형과 보조형을 정의해 두면 각각의 렌더링을 확인할 수 있음\n- Storybook의 Component Story Format 3 일부 를 지원함. args 로 예제에 전달할 props를 정하고, decorators 로 배경이나 테두리 같은 스타일을 입힐 수 있음\n- 독립 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38160,
+   "title": "Anthropic의 격자 암호 연구 결과에 대한 CIRG의 초기 평가",
+   "url": "https://news.hada.io/topic?id=38160",
+   "publishedAt": "2026-12-01T09:32:03+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 독립 암호학자 그룹 CIRG(Cryptography Incident Review Group) 는 Anthropic의 새 양자 알고리듬을 현행 양자내성암호 표준인 ML-KEM과 ML-DSA 에 적용하면, 이미 실용 범위를 벗어난 기존 공격보다도 훨씬 많은 연산이 필요하다고 평가함\n- 연구의 의미는 일부 Ring-LWE와 Module-LWE 문제에서 특정 매개변수가 커질수록, 공격에 필요한 계산량이 기존에 알려진 방법보다 느리게 늘어난다 는 데 있음. 현행 표준은 그 매개변수를 고정하고 다른 값을 늘려 보안 수준을 높임\n- Anthropic은 주요 격자 암호에 대한 고전적 공격 이나 비구조화 격자에 대한 양자 공격에서는 개선을 찾지 못했으며, 다른 결과들은 비구조화 격자 암호의 이론적 기반을 강화함\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38161,
+   "title": "미래에 대한 통제권은 인간에게 남아 있어야 한다",
+   "url": "https://news.hada.io/topic?id=38161",
+   "publishedAt": "2026-12-01T09:34:32+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- OpenAI는 인간의 역량과 통제권 을 보장하기 위해 더 똑똑한 AI 개발을 계속하되, 초지능이 인간보다 얼마나 뛰어나질 수 있는지에는 한계를 두어야 한다고 밝힘\n- AI 개발사들이 경쟁을 이어가면서도 초지능 개발에 적용할 공통 안전 기준 을 마련하자고 제안함. 안전 검증에 시간을 쓰는 기업이 경쟁에서 불리해지지 않도록 하려는 취지임\n- 공통 기준의 원칙으로 인간 대비 초지능 능력의 조정 가능한 한계 와, 단계별 능력 임계값을 넘기 전 충분한 안전장치를 입증할 의무를 제안함\n- 모델 IQ에 가장 가까운 근사치로 보는 퍼플렉서티(perple \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38162,
+   "title": "에이전트 하네스 비쥬얼 가이드",
+   "url": "https://news.hada.io/topic?id=38162",
+   "publishedAt": "2026-12-01T09:38:33+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 에이전트 하네스 는 모델이 요청한 도구를 실행하고, 그 결과를 모델에 돌려주며, 작업 기록을 저장하는 실행 환경임. 같은 모델도 하네스에 따라 쓸 수 있는 도구와 작업을 이어가는 방식이 달라짐\n- TinyAgent와 Pi 는 공통 기반인 추론/행동/관찰 반복 구조를 보여주며, Pi는 여기에 대화 압축, 세션 분기, 정밀 편집, 실행 중 지시 변경을 더함\n- OpenCode 는 에이전트 실행을 터미널에서 분리해 여러 클라이언트가 세션을 공유하며, 코드로 도구 호출을 묶고 하위 에이전트로 탐색 문맥을 격리함\n- Hermes와 OpenClaw 는 코딩 기능에 개인 비서\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38163,
+   "title": "Show GN: 고팡 HWP→HWPX - 공공문서 1,061건을 한글 저장본과 같게 바꾸는 웹 변환기",
+   "url": "https://news.hada.io/topic?id=38163",
+   "publishedAt": "2026-12-01T09:48:31+09:00",
+   "author": "p14jeffwest",
+   "originalUrl": null,
+   "content": "웹 브라우저에서 웹어셈블리를 이용해서 HWP 파일을 HWPX로 자동 변환하는 도구입니다.\n 한글 프로그램이나 설치 없이, 파일을 서버에 올리지 않고 브라우저 안에서 바꿉니다. 무료이고 가입이 없습니다.\n 만든 이유 \n- 11월 초 정부 문서의 HWPX 전환이 화제가 되면서, 예전 HWP를 HWPX로 바꾸는 도구가 부족하다는 이야기가 나왔습니다.\n- 한컴이 내놓은 변환기는 한글이 깔린 윈도 PC가 있어야 합니다. 웹 변환 사이트들은 문서를 서버로 올립니다. 공문서를 올리기는 꺼려졌습니다.\n- 처음에는 오픈소스 rhwp의 내보내기 기능을 썼습니다. 한글\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38164,
+   "title": "Windows는 지금까지 삭제한 모든 사진의 썸네일을 보관함",
+   "url": "https://news.hada.io/topic?id=38164",
+   "publishedAt": "2026-12-01T09:50:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 윈도우의 파일 탐색기가 미리보기를 만든 사진은 원본을 삭제한 뒤에도 썸네일이 캐시에 남을 수 있음 \n- 디지털 포렌식에서는 썸네일 캐시를 단서로 활용할 수 있음 . Windows에는 앱 실행 기록, USB 저장장치 연결 이력, 최근에 연 파일도 각각 남을 수 있음\n- 저장된 Wi-Fi 네트워크는 설정에서 확인 가능하고, 클립보드 기록 을 켜 두면 최근에 복사한 내용을 다시 볼 수 있음\n- 썸네일 캐시와 최근 파일 목록은 Windows 기본 도구로 지울 수 있음 . 썸네일은 탐색기에서 폴더를 다시 열면 생성될 수 있음\n- 삭제한 사진의 썸네일 확인 \n- Win + R 에서\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38165,
+   "title": "실제로 학습에 도움이 되는 노트 필기법",
+   "url": "https://news.hada.io/topic?id=38165",
+   "publishedAt": "2026-12-01T10:00:03+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 나중에 참고할 기록이 필요하다면 빠짐없이 적는 게 좋음. 내용을 이해하고 기억하려면 핵심을 골라 자기 말로 정리하고, 이미 아는 내용과 연결 하는 과정이 도움이 됨\n- 종이 필기 는 타이핑보다 느리기 때문에 중요한 정보를 먼저 골라야 하며, 이 과정이 학습을 지원함. 디지털 기기를 쓰더라도 그대로 옮겨 적기보다 핵심을 선별하고 재구성해야 함\n- Cornell 필기법 은 페이지를 본문 노트, 단서, 요약으로 나눠 정보를 여러 방식으로 처리하게 함. 마인드맵, 그림 중심 필기, 개요 작성도 깊이 있는 정보 처리를 돕는 근거 기반 방법임\n- 복\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  }
+ ],
+ "gaps": [
+  {
+   "between": [
+    "2026-12-01T02:38:31+09:00",
+    "2026-12-01T05:43:38+09:00"
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-01T10:51:33+09:00",
+ "counts": {
+  "items": 20,
+  "candidates": 20,
+  "aiGuess": 11
+ },
+ "status": "ok"
+}
