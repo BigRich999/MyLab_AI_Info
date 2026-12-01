@@ -11,6 +11,15 @@
    "rssOldest": "2026-12-01T05:43:38+09:00",
    "rssNewest": "2026-12-01T10:00:03+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-02T03:58:14+09:00",
+   "rssUpdated": "2026-12-02T02:38:18+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-12-01T11:36:49+09:00",
+   "rssNewest": "2026-12-02T02:38:18+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -253,6 +262,246 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 38174,
+   "title": "정수 격자와 모듈 격자를 위한 은하급 준다항 시간 Quantum Algorithms [pdf]",
+   "url": "https://news.hada.io/topic?id=38174",
+   "publishedAt": "2026-12-01T11:36:49+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "정수 격자와 모듈 격자를 위한 은하급 준다항 시간 Quantum Algorithms [pdf]",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38178,
+   "title": "Show GN: HimitsuObfuscator - LLVM 17 기반의 GPL 제약 없는 화이트리스트 방식 C/C++ 난독화 도구",
+   "url": "https://news.hada.io/topic?id=38178",
+   "publishedAt": "2026-12-01T13:23:42+09:00",
+   "author": "mushstory",
+   "originalUrl": null,
+   "content": "난독화를 지나치게 광범위하게 적용하면 빌드 오류나 예상치 못한 런타임 오류가 발생할 수 있습니다.\n HimitsuObfuscator는 모든 난독화 패스에 화이트리스트를 적용했습니다. 안전성이 확인된 명령어에만 난독화를 적용하여 빌드와 프로그램의 안정성을 유지하도록 설계했습니다.\n 상업적 이용에 제약을 줄 수 있는 GPL, AGPL 및 기타 라이선스를 사용하지 않고 개발했습니다.\n 사용법\n # download obfuscator curl -LO https://github.com/HimitsuShell/HimitsuObfuscator/releases/download/v2.1.0/himitsu_obfuscator.tar tar -xvf himi \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38179,
+   "title": "usb2shell: USB 연결만으로 Linux에서 root 권한 획득",
+   "url": "https://news.hada.io/topic?id=38179",
+   "publishedAt": "2026-12-01T13:32:50+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- CVE-2026-98232 취약점은 Linux에서 조작된 USB 저장장치를 연결하면, 로그인이나 마운트 없이 자동 장치 인식 과정에서 root 권한으로 코드를 실행할 수 있음\n- 패치하지 않은 Linux 6.5 이상 에서 USB 대용량 저장장치 지원이 활성화되어 있고, 공격자가 USB 포트에 잠시 물리적으로 접근할 수 있으면 노출되며, 사용자 조작이나 마운트는 필요 없음\n- 공격 장치는 커널 스택 최대 64바이트 유출 과 스택 1바이트 덮어쓰기 가 가능하며, 실제 USB 포트와 기본 Debian 커널을 사용한 실증에서 KASLR이 켜진 상태로 root 명령 실행에 성공함\n- And\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38180,
+   "title": "Show GN: Unmouse - 마우스 클릭을 대신해주는 MacOS 단축키 유틸",
+   "url": "https://news.hada.io/topic?id=38180",
+   "publishedAt": "2026-12-01T14:14:45+09:00",
+   "author": "21919",
+   "originalUrl": null,
+   "content": "tl;dr: 활성 상태인 창 내에 클릭 가능한 요소들에 라벨을 생성하여, 키보드 단축키 입력으로 마우스 클릭을 대신하게 하는 앱 \n 설치: brew install --cask gincheong/tap/unmouse \n 이전에 Shortcat이나, Homerow같이 마우스 클릭을 대신하는 유틸들이 이곳에 소개된 적이 있고 즐겨 사용하시는 분들이 많이 있는 걸로 알고 있습니다.\n 개인 경험으로\n Shortcat은 실수로 활성화 단축키를 해제해놓고 메뉴 바에서 아이콘을 사라지게 만들었다가, 메뉴 바 아이콘을 복원하는 방법이 없어서 앱에 접근이 불가능해져서 사용을 그만두게 되었구요\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38181,
+   "title": "트레이딩 주문 UI에서 찾은 위험한 동작 5가지와 고친 방법",
+   "url": "https://news.hada.io/topic?id=38181",
+   "publishedAt": "2026-12-01T15:03:22+09:00",
+   "author": "bonguynvan",
+   "originalUrl": null,
+   "content": "- 트레이딩 화면의 주문 UI를 실제 브로커처럼 써 보며 찾은 문제 정리. 차트는 멀쩡하게 그려지지만 돈이 걸리면 위험한 동작들\n- 기능별 테스트는 모두 통과했고, 문제는 종목 변경·연결 끊김·주문 거절처럼 기능과 기능 사이 에 있었음\n- 글쓴이가 만드는 오픈소스 차트 라이브러리(TradeCanvas, MIT)에서 나온 사례임\n 1. 버튼의 가격과 계산하는 가격이 다름 \n- 시장가 매수 버튼에는 ask가 보이는데 금액·검증·전송은 마지막 체결가 기준이었음\n- 호가가 있으면 매수는 ask, 매도는 bid로 통일. bid가 ask보다 높은 호가는 한쪽이 늦은 것으로 보\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38182,
+   "title": "Show GN: 국내 스타벅스 와이파이 인증창 스킵하고 바로 연결시켜주는 macOS 도구 만들었습니다",
+   "url": "https://news.hada.io/topic?id=38182",
+   "publishedAt": "2026-12-01T15:09:03+09:00",
+   "author": "kecan0406",
+   "originalUrl": null,
+   "content": "안녕하세요\n 국내 스타벅스 와이파이 인증창 스킵하고 바로 연결시켜주는 macOS 도구 만들었습니다\n brew install kecan0406/freepass-wifi/freepass-wifi\n freepass-wifi on\n 이렇게 켜두면 스타벅스 와이파이에 연결하면 동의 창 안띄우고 바로 와이파이 잡힙니다\n 스벅에서 가끔 연결이 자주끊길때가 있는데, 그때마다 동의 계속 물어보고 광고 뜨는거때문에 만들었어요\n 스타를 주신다면 brew install freepass-wifi 되도록 만들겠습니다\n 감사합니다.",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38183,
+   "title": "논문 작성은 더 이상 능력의 신호가 아니다",
+   "url": "https://news.hada.io/topic?id=38183",
+   "publishedAt": "2026-12-01T15:32:50+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI 에이전트 로 그럴듯한 논문을 작성하기 쉬워지면서, 논문 작성 자체는 더 이상 높은 능력을 보여주는 신호가 되지 못함\n- Daniel Lemire는 어려운 문제를 연구할 때 그래프, 표, 논의를 갖춘 PDF 논문 을 AI 에이전트에 작성시키며, 이틀에 한 편 이상도 쉽게 만들 수 있다고 봄\n- 과거에는 생산성이 높은 교수도 직접 쓴 탄탄한 원고가 연 5편 정도 였을 만큼 논문 작성에 손이 많이 갔음. 최근 글쓴이가 편집을 맡은 학술지에서는 주간 투고량이 최대 112편 까지 늘었음\n- 박사학위 논문 같은 긴 문서도 같은 변화를 겪으며, 사회적 규범의 적\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38184,
+   "title": "Advent of Puzzles - 논리 퍼즐 25개로 구성된 어드벤트 캘린더",
+   "url": "https://news.hada.io/topic?id=38184",
+   "publishedAt": "2026-12-01T17:31:15+09:00",
+   "author": "neo",
+   "originalUrl": "https://adventofpuzzles.io/2026/day/1",
+   "content": "- Advent of Puzzles 는 12월 1일부터 25일까지 매일 하나씩 즐기는 인터랙티브 논리 퍼즐 캘린더임\n- 전체 일정은 25일간 25개 퍼즐 로 구성됨\n- 첫날 퍼즐은 Connect Dots 이며, 제공된 페이지에서 바로 플레이할 수 있음\n- 둘째 날 퍼즐은 12월 2일 에 열리며, 공개까지 남은 시간을 카운트다운으로 표시함\n- 제공된 페이지에서 3일차부터 25일차까지 의 퍼즐은 잠겨 있음\n 퍼즐 구성과 공개 일정\n- 12월 1~25일 에 걸쳐 총 25개의 인터랙티브 논리 퍼즐을 하루 하나씩 제공함\n- 1일차 Connect Dots 는 플레이 가능한 상태임\n- 2일차 는 12월 2일 공개 예정으로\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38185,
+   "title": "Show GN: KoTag Guard - 위인명과 고객명을 구분해 마스킹하는 로컬 한국어 LLM 프록시",
+   "url": "https://news.hada.io/topic?id=38185",
+   "publishedAt": "2026-12-01T17:37:11+09:00",
+   "author": "gogamza",
+   "originalUrl": null,
+   "content": "최근 채용, 면접 과정을 지켜보면서 \"요즘 면접관들도 지원자 이력서를 검토하거나 질문을 정리할 때 LLM을 꽤 많이 쓰지 않을까?\" 하는 생각이 들었습니다. 그런데 막상 외부 LLM에 이력서를 그대로 넣자니 지원자의 이름, 연락처, 주소 같은 개인정보가 외부로 유출될 수 있고, 그렇다고 매번 수작업으로 가명 처리를 하거나 아예 LLM 사용을 막아버리면 오히려 업무 효율을 크게 저해하는 문제가 생깁니다.\n 이 문제를 프록시로 자동화해 보려 해도 한국어 환경에서는 두 가지 걸림돌이 있습니다. 정규식만으로는 이력서나 대화 속 한국어 인명과 비정형 주소를 잡기 어렵고, 반대로 일반 NER 모델을 붙이면 \"이순신 장군의 명량해전 전략 알려줘\" 같은 일반 지식 질의에서도 위인명이나 공개 지명까지 마스킹해 LLM의 답변 품질이 떨어집니다.\n 이를 위해 로컬에서 동작하는 오픈소스 한국어 LLM 개인정보 보안 프록시 KoTag Guard 와 전용 모델 kotag-guard-0.8B 를 공개합니다.\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38186,
+   "title": "보안은 늘 다음 차례였다 – AI 업무 환경 보안 점검표를 만들고 건네기까지",
+   "url": "https://news.hada.io/topic?id=38186",
+   "publishedAt": "2026-12-01T19:32:40+09:00",
+   "author": "tedkim",
+   "originalUrl": null,
+   "content": "- AI로 일하는 속도를 높이는 데 집중하는 동안 보안은 늘 새 기능 다음 순서로 밀림 \n- Johann Rehberger가 말한 \"일탈의 정상화\"처럼, 임시 지름길이 기준이 되고 공격당한 적 없다는 사실을 안전하다는 뜻으로 착각하는 상태\n- 밀린 원인을 의지 부족보다 \"어디까지 하면 충분한가\"를 정할 기준이 없었던 데서 찾고, 점수로 재고 주기적으로 다시 재는 점검표를 만듦\n- 비슷한 고민을 먼저 한 사례를 뼈대로 삼음 \n- martinfowler.com의 Korny Sietsma 글, Trail of Bits가 공개한 Claude Code 설정, Simon Willison의 lethal trifecta, Meta의 R\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38187,
+   "title": "Netflix, GlowNet으로 저품질 미디어를 제작용 HDR로 변환",
+   "url": "https://news.hada.io/topic?id=38187",
+   "publishedAt": "2026-12-01T19:46:25+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- GlowNet 은 압축된 저품질 SDR 이미지와 영상을 비압축 고품질 장면 참조 데이터로 재구성하며, 압축 흔적 제거부터 16비트 변환, 다이내믹 레인지와 색역 확장, 4K 업스케일링까지 하나의 워크플로로 처리함\n- 화면에서 보기 좋은 결과를 넘어 ACES2065-1 데이터를 직접 생성해, 합성/VFX/색보정 과정에서 노출과 색을 유연하게 조정할 수 있는 제작용 소재를 만드는 데 초점을 맞춤\n- 구조/장면/색상 엔진 으로 작업을 분리해 화질 복원과 색조 변환의 목표 충돌을 줄임. 다만 기록되지 않은 실제 빛을 정확히 되찾는 것이 아니라, 그럴듯한 장면 참조 표현을 추정함\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38188,
+   "title": "동형 암호화된 Llama 3.1 8B, 초당 1.7토큰으로 실행",
+   "url": "https://news.hada.io/topic?id=38188",
+   "publishedAt": "2026-12-01T19:49:25+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Bel 은 질문을 암호화한 상태로 처리하고 답변을 생성하는 채팅 도우미임\n- 입력한 메시지를 토큰으로 분할 한 뒤 각 토큰을 기기에서 암호화하고, Bel이 암호화된 토큰을 처리함\n- 답변은 브라우저에서 복호화 하며, 서비스 측에 따르면 프롬프트와 답변을 모두 볼 수 없음\n- 응답 속도는 일반적인 비암호화 LLM보다 느리며, 서비스 본문 기준 초당 약 2토큰 임\n- 현재 연구 프리뷰 단계로, 실제 민감한 데이터를 입력하지 말아야 함\n 암호화된 채팅 처리 방식\n- Bel 은 사용자의 질문이 암호화된 상태를 유지하면서 답변하는 채팅 도우미임\n- 메시지 처리\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38189,
+   "title": "Hetzner Inference API - EU에서 호스팅하는 OpenAI 호환 AI 추론 API",
+   "url": "https://news.hada.io/topic?id=38189",
+   "publishedAt": "2026-12-01T20:33:08+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Hetzner Inference API 는 자체 EU 데이터센터에서 오픈 웨이트 모델을 실행하며, 구독료 없이 실제 사용량에 따라 과금함\n- 데이터 무보관 정책으로 프롬프트와 응답을 저장하거나 모델 학습에 사용하지 않으며, 프롬프트 캐싱에 필요한 일부 내용만 RAM에 잠시 보관한 뒤 자동 폐기함\n- OpenAI 및 Anthropic API 호환 인터페이스 로 기존 도구를 연결할 수 있지만, /v1/completions 와 /v1/batches 등 일부 엔드포인트는 지원하지 않음\n- GLM 5.3 Flash, GLM 5.3, Kolibri 1, BGE M3 를 제공하며, 채팅과 코딩부터 이미지 처리, 임베딩 생성까지 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38190,
+   "title": "붉은 머리카락, 마취 저항성을 높이는 유전자 변이와 연관됨(2024)",
+   "url": "https://news.hada.io/topic?id=38190",
+   "publishedAt": "2026-12-01T21:36:57+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 자연적인 붉은 머리카락과 관련된 MC1R 유전자 변이 가 마취제 반응과 통증 민감도에도 영향을 줄 수 있으나, 연구 결과는 아직 일치하지 않음\n- 2004년 소규모 연구에서는 붉은 머리카락과 해당 변이가 있는 사람이 마취제를 최대 20% 더 필요로 했음 . 반면 연관성을 찾지 못한 연구도 있음\n- 일부 연구에서는 붉은 머리카락을 가진 사람에게 국소마취제 리도카인 의 효과가 더 낮았으며, 특히 주사로 투여했을 때 차이가 컸음\n- 통증의 종류 에 따라 반응이 달랐음. 한 연구에서는 열과 추위에 더 민감했지만, 전기 자극에 대한 민감도는 검은 머\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38191,
+   "title": "Cloudflare, System One 추출 모델 Clairic의 가중치 공개",
+   "url": "https://news.hada.io/topic?id=38191",
+   "publishedAt": "2026-12-01T21:39:57+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Cloudflare가 비정형 데이터 추출 모델 Clairic의 개선 버전 과 90억 매개변수 경량 모델 Clairic-flash 를 공개함. 두 모델 모두 Workers AI에서 사용할 수 있으며 전체 가중치를 Hugging Face에 공개함\n- 일반 텍스트와 숫자 추출을 병렬 슬롯 자기회귀 생성 방식으로 바꿔 정확도를 높임. 각 필드가 독립적으로 토큰을 생성하면서 함께 처리되며, 소폭의 지연 증가를 감수하는 대신 추출 성능을 개선함\n- 이미지에 더해 PDF 추출 을 지원하며, 한 요청에서 이미지 또는 PDF 페이지를 합해 최대 4개까지 처리함. 여러 페이지에 흩어진 정보를 추출하고 품목별 데이터를 행 단위로 묶을 수 있음\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38194,
+   "title": "Bob의 회사",
+   "url": "https://news.hada.io/topic?id=38194",
+   "publishedAt": "2026-12-01T22:32:39+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 자동차 분야 틈새 소프트웨어 회사를 운영하는 Bob이라는 가상의 사례 에서, 경영자는 Claude와 Codex에 몰입한 뒤 엔지니어 16명 중 3명만 남기고 해고함\n- Bob은 주말에 에이전트에 요구사항을 말로 전달하고, 남은 엔지니어들은 월요일마다 쏟아지는 저품질 PR을 검토 함\n- 모델이 과거 수년에 걸쳐 알아내야 했던 지식을 이미 대부분 알고 있어, 인력을 대체하려는 도구가 동시에 회사 자체를 대체할 경쟁자의 진입 도 쉽게 만듦\n- 남은 엔지니어 3명도 이러한 위협을 알고 있으며, 의욕이 낮아 회사를 떠날 가능성 이 있음\n- 회사가 더 작고 나아\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38195,
+   "title": "Show GN: 순수 Swift HTML5·Readability 패키지 OozooHTML과 웹 리더에서 분리한 Swift 패키지 3종",
+   "url": "https://news.hada.io/topic?id=38195",
+   "publishedAt": "2026-12-01T23:29:58+09:00",
+   "author": "oozoofrog",
+   "originalUrl": null,
+   "content": "웹에서 본 글을 아이폰에서 오프라인 Markdown으로 읽고 싶어 12일간 iOS·macOS 앱 Ribbonpage(https://oozoofrog.dev/ribbonpage/support/ko/)를 만들었습니다. 기획과 디자인을 맡고 구현은 AI 코딩 에이전트와 함께 진행했으며, 앱 안의 추출·파싱·리더 모듈을 도메인별 SwiftPM 공개 저장소 3종으로 분리해 공개합니다.\n 공개 저장소 3종과 기술적 특징 \n- OozooHTML (https://github.com/oozoofrog/OozooHTML): WebKit·libxml2·JS 런타임 없이 Foundation만으로 구현한 WHATWG HTML5 토크나이저·트리 빌더, CSS 셀렉터( querySelector / querySelectorAll ), Mozilla Readability 0.6.0 포팅, Turndown 7.2.5 + GFM 변환기입니다. (iOS 16 / macOS 13, 테스트 40개)\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38197,
+   "title": "가짜 Meta Ads Manager 앱들이 App Store 심사 통과, 두 앱은 Apple 검색 광고 최상단에 노출",
+   "url": "https://news.hada.io/topic?id=38197",
+   "publishedAt": "2026-12-02T01:34:38+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 정상 업무 도구로 심사를 통과한 뒤 원격 스위치 로 Meta 로그인 화면을 활성화하는 사칭 앱들이 발견됨. 앱 업데이트 없이 동작을 바꿔 승인 당시와 다른 기능을 실행함\n- 2026년 11월 30일과 12월 1일, 서로 다른 사칭 앱이 Apple 검색 광고 최상단 에 올라 공식 Meta 앱보다 먼저 노출됨\n- 앱 내부 브라우저에서 실제 Facebook 로그인을 진행하게 한 뒤 인증된 세션 쿠키 를 가져가는 방식임. 비밀번호만 훔치는 공격과 달리, 사용자가 2단계 인증까지 마친 세션을 탈취함\n- 10개국 App Store 검색에서 2026년 11월 18~30일 출시된 유사 앱 19개 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38198,
+   "title": "목표는 효과가 없다. 자신의 가치관에 의지하라",
+   "url": "https://news.hada.io/topic?id=38198",
+   "publishedAt": "2026-12-02T02:35:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 목표 설정과 달성은 별개 이며, 원하는 결과를 정하는 것만으로는 일상이 바뀌지 않음\n- 새로운 목표를 이루려면 현재 활동 일부를 새로운 습관으로 대체 해야 하지만, 무엇을 포기할지 정하는 어려움 때문에 목표를 미루거나 잊기 쉬움\n- 목표 대신 삶을 무엇으로 채울지 에 집중하고, 관심 있는 삶의 영역별로 하루를 돌아보며 다음 날의 활동과 시간 배분을 정할 수 있음\n- 매일의 계획과 성찰은 자신의 가치관 을 파악하고, 스스로 원하는 일과 타인이 심어준 야망을 구분하는 기준이 됨\n- 삶의 내용에 집중하면 예상한 결과를 얻지 못해도 현재의 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38199,
+   "title": "양자내성암호는 여전히 안전하다",
+   "url": "https://news.hada.io/topic?id=38199",
+   "publishedAt": "2026-12-02T02:38:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anthropic이 격자 기반 암호 문제를 푸는 새로운 양자 알고리듬 연구 를 공개했지만, 순수 이론 연구로 현재 배포된 ML-KEM과 ML-DSA의 보안에는 영향을 주지 않음\n- 공격을 단순하게 구현해도 최소 수십억 개의 논리 큐비트 가 필요하며, 이를 실행할 양자컴퓨터는 아직 존재하지 않음\n- 새 공격은 실제 사용 중인 매개변수에서 기존 최선의 고전적 공격보다 훨씬 느리며 , 이론적 속도 향상은 극도로 큰 규모에서만 나타남\n- 이번 결과는 ML-KEM이나 ML-DSA의 근본적 결함 을 보여주지 않으며, 암호 표준은 개선된 공격에도 견디도록 보안 여유를\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
  "gaps": [
@@ -261,13 +510,19 @@
     "2026-12-01T02:38:31+09:00",
     "2026-12-01T05:43:38+09:00"
    ]
+  },
+  {
+   "between": [
+    "2026-12-01T10:00:03+09:00",
+    "2026-12-01T11:36:49+09:00"
+   ]
   }
  ],
- "updatedAt": "2026-12-01T10:51:33+09:00",
+ "updatedAt": "2026-12-02T03:58:14+09:00",
  "counts": {
-  "items": 20,
-  "candidates": 20,
-  "aiGuess": 11
+  "items": 40,
+  "candidates": 40,
+  "aiGuess": 20
  },
  "status": "ok"
 }
