@@ -1,0 +1,217 @@
+{
+ "date": "2026-12-03",
+ "window": "2026-12-02 03:00 ~ 2026-12-03 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-02T11:06:54+09:00",
+   "rssUpdated": "2026-12-02T09:51:24+09:00",
+   "entries": 16,
+   "added": 16,
+   "rssOldest": "2026-12-01T23:29:58+09:00",
+   "rssNewest": "2026-12-02T09:37:37+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 38200,
+   "title": "암호화의 종말? ‘AI가 RSA를 깼다’는 소문은 어떻게 퍼졌나",
+   "url": "https://news.hada.io/topic?id=38200",
+   "publishedAt": "2026-12-02T03:36:40+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI 기업이 2048비트 RSA를 해독했다는 소문 과 달리, Anthropic이 공개한 결과는 특정 양자내성 암호 제안을 겨냥한 순수 이론적 양자 알고리듬이었음\n- 새 양자 알고리듬은 일부 격자 문제에서 이론적 개선을 보였지만, 현행 ML-KEM과 ML-DSA에 적용하면 기존 공격보다 훨씬 많은 연산 이 필요함\n- 이론 컴퓨터과학자 Scott Aaronson 이 암호학에서 큰 결과가 나올 수 있다고 언급한 뒤, 소셜미디어에서 2048비트 RSA 해독설 이 퍼짐. Aaronson은 당시 구체적인 성과는 확인하지 못했다고 밝혔음\n- 32년 전 Shor의 알고리듬 도 양자컴퓨터를 이용한\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38201,
+   "title": "블랙프라이데이 직후, 주력으로 사용하던 Claude 모델 이용이 정지됐다",
+   "url": "https://news.hada.io/topic?id=38201",
+   "publishedAt": "2026-12-02T03:39:41+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 온라인 상점용 AI 고객지원 서비스를 운영하는 Konvo AI 는 배송 문의와 반품이 몰리는 블랙프라이데이 직후 Claude Opus 5.5 이용이 정지됐다 고 밝힘\n- 일주일 전 추론 제공업체가 정책 위반 가능성을 알리며 24시간 내 해명을 요구함. Konvo AI는 의심받은 요청이 에이전트 변경 전후의 답변을 비교하는 회귀 테스트 였다고 밝혔으며, 구체적인 정지 사유는 전달받지 못함\n- 팀은 몇 시간 안에 트래픽과 사용 목적을 설명하고 코드와 로그 제공까지 제안했지만, 일주일 동안 답변을 받지 못한 채 이용이 정지됨 \n- 모든 호출에 다른 모델 계열로\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38202,
+   "title": "마이클 케인 별세",
+   "url": "https://news.hada.io/topic?id=38202",
+   "publishedAt": "2026-12-02T04:51:58+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 영국 배우 Michael Caine이 런던 자택에서 93세로 별세 했으며, 소속사 Creative Artists Agency가 사망을 확인함\n- 전후 빈곤한 노동계급 가정 출신으로 100편이 넘는 영화 에 출연했으며, 코미디부터 첩보물, 드라마, 역사 대작까지 폭넓은 배역을 소화함\n- 아카데미상 후보에 여섯 차례 올랐고, 《Hannah and Her Sisters》와 《The Cider House Rules》로 남우조연상을 두 차례 수상함\n- 《Zulu》와 《Alfie》로 입지를 굳힌 뒤 절제된 연기 로 다양한 인물을 구현했으며, 노동계급의 코크니 억양을 버리지 않음\n- 말년에도 Christopher Nolan의\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38203,
+   "title": "C++도 따라잡아야 한다 - 라이브러리와 패키지 도구부터",
+   "url": "https://news.hada.io/topic?id=38203",
+   "publishedAt": "2026-12-02T04:54:58+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- C++의 현대적 애플리케이션 개발을 가로막는 핵심은 메모리 안전성만이 아니라 조합 가능한 라이브러리와 일관된 패키지 도구의 부족 임\n- C++ 대신 Rust로 개발한 Runvil 은 기존 라이브러리를 결합해 50일 만에 AI 프롬프트 런타임, 추론 게이트웨이, 플러그인, 데스크톱 IDE를 갖췄으며, 언어 선택의 결정적 제약은 개발 일정이었음\n- AI 코딩 에이전트 는 빠진 생태계를 대신 만들어주기보다 기존 생태계의 풍부함과 일관성을 증폭하며, 기반 라이브러리 구현과 복잡한 C++ 빌드에는 여전히 큰 한계가 있음\n- C++26의 비동기 실행 모델인 std: \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38204,
+   "title": "Micromorts - 일상 활동 중 사망할 확률 시각화",
+   "url": "https://news.hada.io/topic?id=38204",
+   "publishedAt": "2026-12-02T04:57:58+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 100만 분의 1의 사망 확률 을 뜻하는 마이크로모트로 활동별 위험을 비교하며, 177개 위험의 계산값과 범위, 주의사항을 공개함\n- 각 수치는 동일한 모집단과 기간의 사망자 수와 노출량 으로 계산하며, 집계 자료가 없는 경우 신뢰도가 낮은 추정치로 표시하고 가정을 명시함\n- 시각화의 점은 최선의 추정치, 선은 90% 범위 를 나타내며, 치명적 사건의 집계 오차와 자료 적용의 불확실성을 함께 반영함\n- 수치는 명시된 기간 안의 급성 사망 위험 만 포함하며, 장기적 영향이나 개인별 위험 차이까지 나타내지는 않음\n- 인용문과 계산 입력값을 대조\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38205,
+   "title": "Amazon Ergo: 빠르고 비용 효율적인 오픈 웨이트 모델",
+   "url": "https://news.hada.io/topic?id=38205",
+   "publishedAt": "2026-12-02T05:41:28+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Amazon이 기업용 에이전트와 소프트웨어 개발을 위한 추론 모델 Ergo 를 오픈 웨이트로 공개함. 자체 하드웨어에서 실행하거나 자체 데이터로 맞춤화할 수 있음\n- Amazon이 공개한 코딩 벤치마크 7개에서 미국 오픈 웨이트 모델 중 1위 를 기록함. 학습에서 제외한 Amazon 내부 업무 평가에서는 비교 대상 오픈 웨이트 모델과 이전 세대 비공개 모델인 GPT-5.5, Opus 4.8을 앞섬\n- Amazon Bedrock에서 초당 400개 이상의 출력 토큰 을 생성하며, 100만 토큰당 입력 1달러, 출력 3달러임. Turbo 모드는 초당 2,200개까지 가능\n- 전문가 혼합(MoE) 구\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38206,
+   "title": "Claude 5분 프롬프트 캐시 vs GPT 30분 캐시: 잠시 멈추는 데 드는 비용",
+   "url": "https://news.hada.io/topic?id=38206",
+   "publishedAt": "2026-12-02T05:44:28+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 코딩 에이전트는 프롬프트 캐시가 만료되면 이전 대화와 도구 출력을 다시 캐시에 써야 함. Requesty가 30일간 API 사용량 을 분석한 결과, 이 추가 비용은 전체 청구액의 Claude 23.1%, GPT 9.3% 였음\n- 비교한 모델의 기본 캐시 유지 시간은 Claude 5분, GPT 최소 30분 이었음. 5~30분 쉬었다가 재개할 때 발생한 추가 비용만 보면 전체 청구액의 Claude 15.2%, GPT 0.8%였음\n- 입력과 출력 단가가 같은 Claude Sonnet 5.5와 GPT-6.1 Sol 도 5~30분 중단 한 번당 캐시 재생성에 드는 기대 비용은 각각 약 0.28달러와 0.008달러 로, 약 34배 차이였음\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38207,
+   "title": "ty 1.0: 빠른 Python 타입 검사기와 언어 서버",
+   "url": "https://news.hada.io/topic?id=38207",
+   "publishedAt": "2026-12-02T05:47:28+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Astral이 Rust로 작성한 ty 1.0 을 출시하고 이제 프로덕션 사용을 권장함. mypy, Pyright, Pyrefly의 대안으로 개발한 Python 타입 검사기이자 언어 서버임\n- OpenAI의 기본 타입 검사기 로 수백만 줄의 핵심 Python 코드를 검사하고 있으며, 내부 전환 결과 속도는 중앙값 기준 24배 향상 , 최대 메모리 사용량은 73% 감소함\n- Astral 자체 벤치마크에서 18개 프로젝트 중 16개에서 가장 빠른 타입 검사 성능을 기록함. 세밀한 증분 처리 를 중심으로 설계해 편집기에서의 실시간 변경 처리도 가속함\n- 코드의 문맥을 활용해 타입을 더 정밀하게 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38209,
+   "title": "Michael Caine 별세",
+   "url": "https://news.hada.io/topic?id=38209",
+   "publishedAt": "2026-12-02T06:33:05+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 배우 Michael Caine이 93세로 런던 자택에서 별세 했으며, 가족은 아내와 자녀, 손주들이 지켜보는 가운데 평온하게 세상을 떠났다고 밝힘\n- 60년에 걸쳐 영화 160편 에 출연했으며, 《Hannah and Her Sisters》와 《The Cider House Rules》로 아카데미 남우조연상을 두 차례 수상 함\n- 《Zulu》로 스타 반열에 오른 뒤 《Alfie》와 《The Italian Job》 등으로 영국 영화사에 자리 잡았으며, 《Educating Rita》로 BAFTA 남우주연상을 받음\n- 후기에는 Christopher Nolan 과 여러 작품을 함께했으며, 배트맨 3부작의 집사 Alfred Pennyworth 역으\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38210,
+   "title": "2026년 Advent of Code",
+   "url": "https://news.hada.io/topic?id=38210",
+   "publishedAt": "2026-12-02T07:31:45+09:00",
+   "author": "neo",
+   "originalUrl": "https://was.tl/",
+   "content": "- Advent of Code 는 다양한 수준의 프로그래머를 위한 프로그래밍 퍼즐 어드벤트 캘린더로, 원하는 언어로 풀 수 있음\n- 12월 1일부터 12일까지 한국 시간 오후 2시 에 새 문제가 열림. 하루에 두 문제씩, 총 24개의 별 을 모을 수 있음\n- 기본적인 프로그래밍 지식으로 시작할 수 있고, 후반으로 갈수록 대체로 어려워짐. 새 언어를 익히거나 알고리듬을 연습하는 데 활용할 수 있음\n- 작년과 마찬가지로 글로벌 순위표는 없고 , 친구나 동료와 비공개 순위표를 만들어 함께 참여할 수 있음\n- Eric Wastl 이 매년 12월에 여는 무료 프로그래밍 퍼즐 이\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38211,
+   "title": "Backblaze, B2 파일 이름을 광고 추적기에 다시 전송",
+   "url": "https://news.hada.io/topic?id=38211",
+   "publishedAt": "2026-12-02T08:31:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Simon Fondrie-Teitler 가 Backblaze 사이트를 확인한 결과, 사용자 파일 이름이 LinkedIn으로 전송되고 있다 고 밝힘\n- 확인 계기는 Backblaze의 새 개인정보 처리방침 을 둘러싼 논란이었음\n- Backblaze는 2021년 에도 사용자 파일 이름을 실수로 Facebook 에 전송한 사실을 인정한 바 있음\n- 이번 보고에 따르면 전송 대상은 달라졌지만, 파일 이름이 외부로 전송되는 일이 재발 한 것임\n- 제공된 게시물에는 전송 방식이나 영향 범위 , 이번 사안에 대한 Backblaze의 답변은 담겨 있지 않음\n LinkedIn으로의 파일 이름 전송 보고\n- Simon Fondrie-Teitl\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38212,
+   "title": "슬롭 코드 패턴 총정리",
+   "url": "https://news.hada.io/topic?id=38212",
+   "publishedAt": "2026-12-02T09:03:52+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 슬롭(slop) 은 겉보기엔 멀쩡하지만 코드만 늘리고 유지보수를 어렵게 만드는 코드를 뜻함. AI가 작성한 코드에서 발견한 패턴을 위험도와 수정 방법까지 함께 정리함\n- 불필요한 추상화 는 목적이 불분명한 저수준 클래스, 사라진 의존성을 붙잡는 파사드, 한 번만 쓰는 재사용 구조 등으로 나타남\n- 중복 검증과 가치 없는 테스트 는 읽고 실행할 코드만 늘릴 수 있으며, 필요한 불변 조건은 타입으로 보장하고 실질적 가치가 없는 테스트는 삭제하는 편을 권함\n- API에 넣어야 할 데이터를 별도 딕셔너리로 넘기거나 , JSON에서 값을 꺼내려고 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38213,
+   "title": "Ask GN: Flutter/RN 앱을 iOS 로 처음 내보낼 때 제일 오래 걸린 단계가 뭐였나요?",
+   "url": "https://news.hada.io/topic?id=38213",
+   "publishedAt": "2026-12-02T09:17:40+09:00",
+   "author": "xenocikr",
+   "originalUrl": null,
+   "content": "안드로이드는 금방 올렸는데 iOS 로 넘어가면 시간이 확 늘어나는 걸 자주 봅니다. 인증서와 프로비저닝 프로필, 실기기에서만 나는 버그, TestFlight 처리 대기, 스크린샷 규격, 첫 심사 반려 같은 단계들이요.\n 혼자 개발하시는 분이든 팀이든, 가장 시간을 많이 잡아먹은 단계 하나와 지금은 어떻게 넘기고 계신지 듣고 싶습니다. 맥이 한 대뿐인 팀이나 맥 없이 하시는 분들 얘기도 궁금해요.",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38214,
+   "title": "Show GN: 지역별 용달 요금 – 실제 화물 운송 5년 데이터 기반 요금 통계",
+   "url": "https://news.hada.io/topic?id=38214",
+   "publishedAt": "2026-12-02T09:20:44+09:00",
+   "author": "min49590",
+   "originalUrl": null,
+   "content": "안녕하세요. 화물운송 플랫폼 센디에서 프론트엔드 개발을 하고 있습니다.\n 센디에 축적된 실제 화물 운송 데이터를 활용해 지역별·노선별 용달 요금 통계를 확인할 수 있는 페이지를 만들었습니다!\n 만든 배경\n 용달 운송은 이동 거리, 차량 종류, 운반 옵션 등에 따라 가격이 달라지기 때문에, 이용 경험이 없는 사람은 어느 정도의 비용이 적정한지 판단하기 어렵습니다.\n 플랫폼 내부에 축적된 운송 데이터를 집계하고 시각화하면 이러한 정보 비대칭을 조금이나마 해소할 수 있지 않을까 생각했습니다.\n 확인할 수 있는 데이터\n- 전국 17개\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38215,
+   "title": "Cursor가 이제 Grok Build가 됩니다",
+   "url": "https://news.hada.io/topic?id=38215",
+   "publishedAt": "2026-12-02T09:30:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- AI 개발 시대를 열었던 Cursor가 SpaceX에 인수된 뒤, 이제 Grok Build로 이름을 바꿈\n- 기존 IDE 기능, 에이전트 세션, 타사 모델 지원은 그대로 이용할 수 있음\n- Grok Build TUI도 함께 제공하며, Cursor의 에이전트 하네스를 적용\n- 에이전트 코딩의 주 인터페이스인 Agents Window 를 전면 재작성, 3-10배 빠르고 더 적은 메모리를 사용\n- 무거운 작업을 별도 워커 스레드 로 옮겨 렌더러가 사용자 동작에 빠르게 반응하도록 앱 구조를 변경하고, 수십~수백 개 에이전트를 병렬 관리하도록 설계\n- 웹 버전 도 데스크톱과 동등하게 클라우드 에이전\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38216,
+   "title": "워런 버핏 별세",
+   "url": "https://news.hada.io/topic?id=38216",
+   "publishedAt": "2026-12-02T09:37:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Warren Buffett 이 96세로 별세했으며 Berkshire Hathaway가 사망 소식을 발표함. 약 1,600억 달러의 개인 재산을 일군 투자자이자 자선사업가였음\n- Berkshire를 이끈 60년 동안 연복리 수익률 약 20% 를 기록해 S&P 500의 거의 두 배에 달하는 성과를 냄\n- 우량 기업을 적정 가격에 사서 장기 보유 하는 투자 철학을 확립했으며, 오랜 동업자 Charlie Munger가 이 전략으로의 전환에 중요한 역할을 함\n- 경영권 승계 는 사망 전에 진행됨. Greg Abel이 2025년 말 CEO를 이어받았고, 아들 Howard Buffett은 2026년 9월 회장에 취임함\n- 재산의 99% \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-02T11:06:54+09:00",
+ "counts": {
+  "items": 16,
+  "candidates": 16,
+  "aiGuess": 8
+ },
+ "status": "ok"
+}
