@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-04",
+ "window": "2026-12-03 03:00 ~ 2026-12-04 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-03T16:01:15+09:00",
+   "rssUpdated": "2026-12-03T14:56:31+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-12-03T08:44:07+09:00",
+   "rssNewest": "2026-12-03T14:32:51+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 38265,
+   "title": "Anthropic과 OpenAI는 비밀리에 사용하는 내부 모델을 공개해야 한다",
+   "url": "https://news.hada.io/topic?id=38265",
+   "publishedAt": "2026-12-03T08:44:07+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 드워케시 파텔은 새 AI 모델을 일반 사용자에게 최소 90일간 제공한 뒤에야 그 모델을 더 강력한 후속 모델 개발에 쓸 수 있도록 법으로 정하자고 제안함\n- 입법 전에도 Anthropic과 OpenAI가 자발적으로 시작할 수 있음. Anthropic이 발표한 14일 대기 기간 을 참고해, 그 기간을 훈련 완료일 대신 일반 사용자에게 모델을 제공한 날부터 세자는 제안임\n- 대중에게 제공하기에는 정렬과 감시가 불충분한 모델이라면 재귀적 자기개선(RSI) 에 투입하는 것은 더욱 위험할 수 있음\n- 실제 환경에서의 반복적 배포 는 평가만으로 드러나지 않는 기만\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38266,
+   "title": "WireGuard, 양자내성암호 도입을 위한 v2 설계 검토",
+   "url": "https://news.hada.io/topic?id=38266",
+   "publishedAt": "2026-12-03T08:47:07+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- WireGuard 개발자 제이슨 도넨펠드 가 AI를 활용한 암호 분석의 진전에 대응해 양자내성암호를 도입할 WireGuard v2 설계 검토 에 착수함\n- 현재 버전에서도 통신 양쪽이 256비트 사전 공유 키(PSK) 를 안전한 오프라인 경로로 미리 나누면, 기존 공개키 방식에 별도의 대칭키 보호를 더할 수 있음\n- 오프라인 키 공유가 어렵다면, 이미 연결된 WireGuard 터널에서 양자내성 키 교환 을 수행하고 그 결과를 사전 공유 키로 설정하는 방법을 사용할 수 있음\n- WireGuard v2 를 위한 프로토콜 업데이트 검토가 시작됐으며, 버전을 올려 새로운 암호 기\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38267,
+   "title": "Apple, 홈페이지에서 워런 버핏을 기림",
+   "url": "https://news.hada.io/topic?id=38267",
+   "publishedAt": "2026-12-03T08:50:07+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Apple이 홈페이지에 워런 버핏(Warren Buffett) 의 이름과 인용문을 게시해 그를 기림\n- 이름 아래에는 1930~2026 이라는 연도가 표시됨\n- 인용문은 수많은 방법 중 어떤 방식으로든 누군가를 돕는 일이 세상을 돕는 일 이라는 메시지를 담고 있음\n- 친절에는 비용이 들지 않는다 는 문구가 포함됨\n- 동시에 친절은 값을 매길 수 없을 만큼 귀중하다 는 메시지로 끝남",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38268,
+   "title": "Show GN: 동시에 프로젝트/세션을 한 화면에 띄워놓고 사용할 수 있는 멀티 터미널 워크 플로우",
+   "url": "https://news.hada.io/topic?id=38268",
+   "publishedAt": "2026-12-03T08:56:45+09:00",
+   "author": "zzamjak",
+   "originalUrl": null,
+   "content": "동시에 프로젝트 여러개를 띄워놓고 바이브 코딩을 하곤 합니다.\n VS CODE와 같은 IDE를 사용하거나, 또는 Claude Code/Chat GPT 앱을 사용하거나, 터미널을 사용하죠.\n 저는 주로 CLI 기반으로 바이브 코딩을 하기 때문에 터미널을 여러개 띄워놓고 작업하는 방식이었습니다.\n 계속 반복하다보니 어느새 좀더 효율적으로 여러 세션을 제어하고 싶었습니다.\n 또다른 이유로는 제가 M1 맥북을 사용중인데, 메모리 부족을 자주 겪게 되더군요.\n 그래서 최대한 시스템 메모리를 최소화하기 위해서 경량화된 단일 앱 \"Terminal Assistance\"를\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38269,
+   "title": "WebP 이미지의 민감한 정보를 가릴 때 주의할 점",
+   "url": "https://news.hada.io/topic?id=38269",
+   "publishedAt": "2026-12-03T09:02:14+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 이미 손실 압축된 이미지 에서 민감한 부분을 가려도, 압축 과정에서 주변 픽셀에 퍼진 정보가 가림 영역 밖에 남을 수 있음\n- JPEG는 민감한 내용 주변에 최소 8px 여유 를 두고 가리는 방법이 있지만, 손실 WebP에는 같은 방식의 8×8 픽셀 단위 격리가 없음\n- ‘YES’와 ‘NO’를 각각 넣은 이미지를 압축한 뒤 글자를 가리는 합성 실험에서, 가림 영역 밖의 픽셀 차이 로 원래 내용을 원리상 추론할 수 있었음\n- 같은 실험을 손실 WebP(VP8) 로 반복하자 원래 글자의 영향이 이미지 전체에 나타났으며, 누출을 막을 명확한 가림 방법은 확인되지\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38271,
+   "title": "Ephyra - AI 에이전트를 위한 속성 기반 테스트 라이브러리",
+   "url": "https://news.hada.io/topic?id=38271",
+   "publishedAt": "2026-12-03T09:30:03+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 속성 기반 테스트 는 \"정렬 전후에 각 원소의 개수가 같아야 한다\"처럼 지켜야 할 조건을 정하고, 다양한 입력을 자동으로 만들어 검사하는 방식\n- AI 에이전트가 테스트 입력을 만드는 코드 자체를 개선 함. 테스트가 실행한 코드 범위를 보고, 아직 지나가지 않은 경로를 확인할 수 있도록 입력 생성기를 고침\n- 입력 형식과 제약을 생성기에 넣어두면 SQL 쿼리처럼 구조가 있는 입력 도 유효한 형태를 유지하면서 다양하게 시험 가능\n- 실패한 입력은 같은 문제를 일으키는 더 작은 예제 로 줄이고, 다음 테스트에서 다시 확인할 회귀 사례로 보\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38272,
+   "title": "프리랜서 웹 개발의 종말",
+   "url": "https://news.hada.io/topic?id=38272",
+   "publishedAt": "2026-12-03T09:40:04+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 17년간 프리랜서로 일한 개발자가 웹 개발 사업 폐업 을 고민하고 있음. 고객이 AI로 훨씬 적은 비용에 더 나은 결과를 얻을 수 있다면, 지금의 사업을 이어가기 어렵다고 봄\n- 코딩 에이전트에 일을 맡겨도 오류를 막으려면 생성한 코드를 일일이 읽어야 함 . 프로그래밍 지식은 결과를 검증하는 데 여전히 유용하지만, 개발이 끝없는 코드 리뷰처럼 느껴질 때도 있음\n- LLM으로 macOS용 사전 제작과 복원 을 각각 며칠 만에 수행함. 원본 파일 구조를 직접 살펴보지 않고도 일본어-프랑스어 사전을 변환하고, 더 이상 실행되지 않는 프랑스어 사전을 되살림\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38273,
+   "title": "Nvidia, SpaceX와 협력해 데이터센터 우주 발사 추진",
+   "url": "https://news.hada.io/topic?id=38273",
+   "publishedAt": "2026-12-03T09:43:04+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Nvidia가 SpaceX와 공동 설계한 우주용 AI 시스템 Kyber Galaxy 를 공개함. 태양광으로 구동하는 Starmind 위성에 탑재해 2027년 발사 할 계획임\n- 지상용 Vera Rubin NVL72의 약 3분의 1 크기 에 Rubin GPU 72개와 Vera CPU 36개를 담음. 방사선에 견디도록 설계하고, 액체 냉각과 펼쳐지는 방열판으로 열을 우주로 내보냄\n- CUDA 기반 도구와 AI 모델을 궤도에서도 실행 할 수 있어, 위성이 수집한 지구 관측 데이터를 지상으로 보내기 전에 분석할 수 있음\n- 지상 데이터센터의 부지와 전력 수요, 지역사회 반발이 커지면서 궤도 데이터센터 에 대\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38274,
+   "title": "Show HN: 코딩 에이전트가 쓴 글을 다듬는 GUI, Draftmux",
+   "url": "https://news.hada.io/topic?id=38274",
+   "publishedAt": "2026-12-03T09:46:04+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Draftmux 는 코딩 에이전트가 작성한 PR 설명, 이슈, Slack 업데이트를 에이전트와 함께 수정하고, 게시 대상에 맞는 모습을 실시간으로 확인하는 편집기임\n- 기존 대화를 분기 해 이미 논의한 맥락으로 초안을 작성하므로, 작업 중인 세션에서 글 다듬기로 이어갈 수 있음\n- Markdown을 편집하면서 GitHub, Slack, 서식 있는 텍스트, 일반 텍스트 형태의 미리보기를 확인할 수 있음\n- 텍스트를 선택해 대안을 받거나 짧고 간결하게 다듬을 수 있으며, 선택한 상태에서 채팅하면 해당 부분만 수정 함\n- 완성한 글은 대상에 맞는 서식으로 복사하거나\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38275,
+   "title": "L3Harris, 항공편 이륙을 중단시킨 FAA 시스템 장애 원인 확인",
+   "url": "https://news.hada.io/topic?id=38275",
+   "publishedAt": "2026-12-03T09:49:04+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- L3Harris 는 서로 다른 두 유형의 라우터 간 호환성 문제가 메시지 폭주를 일으켜, 11월 13일 미국 전역의 항공편 이륙을 수 시간 중단시킨 FAA 시스템 장애로 이어졌다고 밝힘\n- FAA에 따르면 주 광케이블 회선의 결함 때문에 라우터가 정상적으로 자동 구성되지 않았으며, 기술자가 구성을 강제로 진행하면서 백업 구리 회선에서 연쇄 장애가 발생함\n- 네트워크에 4~5초마다 1,000건의 연결 시도 가 유입돼, 미국 항로 관제센터 22곳 중 17곳의 무선 통신과 레이더 데이터 수신이 불안정해짐\n- L3Harris는 재발 방지 조치 를 즉시 취하고 제조사\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38281,
+   "title": "이 저장소는 새로운 공식 Heretic 커뮤니티가 유지보수함",
+   "url": "https://news.hada.io/topic?id=38281",
+   "publishedAt": "2026-12-03T10:36:59+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Heretic 은 별도 학습 없이 대조적인 예시 프롬프트와 평가 점수를 이용해 언어 모델의 행동을 수정하는 도구이며, 저장소는 새로운 공식 Heretic 커뮤니티가 유지보수한다고 안내함\n- 기본 작업은 응답 거부 억제 이며, 설정에 따라 저품질 출력, 유머, 아첨을 줄이거나 감정적 성향과 응답 길이를 바꿀 수 있음\n- 모델 수정 플러그인과 Optuna 기반 TPE 최적화 를 결합해 원하는 평가 점수를 최소화하거나 최대화하는 매개변수를 탐색함\n- 대부분의 밀집 모델과 여러 멀티모달/MoE/하이브리드 모델을 지원하며, RTX 3090에서 기본 설정으로 Qwen \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38282,
+   "title": "GameMaker, Godot의 AI 기여 지침 채택",
+   "url": "https://news.hada.io/topic?id=38282",
+   "publishedAt": "2026-12-03T10:40:00+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- GameMaker는 더 많은 개발자가 엔진 소스 코드를 볼 수 있게 하면서, 코드 품질을 유지하고 검토 부담을 줄이기 위해 Godot의 AI 기여 지침 을 채택함\n- 아키텍처, 계획, 버그 수정, 승인에는 사람의 검토 가 필요하며, 사용자에게 AI 작업 방식을 강요하거나 편집기를 챗봇으로 대체하지 않을 방침임\n- 기여자는 제출할 코드를 직접 검토하고 이해해야 하며, AI 에이전트의 PR 대리 제출 과 책임질 기술적 역량 없이 AI로 코드를 생성해 제출하는 행위를 금지함\n- 15줄 이하의 변경 은 사소한 변경으로 보고, 그보다 큰 변경은 개별 심사함. AI로 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38283,
+   "title": "Fortnite, 이제 Proton을 통해 Linux에서 플레이 가능",
+   "url": "https://news.hada.io/topic?id=38283",
+   "publishedAt": "2026-12-03T10:43:00+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 윈도우용 Fortnite를 Proton으로 리눅스에서 플레이 할 수 있게 됨. 보안 요건을 충족하는 환경에서 Epic Games Launcher로 설치할 수 있음\n- Easy Anti-Cheat Linux v2 는 별도 커널 모듈 설치 없이 리눅스의 보안 기능과 eBPF를 활용함. 실행하려면 Epic이 인정하는 키로 서명된 커널과 Secure Boot, TPM 2.0 등이 필요함\n- Epic은 Bazzite, CachyOS, Fedora, Omarchy, Ubuntu 에서 실행을 확인함. 다른 배포판도 보안 요건을 충족하면 실행할 수 있음\n- Steam Deck과 Steam Machine은 현재 필요한 Secure Boot 기능을 갖추지 못해 지원 대상에서 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38285,
+   "title": "Show GN: 소원등 – 소원을 적어 3D 밤하늘에 연등으로 날리는 웹사이트",
+   "url": "https://news.hada.io/topic?id=38285",
+   "publishedAt": "2026-12-03T10:56:13+09:00",
+   "author": "cardmelo",
+   "originalUrl": null,
+   "content": "경주 동궁과 월지 밤 풍경에서 달토끼를 움직여 연등에 소원을 쓰고 하늘로 날리는 웹사이트입니다. 가입 없이 바로 되고, 흰 한지 등은 무료입니다.\n 할 수 있는 것 \n- 🏮 연등에 소원 쓰고 날리기 — 글씨, 손그림, 사진 중에 골라 씁니다\n- 🪢 내 등에 매달려 같이 날아오르기 — 날린 등을 잡고 하늘까지 따라 올라갑니다\n- 🎈 풍선 타고 남의 소원 구경 — 하늘에 뜬 등을 누르면 그 등으로 날아가 소원을 읽습니다. '저절로 둘러보기'도 있어요\n- ⛵ 배 타고 연못에서 날리기 — 매표소에서 나룻배·오리배·연꽃배를 골라 연못 위에서 띄우거나\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38286,
+   "title": "OpenSSH의 양자내성 암호화",
+   "url": "https://news.hada.io/topic?id=38286",
+   "publishedAt": "2026-12-03T11:40:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- OpenSSH 는 양자 컴퓨터 공격에 안전하다고 여겨지는 키 합의 알고리듬을 지원하며, 모든 SSH 연결에서 사용하도록 권장함\n- 양자내성 키 합의 는 OpenSSH 9.0부터 기본으로 사용됐으며, 10.0에서는 mlkem768x25519-sha256 이 새 기본값이 됨\n- OpenSSH 10.1 은 양자내성이 없는 키 합의를 선택한 연결에 경고를 표시하며, 서버 업그레이드나 KexAlgorithms 설정 확인을 권장함\n- 암호를 해독할 만큼 강력한 양자 컴퓨터는 아직 없지만, 지금 수집한 SSH 트래픽을 나중에 해독하는 ‘지금 저장하고 나중에 해독’ 공격 때문에 현재 연결부터 보호할\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38287,
+   "title": "Amber Eye: 최상위 수준의 플레이에 다가가는 Slay the Spire 엔진",
+   "url": "https://news.hada.io/topic?id=38287",
+   "publishedAt": "2026-12-03T11:43:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Amber Eye 는 Slay the Spire의 Ironclad A20H를 플레이하는 엔진으로, 실제 게임에서 진행한 100판 평가에서 90승, 최장 19연승 을 기록함\n- 게임 규칙에 관한 사전 지식이 거의 없는 신경망을 AlphaZero 방식 으로 학습했으며, 데스크톱 한 대에서 약 한 달 동안 약 1,380만 판 을 플레이함\n- 후반에는 소진으로 덱을 줄여 카드를 반복 사용하는 루프 덱 을 강하게 선호하지만, 전투 중 체력, 피해량, 포션을 낭비하는 실수가 잦아 높은 승률과 대조를 이룸\n- 평가는 시드나 RNG 상태를 모르는 조건 에서 행동당 약 26만 2,000개 상태를 탐색함. 무\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38289,
+   "title": "Laravel, Rust와 Go 기반 풀스택 웹 프레임워크 공개",
+   "url": "https://news.hada.io/topic?id=38289",
+   "publishedAt": "2026-12-03T12:16:01+09:00",
+   "author": "click",
+   "originalUrl": null,
+   "content": "- Laravel의 창시자 Taylor Otwell이 Laravel Rust(12/1)와 Laravel Go(12/2)의 첫 베타 버전을 공개\n- 기존 PHP 버전의 개발 생산성과 설계 철학을 유지하면서 각 언어의 타입 시스템과 실행 모델을 활용하도록 재설계\n- ORM, 라우팅, 인증, 세션, 유효성 검사, DB 마이그레이션, Queue, WebSocket, Durable Workflow 등 풀스택 프레임워크 기능을 기본 제공\n- Inertia를 통한 React/Vue/Svelte 프런트엔드 통합 지원\n- 공통 Laravel CLI에서 laravel new 실행 시 PHP/Rust/Go 선택 가능\n 개발 배경\n- AI 코딩 에이전트의 발전으로 코드 작성 편의성보\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38290,
+   "title": "Zig, 개선된 부동소수점 파서와 포매터 도입",
+   "url": "https://news.hada.io/topic?id=38290",
+   "publishedAt": "2026-12-03T12:32:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Zig의 std.fmt.float 에 새로운 부동소수점 변환 구현 fp 가 병합됨. 기존 API 호환을 목표로 하면서 f64뿐 아니라 다양한 부동소수점 타입을 지원함\n- 구현자가 수행한 벤치마크에서 포매팅은 ryu 대비 약 2배 , 파싱은 eisel-lemire 대비 10~20% 빨랐으며, 포매팅 속도는 zmij의 Zig 구현과 대체로 비슷했음\n- f64보다 큰 타입에도 빠른 파싱 경로 가 추가됨. 항상 느린 큰 정수 대체 경로를 사용하던 f128의 측정에서는 파싱 시간이 1,117,267.61ns에서 120.47ns로 줄어듦\n- 두 내부 엔진 모두 바이너리 크기가 감소 함. f64 엔진의 크기 최적화\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38292,
+   "title": "Laravel Go - Go용 풀스택 웹 프레임워크",
+   "url": "https://news.hada.io/topic?id=38292",
+   "publishedAt": "2026-12-03T13:31:30+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Laravel for Go 는 규모가 크고 견고한 애플리케이션 개발을 위한 풀스택 웹 프레임워크로, 현대 웹 개발의 기반 기능을 기본 제공함\n- 라우팅과 요청 검증 , 여러 저장소 백엔드를 지원하는 세션 및 캐시 기능을 갖춤\n- 데이터베이스 ORM 과 특정 데이터베이스에 종속되지 않는 스키마 마이그레이션을 제공함\n- 백그라운드 작업 처리 와 동시 작업 관리, 내구성과 장애 내성을 갖춘 워크플로를 지원함\n- 실시간 이벤트 브로드캐스팅 과 Inertia를 통한 풀스택 프런트엔드 통합을 지원하며, MIT 라이선스로 공개됨\n 웹 개발 기반 기능\n- Laravel for Go 는\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38294,
+   "title": "Michigan Left, 좌회전 사고를 줄이는 영리한 간선도로 설계",
+   "url": "https://news.hada.io/topic?id=38294",
+   "publishedAt": "2026-12-03T14:32:51+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Michigan Left 는 중앙분리대가 있는 도로의 교차로에서 직접 좌회전하는 대신, 우회전과 중앙분리대 유턴을 조합해 목적 방향으로 이동하도록 하는 방식임\n- 미국 연방도로청(FHWA)에 따르면 양방향 정지 표지로 제어되는 해당 유형의 교차로 는 사망 및 부상 사고를 54% 줄임\n- 미시간주 교통부(MDOT)에 따르면 안전성 개선 폭은 30~60% 에 달함\n- 1960년 디트로이트 지역의 교통 혼잡 해소 를 위해 처음 도입됐으며, 초기 실험의 성공 이후 미시간주는 같은 방식의 교차 지점 700곳을 추가 설치함\n- 연구에서는 교통 효율이 30% 높아지고 교차로 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  }
+ ],
+ "gaps": [
+  {
+   "between": [
+    "2026-12-03T02:37:39+09:00",
+    "2026-12-03T08:44:07+09:00"
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-03T16:01:15+09:00",
+ "counts": {
+  "items": 20,
+  "candidates": 20,
+  "aiGuess": 12
+ },
+ "status": "ok"
+}
