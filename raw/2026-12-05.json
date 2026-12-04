@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-05",
+ "window": "2026-12-04 03:00 ~ 2026-12-05 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-04T16:50:23+09:00",
+   "rssUpdated": "2026-12-04T15:32:35+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-12-04T04:52:42+09:00",
+   "rssNewest": "2026-12-04T15:32:35+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 38326,
+   "title": "Show HN: 스템 추출과 NAM 리그를 지원하는 오픈소스 기타 연습 스튜디오",
+   "url": "https://news.hada.io/topic?id=38326",
+   "publishedAt": "2026-12-04T04:52:42+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- guitarist.tools 는 곡의 악기별 트랙 분리, 기타 타브 악보 작성, NAM 리그를 통한 재생을 결합한 무료 오픈소스 연습 스튜디오임\n- 웹 버전 은 브라우저에서 타브 악보, 뉴럴 앰프, 연습 도구를 제공하며, 데스크톱 버전은 로컬 트랙 추출과 저지연 네이티브 오디오를 지원함\n- 곡에서 기타, 드럼, 베이스, 보컬을 로컬 AI로 분리 하고, 실제 템포 변화를 따라가는 Smart Metronome과 함께 구간 반복 및 속도 조절로 연습할 수 있음\n- 멀티트랙 타브 편집기 로 주법과 리듬을 기록하고, NAM 캡처와 캐비닛 임펄스 응답, 이펙트로 구성한 사용자 리\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38327,
+   "title": "인간의 생각을 Qwen으로 전달하기",
+   "url": "https://news.hada.io/topic?id=38327",
+   "publishedAt": "2026-12-04T05:33:17+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 공개된 뇌 신호 기록을 작은 어댑터로 Qwen2.5-7B에 주입 해, 참가자가 머릿속으로 말한 문장을 복원함. 한 참가자의 테스트 기록 100개 중 21개를 단어까지 정확히 재현함\n- 어댑터는 뇌 신호를 40개 벡터 로 바꿔 Qwen의 18번째 층에 전달하며, 중간에 텍스트로 변환하지 않고 Qwen 자체도 수정하지 않음\n- 문장 의미를 고르는 4지선다 평가에서는 사고 사슬(CoT) 로 문장을 먼저 쓰게 했을 때 62%를 맞혔지만, 바로 답하게 하면 무작위 추측과 같은 25%에 머묾\n- Llama-3.1-8B 에서도 의미 전달이 가능했으나 문장 전체의 정확한 복원은 훨씬 어\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38328,
+   "title": "NixOS 26.11 - GNOME 51과 GCC 16을 도입한 Linux 배포판 릴리스",
+   "url": "https://news.hada.io/topic?id=38328",
+   "publishedAt": "2026-12-04T06:31:53+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Linux 배포판 NixOS 26.11 “Zokor” 가 공개됐으며, 2027년 6월 30일까지 7개월간 버그 수정과 보안 업데이트를 받음\n- 이전 버전 26.05 “Yarara” 는 공식적으로 사용 중단 권고 상태가 됐으며, 2026년 12월 31일 이후 보안 업데이트가 종료됨\n- Nixpkgs 에 신규 패키지 8,486개를 추가하고 기존 패키지 23,965개를 업데이트했으며, 유지보수성과 보안을 위해 오래된 패키지 3,098개를 제거함\n- 데스크톱은 그래픽 기술과 성능을 개선한 GNOME 51 로, GCC는 16 으로 업데이트했으며 LLVM은 21을 유지함\n- NixOS에 신규 모듈 135개 와 구성 옵션 2,\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38330,
+   "title": "Tailscale v1.106의 양자내성 키 교환",
+   "url": "https://news.hada.io/topic?id=38330",
+   "publishedAt": "2026-12-04T07:34:25+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Tailscale v1.106은 기존 WireGuard 키 교환에 양자내성 방식인 ML-KEM-768 을 추가함. 지금 수집한 암호화 트래픽을 미래에 복호화하는 공격에 대비하기 위한 변경임\n- 양쪽 기기가 모두 v1.106 이상 이면 새 방식이 자동으로 적용됨. 한쪽이라도 구버전이면 기존 WireGuard 방식으로 연결함\n- 두 키 교환 방식 중 하나라도 안전하면 , 기록해 둔 트래픽에서 암호화 키를 알아낼 수 없도록 설계함\n- 이번 변경은 통신 내용의 기밀성 을 보호하는 데 초점을 맞춤. 상대 기기의 신원을 확인하는 인증에는 기존 방식을 사용함\n- 이번 키 교환 적용은 Ta \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38331,
+   "title": "1분 미만의 CI",
+   "url": "https://news.hada.io/topic?id=38331",
+   "publishedAt": "2026-12-04T07:37:25+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Moab은 전체 코드베이스를 모노레포로 전환 하면서 CI 소요 시간 중앙값을 1분 미만으로 줄였으며, 테스트 수가 크게 늘어난 뒤에도 이를 유지함\n- 최적화는 병렬화, 캐싱, 하드웨어, 불필요한 작업 제거 의 네 축으로 진행했으며, 스택의 모든 계층에서 낭비되는 시간을 줄임\n- 이전 실행 시간을 활용해 테스트를 러너와 프로세스에 분산하는 병렬화 가 테스트 수 증가에도 CI 시간을 일정하게 유지하는 데 가장 크게 기여함\n- 실행 간 유지되는 디스크에 코드와 Docker 이미지를 캐싱하고, 데이터베이스 스냅샷 으로 스키마 생성과 테스트 데이터\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38332,
+   "title": "워싱턴주 Redmond 경찰, AI 대규모 감시를 비밀리에 도입",
+   "url": "https://news.hada.io/topic?id=38332",
+   "publishedAt": "2026-12-04T08:35:28+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Redmond 경찰이 115대 이상의 카메라 를 AXON FUSUS의 24시간 AI 감시 플랫폼에 연결했으며, 도입 과정에서 시민에게 제대로 알리지 않고 자체 투명성 정책을 어김\n- 고해상도 실시간 영상으로 업그레이드한 교통 카메라를 통해 자동 번호판 인식(ALPR) , AI 검색, 모니터링, 탐지가 가능해짐\n- 실시간 정보센터(RTIC) 가동 사실을 공청회에서 알리지 않았으며, 시의회 보고에서는 카메라 업그레이드가 기존 범위를 넘는 감시 기능이나 목적을 추가하지 않는다고 밝힘\n- FUSUS Sentry 는 사람이나 차량의 종류와 시각적 특징을 기준으로 상시 감시\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38333,
+   "title": "모든 소프트웨어는 형편없다 (2007)",
+   "url": "https://news.hada.io/topic?id=38333",
+   "publishedAt": "2026-12-04T08:38:28+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 복잡성은 소프트웨어의 적이며 단순성이 가장 중요한 품질 이라는 기준으로, 여러 기술을 ‘해로운 것’과 ‘덜 해로운 대안’으로 분류함\n- 신뢰성은 돈이 아니라 극도의 단순성으로 얻을 수 있다 는 C.A.R. Hoare의 말과, 코드 1,000줄을 버린 날이 가장 생산적인 날 중 하나였다는 Ken Thompson의 경험을 함께 담음\n- 언어, 동시성, 빌드 도구, 파일 형식, 운영체제 등 광범위한 기술을 비교하며, pthreads 대신 CSP 방식 동시성 , XML 대신 JSON/CSV/일반 텍스트 등을 선호함\n- 작성 중인 목록으로 대부분의 항목에 상세한 근거가 없으며 , 무엇\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38334,
+   "title": "1.1.1.1은 회문이다",
+   "url": "https://news.hada.io/topic?id=38334",
+   "publishedAt": "2026-12-04T09:02:23+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Rust 네트워크 라이브러리 nmrs 의 바이트 순서 버그로, COSMIC Settings에서 WireGuard 설정을 가져오면 터널 연결과 핸드셰이크는 성공하지만 DNS 조회가 실패 하는 문제가 발생함\n- NetworkManager가 요구하는 네트워크 바이트 순서와 u32::from(Ipv4Addr) 의 변환 방식이 달라, 리틀 엔디언 환경에서 10.2.0.1이 1.0.2.10으로 뒤집힘 \n- 수정은 IPv4 옥텟으로부터 u32::from_ne_bytes 로 정수를 만드는 방식이며, 같은 머신의 NetworkManager가 이를 바이트로 해석하므로 로컬 바이트 순서를 사용함\n- 기존 테스트는 구현과 동일한 변환 함수 로\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38335,
+   "title": "Declare - 사람과 AI 에이전트를 위한 선언형 UI 언어",
+   "url": "https://news.hada.io/topic?id=38335",
+   "publishedAt": "2026-12-04T09:30:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 화면 구조, 상태, 레이아웃, 애니메이션을 한 파일에 선언 하는 UI 전용 언어. 버튼을 눌렀을 때의 처리나 데이터 계산은 TypeScript로 작성\n- 화면 요소가 어떤 값에 따라 바뀌는지 적어두면 런타임이 알아서 갱신 . 예를 들어 값 하나를 바꾸면 숫자, 막대 길이, 색상이 함께 바뀜\n- 언어 명세가 한 파일에 들어갈 만큼 작고, 컴파일러가 어긋난 규칙과 수정 방법 을 알려줘 에이전트가 오류를 찾아 고치기 쉬움\n- Inspector 에서 화면에 표시된 값이 어떤 코드와 입력에서 나왔는지 추적하고, declare-verify 로 타입 검사부터 실제 입력 테스트와\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38337,
+   "title": "macOS 27.3의 새로운 ‘손쉬운 사용’ 권한 경고는 지나치게 과도함",
+   "url": "https://news.hada.io/topic?id=38337",
+   "publishedAt": "2026-12-04T09:32:43+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- macOS 27.3은 기존 손쉬운 사용 권한을 System & App Protection Override 로 바꾸고, 권한 부여에 9번의 클릭 이 필요한 새 절차를 도입함\n- 이 권한은 키보드와 마우스 제어, 다른 앱과의 상호작용 등 시스템 통합 에 쓰이지만, 화면 녹화나 보호된 파일 접근까지 직접 허용하는 전체 접근 권한은 아님 \n- 새 경고는 권한의 직접적인 기능과 이를 악용했을 때의 가능성을 섞어, 사용자가 앱에 모든 파일 접근 등을 실제로 허용하는 듯한 인상을 줌\n- 개발자는 권한 범위를 줄일 수 없으며, 다른 앱과의 상호작용에 제약이 있는 App Store 샌드박스 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38342,
+   "title": "수정하지 않은 7,480억 파라미터 DeepSeek-V4.1-Flash를 RTX 4090 한 장에서 실행",
+   "url": "https://news.hada.io/topic?id=38342",
+   "publishedAt": "2026-12-04T10:32:58+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Axel Engine이 DeepSeek-V4.1-Flash 전체 모델 을 재양자화 없이 출시 정밀도로 실행함. 활성 RTX 4090 24GB 한 장과 AMD EPYC 9534 CPU 소켓 하나를 사용했으며, 호스트 메모리 사용량은 468.1GiB 였음\n- 애니메이션 SVG 생성 시 6,862토큰을 91.61초 에 출력함. 디코딩 평균 속도는 초당 78.76토큰, 첫 토큰 대기 시간을 포함한 전체 평균은 초당 74.91토큰이었음\n- 작업에 따라 성능 차이 가 있음. 같은 장비에서 출력 한도를 각각 256토큰으로 설정한 짧은 산문/코딩 요청 18개의 종합 디코딩 평균은 초당 42.81토큰이었음\n- 127,993토큰 로그 에\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38345,
+   "title": "한 남성이 자신의 1994년형 Jeep Cherokee를 ChatGPT에 연결함",
+   "url": "https://news.hada.io/topic?id=38345",
+   "publishedAt": "2026-12-04T11:31:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Muhammad Zulali가 1994년형 Jeep Cherokee 의 전기 시스템에 AI 제어 장치를 연결해 Claude나 ChatGPT로 기존 차량 기능을 조작할 수 있게 함\n- ESP32 마이크로컨트롤러와 릴레이 보드 를 사용했으며, AI로 공장 배선 매뉴얼을 요약한 뒤 차량 배선에 연결해 창문, 미러, 조명, 시동을 제어함\n- 사제 Apple CarPlay 연동 으로 스마트폰에서 냉난방, 크루즈 컨트롤, 미디어를 조작하고 실시간 차량 데이터와 진단 기능을 이용할 수 있음\n- Bluetooth 근접 감지 를 활용한 자동 잠금과 안전벨트를 매면 엔진이 시동되는 기능 등 기존 차량에 없던 자\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38346,
+   "title": "Show GN: 쇼츠 속 그 목소리를 쓸 수 있는 타입캐스트 공식 ChatGPT 플러그인",
+   "url": "https://news.hada.io/topic?id=38346",
+   "publishedAt": "2026-12-04T11:47:03+09:00",
+   "author": "hmmhmmhm",
+   "originalUrl": null,
+   "content": "\"OO 는 멘탈이 완전히 나가버렸습니다\"\n \"너네 그거 알어? or 니들 그거 아냐?\"\n \"여기 OO가 있습니다. 아주 환장할 노릇이죠\"\n 쇼츠 속 쓰이는 바로 그 목소리를 쓸 수 있는 TTS 서비스\n 타입캐스트 TTS를 간편하게 챗지피티에서 쓸 수 있는\n 챗지피티 플러그인을 이번에 출시하여 소개해드립니다.\n 한 번 플러그인 설치하고 연동만 해놓으면\n 모바일/PC/웹에서 챗지피티에서 바로 TTS를 쓸 수 있습니다.\n 이걸 토대로 쇼츠 영상을 만든다던지\n 사내 공유하는 기술 영상에 믿음직한 목소리를 쉽게 넣거나,\n 대화 에이전트를 만들 때 특색있\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38349,
+   "title": "AI로 제품을 만들기 위해 빅테크를 그만두다",
+   "url": "https://news.hada.io/topic?id=38349",
+   "publishedAt": "2026-12-04T12:37:01+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 소프트웨어를 깊이 다뤄본 적 없던 경력 23년 이상의 제품 설계 엔지니어가 AI 코딩 도구로 DrawSolve 를 개발함. 손그림이나 화이트보드 사진과 자연어 문제를 받아 계산하는 공학 도구임\n- AI는 웹사이트, 로그인, 결제 같은 반복적인 구현 작업 에는 강했지만, 새로운 핵심 로직에서는 불필요한 복잡성을 더하거나 필요한 정보의 존재 여부를 놓침\n- 에이전트는 어려운 일을 쉽게 만들기보다 쉬운 일을 없애 어려운 판단만 남김 . 1,000회가 넘는 세션에서 설계 결정을 일관되게 유지하려면 명확한 제약과 이를 기록하고 강제하는 체계가 필요했음\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38350,
+   "title": "Qwen4-35B-A3B - 100만 토큰 컨텍스트를 지원하는 멀티모달 MoE 모델",
+   "url": "https://news.hada.io/topic?id=38350",
+   "publishedAt": "2026-12-04T12:40:01+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Qwen4-35B-A3B 의 후학습 가중치와 설정 파일이 Hugging Face Transformers 형식으로 공개됨. 비전 인코더를 갖춘 언어 모델로, 언어 모델 파라미터 350억 개 중 30억 개를 활성화함\n- 선형 어텐션과 희소 어텐션 을 결합해 긴 시퀀스의 추론 속도와 캐시 효율을 높이며, 기본 컨텍스트 길이는 1,048,576토큰 임\n- Qwen4는 장기 에이전트 작업 과 지식 업무 수행 능력 개선에 초점을 맞춤. 프런트엔드 개발, 3D 모델링, 게임 개발처럼 시각적 결과물을 만드는 코딩 작업도 주요 개선 영역임\n- 추론 강도 4단계 를 지원하며 기본값은 high 임. 낮은 강\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38353,
+   "title": "S3 Wormhole 출시, S3를 경유해 AWS 가용 영역 간 전송 비용을 줄이는 네트워킹 기술",
+   "url": "https://news.hada.io/topic?id=38353",
+   "publishedAt": "2026-12-04T13:33:28+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- S3 Wormhole 은 같은 리전의 EC2와 S3 사이 데이터 전송이 무료라는 점을 활용해, S3를 경유하는 가용 영역 간 통신에서 영역 간 데이터 전송 요금 을 피함\n- 출발지와 목적지 가용 영역의 EC2 엔드포인트 가 각각 트래픽을 S3 객체로 기록하고 다시 읽어 네트워크에 주입하며, 서비스 자체는 무료지만 인스턴스와 S3 요청 비용은 발생함\n- Graviton4 기반 인스턴스를 사용한 실험에서 TCP 10 Gbps 를 기록했으며, 해당 트래픽의 시간당 비용은 직접 전송 시 90달러에서 5.92달러로 93% 감소 함\n- 높은 처리량의 워크로드 를 대상으로 설계됐으며, 패\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38355,
+   "title": "Show GN: 두고두고 - 저장만 해 두고 잊어버린 게시물, 두고두고 다시 꺼내 보세요.",
+   "url": "https://news.hada.io/topic?id=38355",
+   "publishedAt": "2026-12-04T14:01:51+09:00",
+   "author": "mynameiskuun",
+   "originalUrl": null,
+   "content": "\"나중에 봐야지\" 하고 저장한 게시물, 막상 다시 찾으려면 어디 있는지 몰라 한참 헤맨 적 없으신가요?\n 인스타그램, 스레드, 유튜브… 앱마다 흩어진 저장 목록을 하나하나 뒤져 본 적도 있으실 거예요.\n 두고두고는 여러 SNS에 흩어진 저장·나중에 보기 게시물을 한곳에 모아, 필요할 때 바로 찾아볼 수 있게 도와주며, 특정 시점 전 해당 정보에 대한 알림 기능도 제공하는 서비스 입니다.\n 혼자 보는 정보 뿐 아니라, 공유노트에 초대를 통해 여러명이서 확인하고 댓글 등 의견 나눔도 가능합니다.\n 추후 앱 기반으로 출시하게 되면 원본\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38356,
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://news.hada.io/topic?id=38356",
+   "publishedAt": "2026-12-04T14:28:25+09:00",
+   "author": "axis0",
+   "originalUrl": null,
+   "content": "- Qwen4-35B-A3B 가 Qwen 의 다음 세대 혼합 설계를 제품 단계로 가져왔음.\n- 처음부터 여러 종류의 입력을 받는 전문가 혼합이고, 주 매개변수는 약 35B, 토큰마다 켜지는 매개변수는 약 3.8B, 층마다 두는 n-gram 임베딩 매개변수는 약 20.5B, 합은 약 56B\n- 텍스트와 이미지와 영상을 받고, 맥락은 1M 토큰이며, 라이선스는 Apache-2.0\n- Qwen 팀과 함께 transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, Inference Endpoints 에 day-0 지원",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38357,
+   "title": "중기적 관점에서 AI에 ‘대비하기’",
+   "url": "https://news.hada.io/topic?id=38357",
+   "publishedAt": "2026-12-04T14:34:14+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI가 일상 서비스에 스며드는 상황에서 지금 할 수 있는 준비는 디지털 정체성 과 정보 소비의 통제권 을 되찾는 것임\n- 이메일은 여러 온라인 계정의 복구 수단이므로, 해킹뿐 아니라 제공업체의 계정 정지 도 심각한 통제권 상실로 이어질 수 있음\n- 개인 데이터를 외부 에이전트에 모두 맡기기보다 사용자가 통제하는 에이전트 를 지향하고, AI를 자체 호스팅의 기술 장벽을 낮추는 데 활용할 수 있음\n- RSS/Atom 피드 로 먼저 읽을 정보를 직접 고르고 소셜 미디어에 접속할 시점을 선택하는 방식은, 개인 경험상 주의력을 관리하고 둠스크롤링을\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38358,
+   "title": "Jensen Huang, 상원 위원회 출석에서 반항적인 태도 보여",
+   "url": "https://news.hada.io/topic?id=38358",
+   "publishedAt": "2026-12-04T15:32:35+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Nvidia CEO Jensen Huang 이 상원 은행위원회 청문회에서 경영 리더십을 두고 여야 의원들의 광범위한 반발에 직면함\n- 큰 관심을 모았던 청문회에서 Huang의 반항적인 대응 은 오히려 역효과를 낸 것으로 보임\n- 의원들은 Huang을 오만하고 무모하다 고 비판하고, 거짓말을 했다고 비난함\n- 여야 의원들은 Huang과 Nvidia에 대한 감독을 더욱 강화하겠다 고 약속함\n- 정책 입안자들이 미국 경제에 핵심적이라고 여기는 기업을 이끄는 Huang의 CEO직 유지 가능성 도 불확실해짐\n 청문회에서 확산된 초당적 반발\n- 상원 은행위원회 청문회에서 Nvidia를 이\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  }
+ ],
+ "gaps": [
+  {
+   "between": [
+    "2026-12-04T01:38:55+09:00",
+    "2026-12-04T04:52:42+09:00"
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-04T16:50:23+09:00",
+ "counts": {
+  "items": 20,
+  "candidates": 20,
+  "aiGuess": 13
+ },
+ "status": "ok"
+}
