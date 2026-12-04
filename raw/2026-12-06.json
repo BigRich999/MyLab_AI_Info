@@ -11,6 +11,15 @@
    "rssOldest": "2026-12-04T16:09:15+09:00",
    "rssNewest": "2026-12-05T03:31:48+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-05T05:43:15+09:00",
+   "rssUpdated": "2026-12-05T04:43:12+09:00",
+   "entries": 4,
+   "added": 4,
+   "rssOldest": "2026-12-04T18:38:16+09:00",
+   "rssNewest": "2026-12-05T04:43:12+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -25,6 +34,54 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 38382,
+   "title": "Wax: WebAssembly를 위한 사용자 친화적 문법",
+   "url": "https://news.hada.io/topic?id=38382",
+   "publishedAt": "2026-12-05T04:02:58+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Wax 는 WebAssembly를 직접 작성하는 개발자를 위한 Rust 스타일 문법으로, 각 구문이 Wasm 명령어와 타입에 직접 대응함\n- OCaml로 구현한 도구 모음이 Wax, WAT, 바이너리 Wasm 을 모든 방향으로 변환하며, 두 텍스트 형식 사이에서는 주석도 보존함\n- 역컴파일러는 변수 선언과 루프를 읽기 쉽게 재구성하며, --faithful 모드 에서는 다시 컴파일했을 때 명령어 단위로 동일한 결과를 유지함\n- 타입 검사, 포매터, 린트, LSP 등을 제공하며, 기존 .wat 파일에도 같은 개발 도구와 편집기 지원을 적용할 수 있음\n- wasm_of_ocaml 은 이미 CI에서 Wa\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38383,
+   "title": "HN 채용 동향",
+   "url": "https://news.hada.io/topic?id=38383",
+   "publishedAt": "2026-12-05T04:37:12+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "HN 채용 동향",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38384,
+   "title": "OpenAI 매출 목표 미달 우려에 기술주 매도세 확산",
+   "url": "https://news.hada.io/topic?id=38384",
+   "publishedAt": "2026-12-05T04:40:12+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- OpenAI 가 9월 이후 매출 확대에 어려움을 겪으며 내부 목표에 미달하고 있음. Wall Street Journal에 따르면 최신 모델 GPT-6.2의 부진한 출시 성과 가 주된 원인임\n- 11월 말 연환산 매출은 500억 달러 로 두 달 전과 거의 같았으며, 내부 4분기 전망치보다 약 20% 낮았음\n- 매출 둔화 소식에 기술주 매도세가 확산돼 한국 코스피는 5.2% , 일본 닛케이는 2.7% 하락함. AI 부문에 직접 노출된 종목이 적은 런던 FTSE 100은 매도세를 피함\n- 잠재적 상장을 앞둔 OpenAI는 최근 투자 유치 규모를 축소 하고 목표 기업가치를 1조 2,500억 달러 로 낮춤\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38385,
+   "title": "소프트웨어의 미래는 오픈소스다",
+   "url": "https://news.hada.io/topic?id=38385",
+   "publishedAt": "2026-12-05T04:43:12+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 구현 비용의 급락 으로 코드 자체가 경쟁 장벽이 되기 어려워지고, 소프트웨어의 희소 가치가 신뢰, 유통, 생태계의 구심력으로 이동하고 있음\n- 비슷한 제품이 넘치는 시장에서는 소스코드 비공개가 경쟁을 막기보다 사용자의 검증을 가로막음. 오픈소스 는 직접 실행하고 내부를 살펴보며 수정에 참여할 수 있게 함\n- 커뮤니티가 공동으로 관리하는 오픈소스 는 무료 체험형 독점 소프트웨어나 단일 공급자가 통제하는 소스 공개형 소프트웨어와 구분해야 함\n- 오픈소스는 개발자의 자발적 도입을 통한 고객 확보 , 공급자 소멸 위험 완화, 다양한\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
  "gaps": [
@@ -35,11 +92,11 @@
    ]
   }
  ],
- "updatedAt": "2026-12-05T03:57:49+09:00",
+ "updatedAt": "2026-12-05T05:43:15+09:00",
  "counts": {
-  "items": 1,
-  "candidates": 1,
-  "aiGuess": 0
+  "items": 5,
+  "candidates": 5,
+  "aiGuess": 1
  },
  "status": "ok"
 }
