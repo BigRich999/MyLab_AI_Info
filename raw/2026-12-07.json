@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-07",
+ "window": "2026-12-06 03:00 ~ 2026-12-07 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-06T05:22:26+09:00",
+   "rssUpdated": "2026-12-06T05:19:22+09:00",
+   "entries": 3,
+   "added": 3,
+   "rssOldest": "2026-12-05T18:42:25+09:00",
+   "rssNewest": "2026-12-06T04:40:10+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 38429,
+   "title": "Git과 SSH에 PQC를 활성화했을 때 무엇이 망가졌나",
+   "url": "https://news.hada.io/topic?id=38429",
+   "publishedAt": "2026-12-06T03:31:20+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "Git과 SSH에 PQC를 활성화했을 때 무엇이 망가졌나",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38430,
+   "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+   "url": "https://news.hada.io/topic?id=38430",
+   "publishedAt": "2026-12-06T04:37:10+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anthropic과 OpenAI가 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호 체계의 취약점을 각각 발견함. 새로 생긴 결함이 아니라 기반 수학에 원래부터 존재하던 약점임\n- 발견한 취약점은 NIST의 양자 내성 암호 표준에 영향을 주지 않으며 , 대중에게 즉각적인 위협이 되지는 않음\n- 양사는 취약점을 미국 정부에 신속히 보고 하고 공개 범위와 시점을 긴밀히 협의해 왔으며, 정부의 양자 내성 암호 전환 가속화 요청을 지지함\n- 자체 시스템의 양자 내성 암호 전환 을 수년 뒤에서 2027년 상반기 로 앞당기고 있으며, 핵심 시스템은 그\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38431,
+   "title": "내 이름을 딴 Tailscale 백도어가 설치된 중고 5G 라우터를 샀다",
+   "url": "https://news.hada.io/topic?id=38431",
+   "publishedAt": "2026-12-06T04:40:10+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 중고로 구매한 Telstra 5G Modem 2 가 타인의 Tailscale 네트워크에 연결돼 있었으며, 구매자의 성을 붙인 노드 이름으로 홈 LAN 접근과 모바일 회선을 통한 인터넷 출구 기능이 설정돼 있었음\n- Tailscale 노드 등록 은 구매자가 판매자에게 처음 문의한 날, 거래에 합의하기도 전에 이뤄졌으며 키 만료도 비활성화돼 있었음\n- 펌웨어에는 모든 인터페이스에서 접속을 받는 인증 없는 root Telnet 셸 도 있었으며, 방화벽 규칙상 같은 Tailscale 네트워크에서도 접근할 수 있었음\n- 같은 네트워크에서 다른 성을 붙인 동일 모델 라우터도 발견됐지\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-06T05:22:26+09:00",
+ "counts": {
+  "items": 3,
+  "candidates": 3,
+  "aiGuess": 2
+ },
+ "status": "ok"
+}
