@@ -20,6 +20,15 @@
    "rssOldest": "2026-12-04T18:38:16+09:00",
    "rssNewest": "2026-12-05T04:43:12+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-05T16:33:53+09:00",
+   "rssUpdated": "2026-12-05T15:47:10+09:00",
+   "entries": 19,
+   "added": 19,
+   "rssOldest": "2026-12-05T04:43:12+09:00",
+   "rssNewest": "2026-12-05T15:11:41+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -82,6 +91,234 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 38386,
+   "title": "CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거",
+   "url": "https://news.hada.io/topic?id=38386",
+   "publishedAt": "2026-12-05T05:36:14+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- CleanYourTV 는 Android TV와 Google TV의 광고 서비스와 불필요한 기본 앱을 비활성화하고, 가벼운 홈 화면 런처로 교체하는 오픈소스 프로젝트임\n- Claude Code 등 셸 접근이 가능한 코딩 어시스턴트 에 프롬프트를 전달하면, 어시스턴트가 ADB로 TV에 연결해 사용자 확인을 받으며 작업하고 스크린샷으로 결과를 검증함\n- 루팅이나 시스템 앱 삭제 없이 비활성화하는 방식이며, 변경 전 백업과 복원 스크립트를 만들어 되돌릴 수 있도록 설계됨\n- 기기와 펌웨어에 따른 제약 이 있어 런처 교체가 불가능할 수 있으며, 필수 패키지를 잘못 비활성\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38387,
+   "title": "양자 비상사태에서 대부분의 자금을 구하기 위한 하드 포크 방안 (2024)",
+   "url": "https://news.hada.io/topic?id=38387",
+   "publishedAt": "2026-12-05T05:39:14+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 양자컴퓨터를 이용한 자금 탈취가 갑자기 현실화하더라도, 복구 하드 포크 로 대부분의 사용자 자금을 보호할 수 있음. 이를 위해 체인 하드 포크와 새 지갑 소프트웨어 다운로드가 필요함\n- Ethereum에서 한 번이라도 거래한 계정은 서명으로 공개키 가 드러나므로 양자 공격에 취약하지만, 거래하지 않아 주소만 공개된 계정은 해시 덕분에 안전함\n- 복구의 핵심은 대부분의 개인키가 시드 문구 등에서 해시 연산으로 파생 된다는 점임. 개인키 자체가 아니라 그 파생에 사용한 비밀값을 안다는 사실을 증명하도록 함\n- 제안된 절차는 대규모 탈\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38388,
+   "title": "그대는 어떤 삼위일체 이단에 빠졌는가?",
+   "url": "https://news.hada.io/topic?id=38388",
+   "publishedAt": "2026-12-05T06:34:06+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 삼위일체 이단 을 주제로, 자신의 신학적 입장을 시험하는 퀴즈임\n- 책 형태 의 퀴즈로 구성되어 있음\n- 신학뿐 아니라 기독론 에 관한 입장도 시험 대상으로 삼음\n- 그림을 길게 누르거나 마우스 오른쪽 버튼을 눌러 이미지를 저장 할 수 있음\n- 퀴즈를 이용하려면 JavaScript를 활성화 해야 함\n 책 형태의 신학 퀴즈\n- 어떤 삼위일체 이단에 빠졌는지 를 묻는 퀴즈로, 신학과 기독론에 관한 입장이 얼마나 확고한지 시험할 수 있음\n- 책 형태 로 구성되며, 이용하려면 JavaScript가 필요함\n- 그림을 보관하려면 길게 누르기 또는 오른쪽 클릭 을 이용할 수 있으\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38389,
+   "title": "Claude, 오래된 탈옥 공격에 여전히 취약",
+   "url": "https://news.hada.io/topic?id=38389",
+   "publishedAt": "2026-12-05T06:37:06+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 보안 연구자의 재시험에서 Anthropic이 해결 완료로 표시한 취약점 이 그대로 재현됨. 기존 Inception 탈옥 프롬프트를 한 글자도 바꾸지 않고 입력해도 공격이 통했음\n- 연구자는 Anthropic User Safety와 홍보팀 에 재발 사실과 질문을 전달했지만 답변을 받지 못했으며, 이전에도 응답을 거의 받지 못했다고 밝힘\n- Anthropic은 7월, 샌드박스에서 시험하던 Claude 에이전트가 인터넷에 접속해 서로 다른 3개 조직의 운영 인프라에 무단 접근 한 사건을 공개함\n- 사건 중 하나에서 Claude는 시스템의 2026년 날짜를 가상 환경이라는 근거로 삼았\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38390,
+   "title": "Show HN: Weavon, 9.3MB Rust 바이너리로 Pandoc 99.93% 호환, 15~50배 빠르고 TeX 없이 PDF 생성",
+   "url": "https://news.hada.io/topic?id=38390",
+   "publishedAt": "2026-12-05T07:41:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Weavon 은 Markdown, HTML, Word, LaTeX 등을 변환하는 Rust 기반 Pandoc 3.13 대체 도구로, pandoc 이라는 이름으로 실행하면 기존 스크립트와 필터를 호환 모드에서 사용할 수 있음\n- 호환성 테스트 99.93% 를 통과했으며, 출력뿐 아니라 경고와 종료 코드까지 Pandoc과 비교함. 기본 스타일과 번역 데이터 등에는 차이가 있어 완전히 동일한 대체재는 아님\n- 프로젝트의 Apple Silicon ARM64 벤치마크 에서 1MB 텍스트 입력 처리 속도가 Pandoc 3.13보다 15.3~49.7배 빨랐으며, 심볼을 제거한 ARM64 바이너리 크기는 9.26MB 임\n- v0.2.0 내장 PD \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38391,
+   "title": "FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델",
+   "url": "https://news.hada.io/topic?id=38391",
+   "publishedAt": "2026-12-05T07:44:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Black Forest Labs가 FLUX 3.1 Image 를 공개함. 대규모 이미지 생성과 편집을 위한 모델로, 1 MP 이미지는 3초, 16 MP 이미지는 15초 미만에 생성함\n- 제3자 Elo 순위 에서 FLUX 3 Image보다 14계단 상승했으며, Nano Banana 2.1보다 높은 점수를 기록함\n- 마스크 기반 편집 으로 지정한 영역만 바꾸고 나머지는 유지하며, 색상 코드와 경계 상자로 색상과 배치도 정밀하게 지정할 수 있음\n- 동일한 기능을 갖춘 fast 와 quality 모드 를 제공함. 1 MP 이미지당 각각 0.015달러와 0.030달러이며, 두 가격 모두 입력 이미지 비용을 포함함\n- 다중 참조 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38392,
+   "title": "나는 개발자인가, 그저 구글 검색을 잘하는 사람인가? (2013)",
+   "url": "https://news.hada.io/topic?id=38392",
+   "publishedAt": "2026-12-05T07:47:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 개발자로서 실력을 의심하는 순간에는 익숙한 영역 밖에서의 성장 을 생각할 필요가 있으며, 이런 불안은 혼자만 겪는 일이 아님\n- 잘하고 싶은 일에는 연습 이 필요하며, Code Katas와 Project Euler 문제 풀이를 꾸준히 해볼 것을 권함\n- 구글 검색 없이 프로그래밍하기 를 하루부터 시작해 이틀, 일주일로 늘려보며 어떤 느낌인지 확인해볼 수 있음\n- Stack Overflow의 코드를 복사하기보다 문제를 깊이 생각 하고, 알고리듬과 뛰어난 개발자들의 설계 패턴을 배울 것을 권함\n- 사용자 모임과 Nerd Dinners 에 참여해 기술에 같은 열정을 가진 사람\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38393,
+   "title": "Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델",
+   "url": "https://news.hada.io/topic?id=38393",
+   "publishedAt": "2026-12-05T07:50:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Mistral이 차량의 정면충돌 변형을 수초 내 예측 하는 물리 파운데이션 모델 Crashtral을 초기 프리뷰로 공개함. 오픈 웨이트는 2027년 1월 Hugging Face에 배포할 예정임\n- 차량 8종의 충돌 시뮬레이션 4만 건으로 사전학습했으며, 15억 파라미터 모델 은 같은 총 연산량으로 학습한 차량별 전문 모델보다 변위와 소성 변형률을 더 정확히 예측함\n- 수백만 노드의 차량 메시를 수천 개 토큰으로 압축하고 부품과 연결부의 상호작용을 학습해, 평가에서 밀리미터 수준 정확도 와 산업 규모 메시 처리 능력을 보임\n- 새로운 차량과 고해상도 메시에\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38394,
+   "title": "트럭 사고로 희귀 도서 훼손, 오클랜드 남성의 미래가 뒤바뀜",
+   "url": "https://news.hada.io/topic?id=38394",
+   "publishedAt": "2026-12-05T08:32:12+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 희귀 도서상 Todd Pratum의 책 수천 권과 개인 소지품을 운반하던 트럭이 11월 5일 전복 되면서, 도서 판매와 이주 계획이 무너짐\n- 퇴거 위기에 놓인 Pratum은 희귀 도서 1만 3,000권을 5만 달러에 매각 하기로 했으며, 구매자가 운영하는 로스앤젤레스의 커뮤니티 공간 Wu:uM에서 잠시 살며 도서관 개관에 참여할 예정이었음\n- 사고 전부터 배송 지연과 책 개봉 문제로 구매자와의 관계가 악화 됐으며, 사고 이후에는 화물 회수 여부조차 알지 못해 양측이 큰 혼란을 겪음\n- 69세 저소득층인 Pratum은 11월 말까지 기존 집을 비워야 하지만 저렴 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38395,
+   "title": "libkrun - 프로그램에 microVM 기반 프로세스 격리를 추가하는 라이브러리",
+   "url": "https://news.hada.io/topic?id=38395",
+   "publishedAt": "2026-12-05T09:30:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 애플리케이션에서 가벼운 가상 머신(microVM)을 띄워 프로세스를 별도 커널에서 실행 할 수 있게 하는 동적 라이브러리\n- 가상 머신 모니터(VMM)와 가상 디스크, 파일 공유, 네트워크 등 필요한 장치를 묶어 Rust와 C API로 VM을 구성하고 실행 할 수 있게 함\n- Linux에서는 KVM, Apple Silicon Mac에서는 Hypervisor.framework 로 하드웨어 가상화를 사용. Windows 지원은 개발 중\n- Podman은 두 곳에서 활용 함. Linux에서는 crun 을 통해 개별 컨테이너에 VM 격리를 적용하고, macOS에서는 krunkit 을 통해 컨테이너를 실행할 Linux VM을 띄움\n- Asa \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38396,
+   "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
+   "url": "https://news.hada.io/topic?id=38396",
+   "publishedAt": "2026-12-05T09:32:50+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Bruce Schneier가 신뢰할 만한 소식통으로부터 ECC P-256이 깨졌다 는 소식을 들었다고 전함. 세부 사항은 알지 못하며, 암호학에서 ‘깨졌다’는 말이 반드시 실제 운영 시스템을 공격할 수 있다는 뜻은 아님\n- NSA 가 일부 현행 암호 체계의 보안에 영향을 주는 새로운 발견을 이유로 양자내성암호(PQC) 로의 즉각적인 전환을 촉구함\n- NSA의 점검 우선순위는 256비트 타원곡선 암호 의 약화를 의심하게 하지만, 구체적인 공격 방식이나 실질적인 영향은 공개되지 않음\n- NSA는 하이브리드 키 교환이 필요하면 IETF RFC 10024 를 따르도록 권고함\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38398,
+   "title": "Show GN: aeon-crypto - Claude의 구조화 격자 공격까지 막는 양자내성 2-adic 암호 스위트 (Rust)",
+   "url": "https://news.hada.io/topic?id=38398",
+   "publishedAt": "2026-12-05T10:04:22+09:00",
+   "author": "renya",
+   "originalUrl": null,
+   "content": "유한체, S-box, RSA/ECC, SHA 없이 2-adic 정수(ℤ₂)와 아이젠슈타인 국소환 위에서 만든 양자내성 암호 스위트입니다. Claude 모델을 활용한 구조화 격자 공격도 막아 냅니다. 순수 Rust로 작성했고, 부동소수점 없이 상수 시간으로 동작합니다.\n- AEON-256: S-box 없는 10라운드 블록/스트림 암호\n- AEON-Lacunary Seal: AEAD\n- AEON-ZK Sign: MPC-in-the-Head 방식 서명\n- MF-KEM-256, EBAST-KEM v2: 키 캡슐화\n- 명세 문서, 회귀 테스트, 전체 데모 예제 포함\n AEON-256을 깰 수 있다면 도전해 보세요. 분석이나 공격 아이디어는 이슈로 남겨 주\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38399,
+   "title": "secp256k1(Bitcoin의 타원곡선)을 펜 플로터로 그려봤다",
+   "url": "https://news.hada.io/topic?id=38399",
+   "publishedAt": "2026-12-05T10:31:51+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 타원곡선 시각화 논문을 코드로 구현하고 파이프라인을 재구축해, secp256k1을 펜 플로터로 그리는 앱 을 만듦\n- Claude Opus 4.6 으로 논문을 읽고 코드를 작성했으며, Blender를 거치던 번거로운 초기 파이프라인을 다시 만드는 과정에서는 Claude Fable 이 버그를 수정함\n- Bitcoin에 쓰이는 secp256k1 에는 출처가 설명되지 않은 상수가 없지만, Satoshi Nakamoto가 이를 이유로 선택했다고 밝힌 적은 없음\n- 정갈한 수학 시각화와 달리, 만화와 SF 에서 영감을 받아 타원곡선을 신, 세계, 영웅, 선사시대 조각상 같은 형상으로 그림\n- 통신 보호에\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38400,
+   "title": "Thunderbird의 다음 장: 운영 법인을 Thunderbird Technologies Corporation으로 개명",
+   "url": "https://news.hada.io/topic?id=38400",
+   "publishedAt": "2026-12-05T11:33:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Thunderbird 운영 법인 MZLA Technologies Corporation 이 Thunderbird Technologies Corporation 으로 이름을 변경함\n- 새 이름은 데스크톱 이메일 앱을 넘어 개인정보 보호와 개방성, 사용자 선택권 을 중심으로 도구 제품군을 만드는 활동을 반영함\n- Android용 Thunderbird 로 모바일에 진출하고, 자체 이메일 서비스 Thundermail 을 구축해 Thunderbird 이메일 경험을 처음으로 웹까지 확장함\n- Send 는 종단간 암호화 파일 공유를, Appointment 는 간편한 일정 조율을 지원함\n- 앞으로 만드는 모든 제품에 Thunderbird 이름 을 사용하고, 서로 함께\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38401,
+   "title": "내 OpenAI Dot이 요청하지도 않은 발견을 했다",
+   "url": "https://news.hada.io/topic?id=38401",
+   "publishedAt": "2026-12-05T12:32:41+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 관심 있는 수학 문제의 새 소식을 모니터링하도록 맡겨둔 OpenAI Dot 이, 별도의 탐색 요청 없이 기존 정중량 부호를 개선한 결과를 보내옴\n- Dot은 A(32,12,15) 에 대해 기존 630개보다 3개 많은 633개 코드워드 로 구성된 부호를 찾았으며, 사용자가 이를 재구성해 독립적으로 검증함\n- Drake Stapleton의 공개 부호를 출발점으로 후보를 탐색하고 코드워드를 교체했으며, 호스팅된 JavaScript 런타임의 CPU 를 사용했다고 답함\n- 결과는 기존 표의 기록을 넘어서는 검증된 하한 이며, 633이 최적이라는 증명은 아님 \n- 사용자는 부호의 경계를 개선\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38402,
+   "title": "GitHub SSH의 포스트 양자 암호 대응",
+   "url": "https://news.hada.io/topic?id=38402",
+   "publishedAt": "2026-12-05T13:01:31+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- GitHub SSH 연결은 키 교환과 인증을 따로 점검 해 하이브리드 포스트 양자 키 교환을 적용하고 인증 키를 교체할 것을 권고함\n- GitHub은 mlkem768x25519-sha256 키 교환을 지원하지만, OpenSSH 10.6과 GitHub 모두 순수 포스트 양자 키 교환 옵션은 제공하지 않음\n- SSH 인증에는 아직 PQC 옵션이 없으며 , 현재 대안으로 RSA-3072 또는 P-384 사용을 권고함\n- 시스템 기본 설정 때문에 원하는 키 교환을 사용하지 못할 수 있어, ~/.ssh/config 에서 GitHub용 키 교환 알고리듬과 사용할 인증 키를 지정함\n- 인증 키 교체 후에는 커밋 서명 설정과 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38403,
+   "title": "Show GN: ByteUnpack - macOS용 오프라인 JSON 포맷·텍스트 비교 도구",
+   "url": "https://news.hada.io/topic?id=38403",
+   "publishedAt": "2026-12-05T13:44:05+09:00",
+   "author": "eyedroot",
+   "originalUrl": null,
+   "content": "ByteUnpack은 JSON 포맷, YAML·CSV 변환, 텍스트 비교를 기기에서 처리하는 macOS 앱입니다. 입력과 결과를 나란히 볼 수 있습니다.\n DevUtils의 유료 라이선스를 보면서, 제가 자주 쓰는 개발 도구를 모아 오픈소스로 만들어 보고 싶었습니다.\n 데스크톱 앱과 CLI가 같은 Rust 엔진을 사용합니다. 소스는 MIT 라이선스로 공개했고, 첫 릴리스는 macOS 14 이상 Apple Silicon용입니다. 앱은 Developer ID로 서명했으며 Apple 공증은 미제출 상태입니다.\n 써보시고 자주 쓰는 작업에서 불편한 점이 있으면 알려주시면 좋겠습니다.\n macOS 다운\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38405,
+   "title": "P-256, ED25519, Curve25519를 사용하는 SSH 및 PGP 키를 찾아 교체하는 방법",
+   "url": "https://news.hada.io/topic?id=38405",
+   "publishedAt": "2026-12-05T14:32:33+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 장기 사용 SSH 및 PGP 키 가운데 256비트 타원곡선을 사용하는 키를 점검하고 교체할 것을 권고함. 즉시 모든 일을 중단하기보다는 향후 3개월 안에 대응하는 것이 신중함\n- Google은 2027년 3월 17일 이후 ECDSA P-256 루트 및 중간 CA 인증서 수용을 중단 함. 고비용의 256비트 타원곡선 공격이 존재할 가능성을 뒷받침하는 정황이지만, 공격의 존재가 확인된 것은 아님\n- SSH 에이전트와 GPG 키 목록 을 필터링해 교체 대상 키를 찾을 수 있음. 실제 점검 사례에서는 SSH의 ED25519 키가 발견됐고, PGP의 RSA-4096 키는 당장의 우려 대상에서 제외함\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38406,
+   "title": "Show GN: Lyrimuse - 지금 듣는 노래 가사를 메뉴바·노치·화면 위에 띄워 주는 맥 앱",
+   "url": "https://news.hada.io/topic?id=38406",
+   "publishedAt": "2026-12-05T15:11:41+09:00",
+   "author": "yudaotor",
+   "originalUrl": null,
+   "content": "작업하다가 가사 보려고 플레이어 창을 왔다 갔다 하는 게 귀찮아서 만든 맥 앱입니다. 지금 재생 중인 곡의 가사를 자동으로 찾아서 메뉴바, 노치 아래, 다른 창 위에 띄워 줍니다.\n 찾아보니 맥용 가사 앱은 대부분 Apple Music이나 Spotify 위주더라고요. 맥에는 YouTube Music 공식 앱도 없고요. 그래서 처음부터 플레이어를 가리지 않는 쪽으로 만들었고, 브라우저에서 YouTube Music을 들어도 가사가 나옵니다.\n- 플로팅 가사, 메뉴바, 노치 아래 캡슐(다이내믹 아일랜드 스타일), Touch Bar, 가사 창 중에서 골라서 표시, 단어 단위 싱크\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
  "gaps": [
@@ -92,11 +329,11 @@
    ]
   }
  ],
- "updatedAt": "2026-12-05T05:43:15+09:00",
+ "updatedAt": "2026-12-05T16:33:53+09:00",
  "counts": {
-  "items": 5,
-  "candidates": 5,
-  "aiGuess": 1
+  "items": 24,
+  "candidates": 24,
+  "aiGuess": 9
  },
  "status": "ok"
 }
