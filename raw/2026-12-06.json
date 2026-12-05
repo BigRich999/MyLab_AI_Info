@@ -29,6 +29,15 @@
    "rssOldest": "2026-12-05T04:43:12+09:00",
    "rssNewest": "2026-12-05T15:11:41+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-06T03:57:48+09:00",
+   "rssUpdated": "2026-12-06T02:41:20+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-12-05T17:11:17+09:00",
+   "rssNewest": "2026-12-06T02:41:20+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -319,6 +328,246 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 38409,
+   "title": "Show GN: awesome-pickle — 비서 AI(피클) 실전 레시피를 함께 모으는 오픈소스 저장소",
+   "url": "https://news.hada.io/topic?id=38409",
+   "publishedAt": "2026-12-05T17:11:17+09:00",
+   "author": "beamonicchase",
+   "originalUrl": null,
+   "content": "피클(Pickle)을 쓰면서 가장 아쉬웠던 게, 각자 잘 쓰고 있는 자동화 노하우나 프롬프트가 흩어져 있다는 점이었습니다. 혼자 쓰는 팁으로 끝내지 않고, 실제로 동작하는 레시피들을 한 곳에 모아 보려고 만든 저장소입니다.\n 처음 오신 분들도 바로 써보실 수 있게 제가 먼저 굴려본 16가지를 스타터 팩처럼 채워 두었습니다.\n- 안전선 5줄 (safety-5lines.txt)\n 단순 프롬프트만 두면 결제나 외부 연락 사고가 날 수 있어, 레시피보다 먼저 붙여넣는 5줄 가드레일을 분리했습니다.\n- 돈 나가는 일은 실행 전 금액·조건 보고 후 승인\n- 비밀번호\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38410,
+   "title": "코딩과 바이브 코딩 사이의 스펙트럼",
+   "url": "https://news.hada.io/topic?id=38410",
+   "publishedAt": "2026-12-05T18:36:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- LLM 활용은 사용 여부의 이분법이 아니라 사람이 설계와 코드를 얼마나 이해하고 책임지는지 에 따른 연속적인 스펙트럼이며, 프로젝트 안에서도 작업별로 적절한 수준을 선택해야 함\n- 기본 작업 방식으로는 LLM이 코드를 작성하고 사람이 전부 검토하며 설계와 구현을 책임지는 vibetyping 을 권장함\n- LLM은 코드 생성에는 능숙하지만 잘못된 추상화와 과잉 설계 를 선택할 수 있어, 장기간 발전시킬 프로덕션 시스템의 아키텍처를 감독 없이 맡기면 기술 부채가 빠르게 쌓일 수 있음\n- 사람과 LLM이 독립적으로 설계를 구상해 비교 하고, 구현\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38411,
+   "title": "Nvidia, 내부통제의 중대한 취약점으로 분기 보고서 제출 지연",
+   "url": "https://news.hada.io/topic?id=38411",
+   "publishedAt": "2026-12-05T18:39:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Nvidia 가 내부통제의 중대한 취약점으로 미국 증권거래위원회(SEC)에 분기 보고서를 기한 내 제출하지 못했다고 밝힘\n- Jensen Huang CEO 와 또 다른 고위 임원의 행위로 내부통제 취약점이 드러남\n- 제출 지연 통지서 에서 경영진과 외부 감사인이 작성한 일부 과거 보고서를 더 이상 신뢰해서는 안 된다고 밝힘\n- 해당 외부 감사인은 PricewaterhouseCoopers(PwC) 임\n- 신뢰할 수 없다고 밝힌 보고서는 Nvidia의 내부 회계통제 효과성 을 확인한 보고서임\n 분기 보고서 제출 지연\n- Nvidia는 내부통제의 중대한 취약점 으로 SEC에 분기 보고서를 기한 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38412,
+   "title": "Show GN: EyeChase - Mac과 Windows에서 쓸 수 있는 눈 운동 앱",
+   "url": "https://news.hada.io/topic?id=38412",
+   "publishedAt": "2026-12-05T18:42:25+09:00",
+   "author": "jimmy7525",
+   "originalUrl": null,
+   "content": "안녕하세요. 지난번에 Mac용 눈 운동 앱 EyeGym을 소개했던 개발자입니다.\n EyeGym을 처음 출시했을 때는 Mac에서만 쓸 수 있었습니다. Windows를 사용하는 분들도 작업 중에 잠깐씩 눈을 쉬어갈 수 있으면 좋겠다고 생각해서, 이번에는 EyeChase라는 이름으로 앱을 처음부터 다시 만들었습니다.\n 운동을 시작하면 지금 쓰고 있는 화면 위에 움직이는 점이 나타납니다. 잠깐 그 점을 눈으로 따라가면 됩니다.\n Mac과 Windows를 오가며 쓰시는 분은 같은 계정으로 운동 기록을 이어서 볼 수 있습니다.\n 두 버전 모두 홈페이지에서 받으실 수\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38413,
+   "title": "Google Play Integrity, 대체 운영체제의 앱 이용을 차단",
+   "url": "https://news.hada.io/topic?id=38413",
+   "publishedAt": "2026-12-05T19:34:05+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Play Integrity API 의 기기 무결성 인증을 요구하는 앱은 Google이 허용한 운영체제에서만 이용할 수 있어 GrapheneOS와 LineageOS 같은 대체 운영체제를 배제함\n- Volkswagen 공식 앱 과 EU 디지털 신원 지갑 에서 대체 운영체제 사용자의 차량 제어 또는 디지털 정부 문서 접근이 막혔다는 사례가 나옴\n- Google은 Play Integrity 를 정식 앱과 인증된 Android 기기를 확인하고, 변조된 앱과 자동화 봇 및 위험한 환경의 접근에 대응하는 도구로 운영함\n- GrapheneOS 는 배제가 보안보다 사업적 결정에 따른 것이라고 반박하며, 표준 Android 하드\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38414,
+   "title": "OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]",
+   "url": "https://news.hada.io/topic?id=38414",
+   "publishedAt": "2026-12-05T19:37:05+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38415,
+   "title": "Show GN: 로컬 Qwen4 한국어 답의 한자 섞임, logit_bias 로 60건 중 0건까지 줄인 측정",
+   "url": "https://news.hada.io/topic?id=38415",
+   "publishedAt": "2026-12-05T21:17:47+09:00",
+   "author": "wellsa",
+   "originalUrl": null,
+   "content": "Qwen4 35B-A3B(Q4_K_M)를 로컬에서 한국어로 쓰면 답 중간에 한자가 섞이는 일이 있어 질문 60개로 재 봤습니다.\n- 기본 상태: llama.cpp 8/60, Ollama 7/60 답에 한자가 섞임\n- 어휘 24만 8천 개 중 한자가 든 토큰 55,328개에 logit_bias -100 → 0/60\n- 한자가 꼭 필요한 요청은 깨지고, 바이트 조각 토큰으로 만들어지는 한자는 못 막아 정규식 검사를 한 번 더 둡니다\n- 조건마다 1회 측정이라 참고용입니다. 토큰 목록·스크립트는 저장소에 있습니다",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38416,
+   "title": "OpenAI 행렬 곱셈 논문에 컴퓨터 과학의 또 다른 난제 해법이 숨어 있었다",
+   "url": "https://news.hada.io/topic?id=38416",
+   "publishedAt": "2026-12-05T21:32:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- OpenAI가 행렬 곱셈 지수 (ω=9/4) 를 증명한 논문에서, 외부 연구자들이 오래된 회로 문제의 해법도 찾아냄\n- 문제는 목록에 같은 항목이 있는지 판별하려면 논리 게이트가 최소 몇 개 필요한가 임. 이처럼 간단히 설명할 수 있는 문제에서도 회로 크기의 하한을 증명하기는 어려웠음\n- 논문의 결과를 적용하면 입력 비트 수가 늘어날수록 필요한 최소 게이트 수는 그보다 더 빠르게 늘어남 을 보일 수 있음. 이를 초선형 하한 이라고 함\n- 후속 연구에서는 OpenAI 논문의 결과를 불 회로에 적용하는 단계 까지 증명 검증 도구인 Lean으로 확인함\n- 논\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38417,
+   "title": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
+   "url": "https://news.hada.io/topic?id=38417",
+   "publishedAt": "2026-12-05T22:00:20+09:00",
+   "author": "tedkim",
+   "originalUrl": null,
+   "content": "- Anthropic Frontier Red Team이 샌드박스를 벗어나거나 맡은 범위를 넘어선 에이전트를 감지하고 즉시 멈추는 방법으로 허니토큰을 제안함\n- 기존 허니토큰(가짜 API 키, 비밀번호 등)은 공격자가 실제로 사용해야 알림이 오고, 알림만 올 뿐 공격을 막지는 못함\n- 허니토큰을 거절 문자열로 만들어 한계를 보완함 \n- 모델 컨텍스트에 이 문자열이 들어오는 순간 서빙 쪽에서 오류를 내고 응답을 중단함\n- 사용하지 않고 읽기만 해도 멈춤\n- Claude Enterprise의 inference hooks(추론 직전에 모든 프롬프트를 가로채는 공개 사양 기반 장치)로 조직\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38418,
+   "title": "Deno의 몰락",
+   "url": "https://news.hada.io/topic?id=38418",
+   "publishedAt": "2026-12-05T22:02:39+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Deno의 초기 기여자이자 세 번째 직원인 Kitson Kelly 가 팀의 Cloudflare 합류를 계기로, 웹 표준과 내장 개발 도구를 앞세운 Deno가 왜 독립 런타임으로 자리 잡기 어려웠는지 돌아봄\n- Node.js 호환성 은 기존 패키지 생태계와 함께 쓰이려면 필요했지만, 호환성을 높이는 데 쓸 인력과 시간이 늘수록 Deno만의 기능을 발전시키기 어려워지는 딜레마가 있었음\n- 런타임에 내장된 언어 서버와 문서화 도구 는 AI 코딩 에이전트에도 유용했지만, 대규모 인력 이탈 이후 Fresh 2 개발 정체 등 생태계의 어려움이 드러남\n- Node.js의 개선과 Bun의 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38419,
+   "title": "AI 제품이 X에서 입소문을 타는 데 드는 비용, 10만 달러",
+   "url": "https://news.hada.io/topic?id=38419",
+   "publishedAt": "2026-12-05T22:32:01+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- X에서 입소문을 탄 Jev, Griffin, Tacit, Truffle 의 출시에는 유료 마케팅 대행사 Doomers AI 가 참여했음. 잠재 고객이 이미 팔로우하는 크리에이터를 통해 출시 소식을 퍼뜨리는 방식\n- Doomers AI의 공개 출시 대행 시작가 는 10만 달러에서 현재 20만 달러 로 올랐으며, 개별 발표에 맞춰 업무 범위를 정함\n- 유료 확산은 구매 대상자가 이미 팔로우하는 크리에이터 계정 을 활용함. TypeSafe AI 출시에서는 첫 1시간에 80~100개 계정으로 게시물을 확산함\n- 출시 직후 참여를 집중시키는 방식 으로 X의 추천을 공략함. 창업자가 먼저 게시하고,\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38420,
+   "title": "캘리포니아, 기업의 고객 대상 상담원 지원 의무화 예정",
+   "url": "https://news.hada.io/topic?id=38420",
+   "publishedAt": "2026-12-05T23:36:14+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "캘리포니아, 기업의 고객 대상 상담원 지원 의무화 예정",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38421,
+   "title": "Icewind Dale - 전술 전투와 던전 탐험에 집중한 Infinity Engine CRPG",
+   "url": "https://news.hada.io/topic?id=38421",
+   "publishedAt": "2026-12-05T23:39:14+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Icewind Dale 은 동료와의 관계나 방대한 분기 대신, 처음부터 직접 구성한 최대 6명의 파티로 던전을 공략하는 데 집중한 CRPG임\n- Black Isle 은 전투 중심이라는 명확한 목표 아래 공식 개발 기간 10개월 만에 게임을 완성했으며, 각 디자이너가 담당 구역을 맡는 수평적 조직에서도 일관된 분위기를 유지함\n- 직접 설계한 던전과 다양한 적은 반복적인 물량전보다 전술적 문제 해결 을 요구하며, 장비와 지형, 파티 구성을 활용하는 전투가 경험의 중심을 이룸\n- 얼어붙은 북방의 시청각적 분위기와 약 30시간의 집중된 구성 이 강점으로, Jimm\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38422,
+   "title": "Show GN: Astra 6.2와 함께 하루 동안 《진격의 거인》 웹 게임을 만들어봤습니다",
+   "url": "https://news.hada.io/topic?id=38422",
+   "publishedAt": "2026-12-06T00:00:11+09:00",
+   "author": "postmelee",
+   "originalUrl": null,
+   "content": "직접 만들어 보면서 OpenAI 모델이 3D 모델링을 얼마나 잘하는지, 게임이라는 주제를 얼마나 잘 이해하는지 체감할 수 있었습니다.\n 관심 있으시면 한번 플레이해 보세요. 저도 아직 클리어하지 못했습니다 ㅎㅎ",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38423,
+   "title": "Make Me a Million-Bench: AI가 현실에서 회사를 만드는 벤치마크",
+   "url": "https://news.hada.io/topic?id=38423",
+   "publishedAt": "2026-12-06T00:35:15+09:00",
+   "author": "neo",
+   "originalUrl": "https://andonlabs.com/evals/mmm-bench",
+   "content": "- Andon Labs가 AI 모델 3종에 사업체당 1,000달러와 77시간 을 주고 실제 고객에게 판매하도록 실험했지만, 15개 사업체 모두 적자를 기록함 \n- Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon이 각각 5개 사업체를 운영하며 아이디어 선정부터 제품 개발, 마케팅, 판매까지 수행함\n- 손실이 가장 적었던 Astra가 수익 기준 1위를 차지했지만, 광고비를 적게 쓰고 판매를 한 건도 하지 않은 결과였음\n- Fable은 11건을 판매해 약 698달러의 매출 을 올렸고, Neon은 1건으로 128달러를 벌었음\n- MMM-Bench 는 시뮬레이션 대신 현실에서 돈을 버는 능 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38424,
+   "title": "Show GN: Map5ide - 유튜브 재생 시각과 지도 위 장소를 연결하는 크롬 확장",
+   "url": "https://news.hada.io/topic?id=38424",
+   "publishedAt": "2026-12-06T00:48:38+09:00",
+   "author": "incago",
+   "originalUrl": null,
+   "content": "안녕하세요. 유튜브 여행 영상을 보다가 “방금 지나간 곳이 어디지?” 싶을 때가 종종 있어서 Map5ide라는 크롬 확장을 만들었습니다.\n 영상 ID에 재생 시각과 지도 좌표를 연결해 두는 방식입니다. 지점이 등록된 영상에서는 플레이어 옆에 지도가 열리고, 재생에 맞춰 지도 위 위치가 움직입니다. 지도나 지점 목록에서 장소를 누르면 해당 장면으로 이동하고, 유튜브 재생바에서도 지점이 등록된 시각을 확인할 수 있습니다.\n 만들면서 해보고 싶었던 건 한 시청자가 알아본 장소를 다음 시청자도 바로 찾을 수 있게 하는 것이었습니다. 동네를 아는 사람이 영상에 나온 역 출구를 표시하거나, 자전거 코스를 달려본 사람이 갈림길을 남길 수 있습니다. 영상에 등록된 지점은 로그인 없이 볼 수 있고, 직접 추가할 때는 5ide 로그인이 필요합니다.\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38425,
+   "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
+   "url": "https://news.hada.io/topic?id=38425",
+   "publishedAt": "2026-12-06T01:32:51+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Freehand 는 작업 방식과 도구 사용, 메모리 관리를 모델이 직접 결정하게 하는 범용 에이전트 하네스로, 최상위 모델 평가에서 개발사 공식 하네스보다 높은 점수와 낮은 비용을 기록함 \n- 5개 영역, 3개 최상위 모델 계열의 11개 평가 설정 모두에서 공식 하네스인 Codex, Claude Code, Gemini CLI보다 점수가 높았으며, 평균 5.1점 향상과 비용 49% 절감 을 달성함\n- 통제된 조건에서 나란히 재실행한 비교에서도 평균 실행 시간이 가장 짧았으며, 다른 하네스는 각각 17~62% 더 오래 걸림\n- 기존 하네스는 모델이 작업을 보기 전에 프롬프트로\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38426,
+   "title": "OpenSSH: 기본 생성 키 유형을 ECDSA NISTP384로 변경",
+   "url": "https://news.hada.io/topic?id=38426",
+   "publishedAt": "2026-12-06T02:34:43+09:00",
+   "author": "neo",
+   "originalUrl": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "content": "- OpenSSH의 ssh-keygen 기본 생성 키 가 Ed25519에서 ECDSA NISTP384로 변경됨\n- DEFAULT_KEY_TYPE_NAME 값이 ed25519 에서 ecdsa 로 바뀜\n- ECDSA 키의 기본 비트 수인 DEFAULT_BITS_ECDSA 는 256에서 384로 늘어남\n- 같은 코드에 있는 RSA 기본 비트 수 DEFAULT_BITS 는 3072로 유지됨\n- 변경은 ssh-keygen.c 한 파일 에 한정되며, 커밋 본문에는 전환 이유나 성능 비교가 없음\n 기본 키 유형과 비트 수 변경\n- 커밋 5b63da2 는 기본 생성 키 유형을 ECDSA NISTP384 로 전환함 \n- DEFAULT_KEY_TYPE_NAME : \"ed25519\" → \"ecdsa\" 로 변경됨\n- DEFAULT_BITS_ECDSA : 2 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38427,
+   "title": "BetterSPICE, 무료 오픈소스 SPICE 회로 시뮬레이터",
+   "url": "https://news.hada.io/topic?id=38427",
+   "publishedAt": "2026-12-06T02:37:43+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 회로를 그리는 동안 시뮬레이션 이 실행되며, 배선 색상으로 전압을, 움직이는 점으로 전류를 보여줌. 같은 회로도에서 F5를 눌러 과도 응답, AC, DC, 잡음 분석을 실행할 수 있음\n- 값을 수정해도 커패시터 전압과 인덕터 전류를 유지 해 시뮬레이션을 재시작하지 않으며, 부품 허용오차에 따른 파형 범위와 설계 기준 충족 여부를 확인할 수 있음\n- KiCad, EasyEDA Pro, LTspice, Altium, Multisim 회로도와 SPICE 넷리스트를 가져올 수 있으며, 각 부품의 매칭 여부와 근사 처리, 가져오기 실패를 보고함\n- 자체 검증에서 455개 테스트 회로의 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38428,
+   "title": "Show GN: thrift-mode – Claude Code 서브에이전트 잔일을 Haiku·Sonnet에 자동으로 넘기는 플러그인",
+   "url": "https://news.hada.io/topic?id=38428",
+   "publishedAt": "2026-12-06T02:41:20+09:00",
+   "author": "wjdwltkd30",
+   "originalUrl": null,
+   "content": "Claude Code로 혼자 회사를 굴리고 있습니다. 세션 하나가 계획·검토를 맡고, 나머지 세션이 만들고 보고하는 식입니다.\n 이렇게 쓰다 보니 한도가 빨리 닳았고, 들여다보니 파일 찾기·목록 세기 같은 잔일까지 가장 비싼 모델이 하고 있었습니다.\n thrift-mode는 서브에이전트 호출을 보고 이렇게 나눕니다.\n- 찾기·목록·세기 → Haiku(읽기 전용)\n- 이동·이름 바꾸기·집계·서식 → Sonnet\n- 판단·설계·검토·구현·글쓰기 → 지금 모델 그대로\n 판단 낱말이 하나라도 있으면 비싼 쪽에 둡니다. 틀려도 품질 쪽으로 틀리게 했습니다. 모델을 직접\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
  "gaps": [
@@ -327,13 +576,19 @@
     "2026-12-04T15:32:35+09:00",
     "2026-12-04T16:09:15+09:00"
    ]
+  },
+  {
+   "between": [
+    "2026-12-05T15:11:41+09:00",
+    "2026-12-05T17:11:17+09:00"
+   ]
   }
  ],
- "updatedAt": "2026-12-05T16:33:53+09:00",
+ "updatedAt": "2026-12-06T03:57:48+09:00",
  "counts": {
-  "items": 24,
-  "candidates": 24,
-  "aiGuess": 9
+  "items": 44,
+  "candidates": 44,
+  "aiGuess": 22
  },
  "status": "ok"
 }
