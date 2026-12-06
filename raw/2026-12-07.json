@@ -29,6 +29,15 @@
    "rssOldest": "2026-12-06T18:52:05+09:00",
    "rssNewest": "2026-12-07T02:48:14+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-07T05:23:38+09:00",
+   "rssUpdated": "2026-12-07T04:50:55+09:00",
+   "entries": 2,
+   "added": 2,
+   "rssOldest": "2026-12-06T23:32:02+09:00",
+   "rssNewest": "2026-12-07T04:50:55+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -463,13 +472,37 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 38477,
+   "title": "기본 하드웨어의 4MB Macintosh Plus에서 실행하는 Linux 7.3",
+   "url": "https://news.hada.io/topic?id=38477",
+   "publishedAt": "2026-12-07T02:51:14+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Nugget Linux 는 MMU가 없는 7.83MHz 68000 CPU와 RAM 4MB를 갖춘 Macintosh Plus에서 메인라인 Linux를 실행하며, 800KB 플로피로 부팅함\n- 단일 플로피 구성 은 네트워크 없는 BusyBox 셸을, 플로피 2장 구성 은 네트워크와 데스크톱을 제공함\n- NADS 는 Nano-X 기반 초경량 데스크톱으로, Mac/Lisa/NeXT 스타일을 결합하고 Plus용 창 관리자와 파일 관리자를 갖춤\n- HFS 플로피 읽기/쓰기 를 지원하며, 데스크톱 설정을 Mac 플로피에 저장했다가 해당 디스크를 넣으면 복원함\n- 배포용 2장 세트에는 FrogFind를 이용하는 FrogSurf 브라우저 가 있지만\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38478,
+   "title": "운동은 주로 단백질 분해를 줄여 근육 크기를 키울 수도 있음",
+   "url": "https://news.hada.io/topic?id=38478",
+   "publishedAt": "2026-12-07T02:54:14+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 생쥐의 mTORC1 신호를 억제 하자 지속적인 기계적 과부하에 따른 근원섬유 수와 굵기 증가가 크게 줄어들어, 근육 성장의 초미세구조 적응에서 이 신호의 역할을 확인함\n- mTORC1은 단백질 합성을 촉진하기보다 단백질 분해를 제한해 축적을 허용 할 수 있다는 모델을 제안함\n- 다만 이번 실험은 단백질 합성과 분해를 직접 측정하지 않았으며 , 운동의 근육 성장 효과가 주로 분해 감소 때문이라는 해석은 아직 검증할 가설임\n- FIM-ID 형광 영상법 으로 근원섬유를 정량화하고 근절 길이와 부피를 비교해, 관찰된 굵기 증가가 조직 채취 과정의 인\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-07T03:57:54+09:00",
+ "updatedAt": "2026-12-07T05:23:38+09:00",
  "counts": {
-  "items": 36,
-  "candidates": 36,
-  "aiGuess": 22
+  "items": 38,
+  "candidates": 38,
+  "aiGuess": 23
  },
  "status": "ok",
  "gaps": [

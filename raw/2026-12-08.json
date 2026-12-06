@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-08",
+ "window": "2026-12-07 03:00 ~ 2026-12-08 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-07T05:23:38+09:00",
+   "rssUpdated": "2026-12-07T04:50:55+09:00",
+   "entries": 8,
+   "added": 8,
+   "rssOldest": "2026-12-06T23:32:02+09:00",
+   "rssNewest": "2026-12-07T04:50:55+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 38480,
+   "title": "OpenAI CFO, “광고 매출 연환산 30억 달러”는 단 하루 실적을 연간으로 환산한 수치라고 밝혀",
+   "url": "https://news.hada.io/topic?id=38480",
+   "publishedAt": "2026-12-07T03:34:57+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 게시물에 따르면 OpenAI CFO 가 광고 매출 연환산 30억 달러를 단 하루 실적 으로 계산했다고 밝힘\n- 연환산 30억 달러 는 실제 연간 매출이 아니라 하루 실적을 연간으로 환산한 값임\n- 기준이 된 날은 사이버 먼데이(Cyber Monday) 였음\n- 이 수치는 WSJ에 전달됐던 수치 임\n- 제공된 본문에는 CFO의 직접 인용문 이나 별도 근거 링크, 구체적인 환산 계산식은 없음\n 광고 매출 연환산 수치의 기준\n- 게시물에 따르면 OpenAI CFO 가 WSJ에 전달한 광고 매출 연환산 30억 달러 수치가 단 하루 실적을 기준으로 계산됐다고 밝힘 \n- 그 하루는 사이버 먼데이 였\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38481,
+   "title": "Minisign 2 출시, 양자내성 SLH-DSA 서명 지원",
+   "url": "https://news.hada.io/topic?id=38481",
+   "publishedAt": "2026-12-07T03:37:58+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Minisign 2 가 양자내성 서명인 SLH-DSA 를 지원하며 출시됨. 장기간 유효하고 안전한 서명을 위해 기존 Ed25519 이후의 선택지를 도입함\n- SLH-DSA는 보수적인 해시 기반 서명 방식 으로, 알려진 양자 알고리듬 중 고전 알고리듬보다 효율적으로 이를 깨는 방법은 없음\n- 128비트 보안 수준의 공개키가 32바이트 로 기존 Ed25519와 같음. 속도는 느리지만 주 용도인 소프트웨어 업데이트에서는 추가 비용이 실질적으로 미미함\n- 점진적 업데이트 로 설계돼 기존 구현에서 SLH-DSA 구현을 활용할 수 있다면 변경량이 작음. 키와 서명 형식은 기존 구\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38482,
+   "title": "오픈소스 볼류메트릭 캡처 시스템",
+   "url": "https://news.hada.io/topic?id=38482",
+   "publishedAt": "2026-12-07T03:40:58+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- OpenVolCap 은 사람의 퍼포먼스를 4차원 데이터로 기록하는 무료 오픈소스 볼류메트릭 캡처 시스템으로, DIY 카메라 기반의 촬영과 데이터 처리 파이프라인을 제공함\n- Raspberry Pi 기반 카메라 로 24 또는 30fps 동기화 PoE 캡처 시스템을 구성할 수 있으며, 모노/스테레오/RGB-D 구성을 지원함\n- Apriltag 기반 자동 보정 으로 촬영 단위 또는 프레임 단위의 카메라 보정이 가능하며, 빠른 설정과 희소 카메라 배열을 지원함\n- 한 번의 클릭으로 Postshot 또는 Instant NGP 형식 의 데이터셋을 준비하며, 피사체 마스킹과 스테레오/단안 깊이 처\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38483,
+   "title": "Show GN: Idiolect – 쓸수록 내 말귀를 알아듣는 1인용 로컬 macOS 음성 입력기 (Swift 6 + Rust + MLX)",
+   "url": "https://news.hada.io/topic?id=38483",
+   "publishedAt": "2026-12-07T03:43:10+09:00",
+   "author": "cree1116",
+   "originalUrl": null,
+   "content": "클라우드 전송이나 구독료 없이 Apple Silicon 맥에서 오른쪽 Option 키를 누르고 평소처럼 말하면 커서에 바로 입력되는 로컬 macOS 음성 입력기입니다. (macOS 15+, MIT 라이선스)\n 1. 한국어·한영 실사용에 맞춘 \n- 추임새 제거 및 한영 조사 보존: \"어... 리액트로 풀리퀘스트 올릴게요\" → React로 PR 올릴게요\n- 자가 정정(Self-Repair) 반영: \"두 시 아니 세 시에 슬랙으로 말고 메일로 보내줘\" → 세 시에 메일로 보내줘\n- 의문사(\"뭐\" 등) 보존 및 문장부호 복원\n 2. 쓸수록 내 말귀에 맞춰지는 3층 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38484,
+   "title": "취리히 법률사무소 창문의 암호문 해독하기",
+   "url": "https://news.hada.io/topic?id=38484",
+   "publishedAt": "2026-12-07T04:41:54+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 취리히 Walder Wyss 법률사무소 의 창문에 설치된 기호 패널 6개를 해독한 결과, Ovid의 『변신 이야기』 중 세계의 네 시대를 다룬 라틴어 시와 작품 제작 기록이 드러남\n- 기호를 모서리 위치와 선의 높이 로 코드화하고 반복되는 단어를 분석해, 글자마다 고정된 기호를 대응시키는 단순 치환 암호일 가능성을 확인함\n- 모의 담금질과 4-그램 점수화 로 문자 대응 관계를 탐색함. 독일어 통계로는 실패했지만 라틴어 통계로 바꾸자 대부분 같은 정답에 수렴함\n- 마지막 패널의 제작 기록 은 작품이 2015년에 만들어졌으며, 제작자가 스위스 건축\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38485,
+   "title": "Dario Amodei의 아내에 관한 정보 공유를 거부한 Claude",
+   "url": "https://news.hada.io/topic?id=38485",
+   "publishedAt": "2026-12-07T04:44:54+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "Dario Amodei의 아내에 관한 정보 공유를 거부한 Claude",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38486,
+   "title": "AI 주도 사기 경제: 설득 지식, 소비자 취약성과 역량 강화",
+   "url": "https://news.hada.io/topic?id=38486",
+   "publishedAt": "2026-12-07T04:47:55+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 온라인 사기는 빠르게 증가하며 디지털 시장 전반에서 소비자에게 상당한 피해를 주는 AI 기반 악의적 설득 시도 임\n- AI는 사기를 만들고 실행하기 쉽게 만드는 동시에 정교함과 규모 를 높임\n- 소비자 취약성 은 악의적 설득에 넘어갈 가능성을 높일 수 있으며, 사기 피해의 결과로 새롭게 발생하거나 심화될 수도 있음\n- 규제와 자율규제를 보완하려면 소비자가 사기에 대응할 수 있도록 역량 강화 가 필요함\n- 대응 역량은 악의적 설득의 인식과 저항 , 피해 신고, 시간에 따른 회복과 적응을 통한 회복탄력성 에 초점을 맞춤\n AI가 바꾸는 온라인 사\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38487,
+   "title": "Rust(게임), C#으로 재작성 중",
+   "url": "https://news.hada.io/topic?id=38487",
+   "publishedAt": "2026-12-07T04:50:55+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Facepunch가 Rust를 자체 개발 전용 엔진 으로 옮기고 있으며, Steam의 new-engine 브랜치에 서버 빌드를 공개함\n- 일부 대규모 공식 서버에 새 엔진을 적용한 테스트에서 기존 대비 약 10배의 서버 성능 을 확인함. 클라이언트에서도 비슷한 성과를 기대하지만 아직 결과를 공개하지 않음\n- 새 렌더러는 GPU 주도 방식 으로 설계됐으며, Vulkan만 지원하고 셰이더를 전면 재작성함. 거의 모든 부분에 .NET 11 을 사용하고 적합한 곳에는 NativeAOT를 적용함\n- 별도의 네트워크 개선으로 RakNet의 수용 한계를 약 2배 높이고, 하드코딩된 1,024명 제\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-07T05:23:38+09:00",
+ "counts": {
+  "items": 8,
+  "candidates": 8,
+  "aiGuess": 4
+ },
+ "status": "ok"
+}
