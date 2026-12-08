@@ -20,6 +20,15 @@
    "rssOldest": "2026-12-08T09:40:02+09:00",
    "rssNewest": "2026-12-08T21:02:43+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-09T03:57:44+09:00",
+   "rssUpdated": "2026-12-09T02:31:34+09:00",
+   "entries": 7,
+   "added": 7,
+   "rssOldest": "2026-12-08T14:08:44+09:00",
+   "rssNewest": "2026-12-09T02:31:34+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -454,6 +463,90 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 38610,
+   "title": "Show GN: 매일열장 - 하루 한 문장만 남기는 독서 기록 앱",
+   "url": "https://news.hada.io/topic?id=38610",
+   "publishedAt": "2026-12-08T22:58:07+09:00",
+   "author": "teamjurassic",
+   "originalUrl": null,
+   "content": "'매일열장'은 하루에 읽은 쪽수와 문장 하나만 남기는 독서 기록 앱입니다. iOS와 Android에서 무료로 받을 수 있고, 로그인하기 전에도 다른 사람이 남긴 한마디를 볼 수 있습니다. 저는 대형 게임 회사에서 일하는 개발자이고 독서 모임을 3년째 꾸리고 있습니다. 이 앱은 혼자 만들어 8월에 App Store에 냈고, 10월에 영어판(Leaf by Leaf)도 열었습니다.\n 시작은 2024년이었습니다. 취업하고 나니 퇴근하고는 코드 대신 책을 읽고 싶었는데 친구들이랑 하면 매번 저만 읽어서, 사내 동호회에서 책 읽는 사람들을 찾아 \"매일 읽은 만큼 인증하는 스터디\"를 열었습니다. 규칙은 하루 20쪽, 기억에 남는 한 문장. 잘 됐는데 사람이 늘수록 집계가 일이라 한동안 접었고, 올해 6월에 다시 열면서 집계를 홈서버 AI 에이전트한테 시켰습니다. 카톡방에 안드로이드 컨테이너를 붙여 메시지를 받고, 정규식이 먼저 거르고 LLM은 \"이게 인증인지 잡담인지\"만 판단합니다. 6월 한 달에 149회 인증, 8,560쪽, 36권이 쌓였고 10월 7기는 17명이 151회, 11,252쪽, 50권을 읽었습니다.\n 봇만으로 충분했으면 앱은 안 만들었을 겁니다. 문제는 기록이 쌓이는 쪽이었습니다. 대시보드를 노션으로 쓰고 있었는데, 동아리 밖 사람이 들어오면 노션 외부 인원의 권한 관리가 힘들었고, 일반 플랜으로는 인원도 감당이 안 됐습니다. 그래서 6월 17일에 첫 커밋을 하고 58일 뒤에 출시했습니다.\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38611,
+   "title": "HashiCorp가 침해당함",
+   "url": "https://news.hada.io/topic?id=38611",
+   "publishedAt": "2026-12-08T23:31:49+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- HashiCorp 가 2026년 12월 5일 지속적 통합(CI) 시스템에서 잠재적으로 악의적인 활동을 발견하고 조사와 억제 조치에 착수함\n- 조사 범위는 소프트웨어 빌드/서명/배포 자격 증명 에 대한 무단 접근 가능성과 이미 배포한 릴리스에 미쳤을 수 있는 영향을 포함함\n- 현재까지 공개된 커뮤니티 및 엔터프라이즈 릴리스가 변조됐다는 증거는 확인하지 못했으며 , 조사와 검증은 계속 진행 중임\n- 예방 차원에서 신규 소프트웨어 릴리스를 제한 하고, 영향을 받은 자격 증명을 식별해 교체하고 있음\n- 사용자에게 활동 로그 점검, Terraform 의존성 버전\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38612,
+   "title": "Show GN: evalship - 프로덕션 AI 호출 모니터링과 PR마다 확인하는 LLM eval",
+   "url": "https://news.hada.io/topic?id=38612",
+   "publishedAt": "2026-12-09T01:36:55+09:00",
+   "author": "garmdotcom",
+   "originalUrl": null,
+   "content": "evalship은 제품이 하는 AI 호출의 문제를 잡아 주는 서비스입니다. Claude Code, Codex, Cursor 같은 코딩 에이전트에게 \"Set up https://evalship.com/setup.md\" 한 줄을 주면 에이전트가 저장소에서 설정을 진행합니다. 공개 저장소는 무료이고, 무료 플랜에 비공개 저장소 1개가 포함됩니다.\n 만든 이유: AI 기능을 만드는 팀들과 이야기해 보니, 프로덕션 트레이스를 챙겨 보는 팀도, eval을 CI에서 돌리는 팀도 거의 없었습니다. eval이 있어도 로컬 스크립트를 가끔 손으로 돌리는 정도였습니다. 그래서 설정은 코딩 에이전트에게 맡기고, 문제가 생기면 찾아보지 않아도 알려 주는 쪽으로 만들었습니다.\n- Monitor: 앱이 프로덕션에서 하는 AI 호출을 하나씩 확인합니다. 호출이 실패하거나, 지킬 수 없는 약속을 하거나, 개인정보를 내보내거나, eval이 검사하는 규칙을 어기면 이메일로 알려 줍니다. 원인이 된 호출과 트레이스, 코딩 에이전트에게 넘길 수정 지시가 함께 옵니다. OpenRouter, Cloudflare AI Gateway, OpenTelemetry 또는 코드 한 줄로 연결합니다.\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38613,
+   "title": "정부 기밀 유출로 유명한 War Thunder 포럼, 폐쇄 예정",
+   "url": "https://news.hada.io/topic?id=38613",
+   "publishedAt": "2026-12-09T01:38:35+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- War Thunder 공식 포럼이 12월 28일부터 읽기 전용으로 전환 되며, 2월 8일 이후 완전히 폐쇄 될 예정임\n- 폐쇄 시 게시글, 댓글, 메시지를 포함한 모든 포럼 데이터가 삭제 되므로, 보관할 콘텐츠는 미리 저장해야 함\n- 포럼 폐쇄는 Gaijin 계정, 게임 접속, 진행 상황, 게임 내 아이템 에는 영향을 주지 않음\n- 커뮤니티 토론은 Discord 등 다른 플랫폼 에서 이어가며, 새 Discord에 기존 공식 포럼과 유사한 구조의 포럼을 구축할 계획임\n- 운영진은 전용 포럼을 대신하는 더 빠른 소통 방식 이 확산된 점을 폐쇄 배경으로 들며, 다른 플랫폼에서도 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38614,
+   "title": "Donald Knuth, 끝자락에서",
+   "url": "https://news.hada.io/topic?id=38614",
+   "publishedAt": "2026-12-09T01:41:35+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Donald Knuth가 크리스마스 강연에서 LLM에 대한 초기 회의감부터 오류 제보와 연구 문제 해답을 받아들이기까지 자신의 경험을 돌아봄\n- AI를 활용한 책의 오류 제보가 급증 하면서, 오류당 2.56달러를 지급하던 보상 제도를 중단하고 기존 오류 처리에 매달리게 됨\n- LLM을 이용한 보고에는 오류뿐 아니라 장 끝에 남겨둔 향후 연구 문제의 해답 까지 별도 요청 없이 포함되기 시작함\n- Knuth는 오류를 고치는 일은 기꺼이 하겠지만, 사람들이 더 일찍 발견해 주었으면 좋았을 것 이라는 아쉬움을 드러냄\n- 1962년부터 집필해 온 The Art of Compu \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38615,
+   "title": "Neural Deformable Optimizer: 천 시뮬레이션을 위한 학습 기반 반복 솔버",
+   "url": "https://news.hada.io/topic?id=38615",
+   "publishedAt": "2026-12-09T01:44:35+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- NeDO 는 암시적 Euler의 증분 포텐셜을 반복적으로 최소화하는 학습 기반 솔버로, 학습된 반복 연산 사이에 관통 방지 수치 기법을 결합함\n- 교사 솔버나 시뮬레이션 데이터 없이 비지도 학습 하며, 증분 포텐셜 자체를 손실 함수로 사용함. 약 11만 개 파라미터로 구성되고 단일 일반 GPU에서 2시간 이내에 학습이 수렴함\n- 연구진의 비교에서 같은 실행 시간에 VBD보다 100배, Newton보다 1만 배 낮은 잔차 에 도달했으며, 삼각형 약 4만 5,000개로 구성된 2겹 의상을 단일 일반 GPU에서 실시간보다 빠르게 시뮬레이션함\n- 반복 횟수로 속도와 정 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38616,
+   "title": "LibreOffice 다운로드와 기부 건수, 역대 최고 기록",
+   "url": "https://news.hada.io/topic?id=38616",
+   "publishedAt": "2026-12-09T02:31:34+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- LibreOffice 26.8 발표 를 기점으로 수년간 완만하게 늘던 다운로드와 기부 건수가 급증함\n- 월간 다운로드 는 2026년 10월과 11월 각각 550만 건을 넘었으며, 11월에는 600만 건에 근접함\n- 2026년 9~11월 다운로드는 직전 3개월 대비 45.6% , 전년 동기 대비 61.6% 증가함\n- 월간 기부 거래 건수 는 11월 2만 2,000건을 넘어섰으며, 평균 기부액이 비교적 일정하게 유지돼 총기부액도 함께 늘어남\n- 오픈소스와 디지털 주권에 대한 관심 증가 , 커뮤니티의 개발과 품질 개선 작업이 성장에 기여함\n LibreOffice 26.8을 기점으로 가속한 성장\n- LibreOff \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
  "gaps": [
@@ -464,11 +557,11 @@
    ]
   }
  ],
- "updatedAt": "2026-12-09T03:09:03+09:00",
+ "updatedAt": "2026-12-09T03:57:44+09:00",
  "counts": {
-  "items": 36,
-  "candidates": 36,
-  "aiGuess": 18
+  "items": 43,
+  "candidates": 43,
+  "aiGuess": 21
  },
  "status": "ok"
 }
