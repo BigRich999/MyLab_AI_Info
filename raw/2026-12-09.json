@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-09",
+ "window": "2026-12-08 03:00 ~ 2026-12-09 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-08T10:53:02+09:00",
+   "rssUpdated": "2026-12-08T10:38:48+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-12-08T05:34:37+09:00",
+   "rssNewest": "2026-12-08T10:38:48+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 38556,
+   "title": "그들은 현장에서 바이브코딩을 하고 있다",
+   "url": "https://news.hada.io/topic?id=38556",
+   "publishedAt": "2026-12-08T05:34:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Reef Futures 행사에 모인 산호초 보전 활동가 중 다수가 AI 에이전트로 소프트웨어를 만들고 있음 \n- 이들 중 상당수는 코딩 경험과 지원 인력이 없으며 , 전력 공급조차 부족한 환경에서 일함\n- 실제 활용 사례에는 산호 건강 추적용 태깅/주석 시스템 , 모금과 상품 판매 사이트, 기존에 Git과 패키지 관리 지식이 필요했던 소프트웨어 통합이 있음\n- 현장 생태학자는 휴대전화 통신과 노트북만 있으면 Claude 에 GitHub의 질병 분류 모델을 당일 잠수에서 촬영한 GoPro 영상 에 적용해 달라고 요청할 수 있음\n- 사용자가 직접 충분히 쓸 만한 도구\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38557,
+   "title": "널리 쓰인 타원곡선 P-256, 29세로 사망",
+   "url": "https://news.hada.io/topic?id=38557",
+   "publishedAt": "2026-12-08T05:37:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- TLS 핸드셰이크, 패스키, 소프트웨어 업데이트에 널리 쓰인 P-256 을 의인화한 부고 형식의 풍자로, 암호 곡선의 역사와 여전히 남아 있는 의존성을 돌아봄\n- 부고 속 사인은 공개되지 않았으며, 보안 여유의 급격한 상실 이라는 주변 증언만 등장함. 공식 논문도 없다는 설정이므로 실제 취약점 발표와 구분해야 함\n- P-256은 secp256r1 , prime256v1 이라는 이름으로도 쓰이며, FIDO, TLS 1.3, Apple Secure Enclave 등 광범위한 인증 기반에 자리 잡음\n- 설명되지 않은 시드, SafeCurves 평가, 불완전한 덧셈 공식이 논란과 구현상의 과제였으며\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38558,
+   "title": "HN에 감사하며: 6년간의 수학 공부",
+   "url": "https://news.hada.io/topic?id=38558",
+   "publishedAt": "2026-12-08T06:34:02+09:00",
+   "author": "neo",
+   "originalUrl": "https://news.ycombinator.com/item?id=22407624",
+   "content": "- HN 댓글 을 계기로 영국 Milton Keynes의 Open University에서 수학 과목을 수강하며 6년간의 공부를 시작함\n- 당시 정규직으로 일하고 있었고 , 정규 교육을 떠난 지 15년이 지난 상태였음\n- 처음에는 학위를 마칠 구체적인 계획 없이 취미로 수학 공부 를 시작함\n- 한 과목 수강이 다음 과목으로 이어져, 올해 초 수학 석사 학위 를 Distinction 등급 으로 취득함\n- 6년간의 경험과 공부한 주제의 개요를 블로그 글 로 정리하고, 출발점이 된 댓글을 남긴 EliRivers와 HN에 감사를 전함\n HN 댓글에서 시작한 수학 공부\n- 6년 전 HN 댓글 을 읽고 영국 Mil\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38559,
+   "title": "작은 친절은 생각보다 더 큰 의미가 있다 (2023)",
+   "url": "https://news.hada.io/topic?id=38559",
+   "publishedAt": "2026-12-08T06:37:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 사람들은 안부 문자, 감사 편지, 작은 선물 같은 친절을 상대가 얼마나 고마워하는지 과소평가 하며, 이 때문에 관계를 맺을 기회를 놓침\n- 상대가 자신을 얼마나 좋아하는지 낮게 평가하는 호감 격차(liking gap) 와 부정적인 경험을 더 선명하게 기억하는 부정성 편향 이 먼저 다가가기를 주저하게 만듦\n- 친절을 베푸는 사람은 선물이나 메시지의 가치와 완성도에 집중하지만, 받는 사람에게는 누군가 자신을 생각했다는 따뜻함 이 더 중요함\n- 짧은 연락이 반드시 통화나 만남으로 이어져야 하는 것은 아니며, 안부 문자 하나만으로도 충분 할 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38560,
+   "title": "Show GN: MyConfig - 설정 파일 속 비밀번호·API 키만 골라 암호화하는 편집기",
+   "url": "https://news.hada.io/topic?id=38560",
+   "publishedAt": "2026-12-08T07:05:51+09:00",
+   "author": "sheldonpark",
+   "originalUrl": null,
+   "content": "MyConfig는 .env , YAML, JSON, TOML 같은 설정 파일과 메모 안의 비밀번호·API 키만 골라 그 자리에서 암호화하는 편집기입니다. 암호화한 값은 mycfg:e:2:…:end 토큰 한 줄로 바뀌고, 나머지 내용은 그대로 읽힙니다. 파일이 새어 나가도 키 없이는 값을 읽을 수 없고, git diff에는 바뀐 줄만 보입니다.\n 설정 파일과 메모에 비밀번호를 평문으로 두는 일이 흔합니다. 파일 하나가 분실, 동기화·백업, 잘못 보내기로 새어 나가면 안의 비밀번호가 모두 보입니다. 파일을 통째로 암호화하면 diff를 볼 수 없고, 한 줄을 고치려 해도 전부 풀어야 하며, 다른 도구가 읽지 못합니다. 그래서 파일은 그대로 두고 값만 잠그는 편집기를 만들었습니다.\n 하는 일\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38562,
+   "title": "Linux 커널 4.11부터 비특권 사용자가 TCP 포트를 가로챌 수 있는 취약점",
+   "url": "https://news.hada.io/topic?id=38562",
+   "publishedAt": "2026-12-08T07:41:19+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- CVE-2026-143532 로 비특권 사용자, 프로세스, 샌드박스 앱이 0.0.0.0 에서 수신 대기하는 다른 프로세스의 TCP 포트를 가로채고 새 연결을 모두 받을 수 있음\n- 원인은 포트 충돌 검사 생략 최적화 로, 소켓의 네트워크 인터페이스 바인딩과 IPv6 전용 모드 차이를 무시해 충돌하는 소켓도 허용함\n- 취약점은 Linux 4.11 에서 도입됐으며, 패치하지 않은 영향 대상 커널은 구성과 관계없이 취약함. kernel CNA의 심각도 평가는 CVSS 7.8, 높음 임\n- 공개된 재현 코드 는 별도 권한 없이 동작하며, 피해 서비스를 중단하거나 재시작하지 않고 클라이언\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38563,
+   "title": "Cohere, 한국어 지원 음성 인식 모델 Transcribe 2와 Nano 가중치 공개",
+   "url": "https://news.hada.io/topic?id=38563",
+   "publishedAt": "2026-12-08T07:44:19+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Cohere가 Transcribe 2와 Transcribe 2 Nano 를 Apache 2.0으로 공개함. 한국어를 포함한 14개 언어를 지원하며, 기기 내 실행과 자체 클라우드 배포가 가능함\n- Transcribe 2 는 공개 당시 Hugging Face Open ASR Leaderboard의 영어와 다국어 평가에서 가중치 공개 모델 중 1위를 기록함. 영어 7개 데이터셋 평균 단어 오류율은 4.39% 로, 기존 Transcribe보다 1.87%포인트 낮음\n- Transcribe 2 Nano 는 4억 5,000만 매개변수로 기존 Transcribe의 약 4분의 1 크기에서 비슷한 정확도를 달성함. 영어 평가에서는 ElevenLabs Scribe v3와 Mistral Voxtral Mini Transcribe 3보다 낮은 오류율을 기록함\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38564,
+   "title": "GitHub에는 공동 모더레이션을 위한 기본 기능이 필요함",
+   "url": "https://news.hada.io/topic?id=38564",
+   "publishedAt": "2026-12-08T07:47:19+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- GitHub의 차단 기능은 개별 계정과 조직 범위 에 묶여 있어, 오픈소스 메인테이너가 스팸 대응 결정을 공유하고 여러 프로젝트에 적용하기 어려움\n- 최근의 LLM을 매개로 한 기여 스팸 은 결과물 자체가 반드시 나쁘지는 않지만, 메인테이너가 직접 처리할 수 있는 작업에 불필요한 중개와 검토 부담을 더함\n- 공유 차단 목록 을 구독하고 계정이나 조직에 일괄 적용해, 신뢰하는 메인테이너끼리 스팸에 공동 대응하는 방안을 제안함\n- GitHub에는 차단 기록, 차단 API, 목록을 공동 관리할 저장소 등 필요한 구성 요소 가 이미 있지만, 공동 모더레\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38565,
+   "title": "미 의회, 신원 확인 업체들의 데이터 보안 조사",
+   "url": "https://news.hada.io/topic?id=38565",
+   "publishedAt": "2026-12-08T07:50:19+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- IDScan.net 유출 사고 로 미국과 캐나다 주민의 운전면허증 스캔 1억 5,300만 건 이상이 노출된 뒤, 미 상하원 의원들이 주요 신원 확인 업체의 보안과 개인정보 처리 관행 조사에 나섬\n- 초당파 의원들은 5개 업체에 데이터 수집, 공유, 보관 관행 을 질의하고, 제로 트러스트 아키텍처와 취약점 점검, 개인정보 보유 최소화를 요구함\n- IDScan.net은 신규 고객의 모든 기록을 클라우드에 보관하는 것이 기본 설정 이며, Basic 요금제에서는 이를 바꿀 수 없고 보관 기간 제한은 상위 요금제에서만 가능함\n- 신분증 확인 장비 업체 26곳 중 10곳이 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38566,
+   "title": "Ask HN: 배우는 것은 시간 낭비일까?",
+   "url": "https://news.hada.io/topic?id=38566",
+   "publishedAt": "2026-12-08T08:37:54+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 약 3년, 3,100시간 을 들여 원하던 시간 추적 앱을 만들었지만, AI로 빠르게 복제할 수 있다는 반응을 접한 뒤 학습에 들인 시간과 미래 직업적 가치에 대한 확신이 흔들림\n- Reddit에 타이머 디자인 피드백을 구했는데, 누군가 AI로 25분 안에 복제 할 수 있다며 개발 기간을 비웃고 5분 뒤 복제본을 가져옴\n- 복제본은 제대로 작동하지 않는 부분이 매우 많았고 , 경험상 프로젝트의 마지막 10%에 가장 많은 시간이 든다는 점도 알지만 그 반응이 마음에 남음\n- 개발 과정에서 시간대, 오프라인 처리와 기기 간 동기화 등을 배우는 일이 재미있었\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38567,
+   "title": "Bento - 소프트웨어를 분해하며 배우는 앱",
+   "url": "https://news.hada.io/topic?id=38567",
+   "publishedAt": "2026-12-08T08:40:54+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Bento 는 질문에 따라 실행하고 수정할 수 있는 학습 자료를 만들거나, 공개 GitHub 저장소의 구조와 실제 코드를 시각적으로 살펴보는 무료 오픈소스 앱\n- “Uber는 어떻게 운전자를 찾을까?” 같은 질문을 던지면, 답을 직접 실행하고 수정해 볼 수 있는 코드 와 그림으로 보여줌. 코드 각 줄에는 쉬운 설명을 붙임\n- GitHub 저장소 주소를 붙여 넣으면 프로젝트 구조도 를 볼 수 있음. 구성 요소를 클릭해 실제 코드를 열고, 요청이 어느 부분을 거치는지 따라갈 수 있음\n- 웹에서는 기본 학습 자료와 공개 저장소를 AI 연결 없이 살펴볼 수 있\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38568,
+   "title": "Sans AI는 AI가 읽는 데 문제없지만, 나는 전혀 읽을 수 없다",
+   "url": "https://news.hada.io/topic?id=38568",
+   "publishedAt": "2026-12-08T09:02:29+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- RMIT의 Sans AI 는 문자를 무작위 코드로 바꾸고 전용 폰트로 원래 모양을 그려 AI의 텍스트 수집을 막으려 하지만, 화면낭독기가 읽을 텍스트도 없앰\n- 샘플 PDF를 VoiceOver 로 읽는 테스트에서는 빈 문서라는 안내나 침묵만 돌아온 반면, Claude 는 렌더링된 페이지를 이미지로 보고 아홉 문단 전체를 몇 초 만에 읽음\n- 텍스트 대안 없이 글자 모양만 남기는 방식은 WCAG의 비텍스트 콘텐츠 및 텍스트 이미지 기준 에 어긋나며, RMIT 자체 디지털 접근성 절차와도 충돌함\n- OCR이나 AI 인식 에 의존하는 우회는 원문과 문서 구조에 대한 접근을 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38569,
+   "title": "라스베이거스 뷔페의 역설 - 좋은 기능을 모아도 좋은 제품이 되지 않는 이유",
+   "url": "https://news.hada.io/topic?id=38569",
+   "publishedAt": "2026-12-08T09:20:01+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 뷔페에서 훌륭한 요리만 골라도 한 접시에 담으면 서로 어울리지 않을 수 있음. 제품을 만드는 안목 도 기능을 잘 고르는 데서 나아가, 어떻게 이어지고 무엇을 빼야 하는지 판단하는 능력 임\n- 친절한 온보딩 뒤에 복잡한 대시보드가 나오고, AI 챗봇이 또 다른 사용법을 요구하면 각각 잘 만든 기능도 하나의 제품처럼 느껴지기 어려움 \n- 고객 확보, 참여, 수익화를 맡은 팀이 각자 지표를 개선해도 전체 경험은 나빠질 수 있음. 제품 전체를 책임지는 쪽에 기능을 수정하거나 미루거나 뺄 권한 이 필요함\n- AI로 시제품을 빨리 만들 수 있어도 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38570,
+   "title": "pg-proxy - Datadog의 오픈소스 PostgreSQL 커넥션 풀러",
+   "url": "https://news.hada.io/topic?id=38570",
+   "publishedAt": "2026-12-08T09:30:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 여러 앱 세션이 적은 수의 PostgreSQL 연결을 공유 하도록 하는 프록시\n- 트랜잭션이 끝나면 DB 연결을 풀에 돌려줘 다른 세션이 재사용함\n- 독립 실행형 바이너리나 Go 라이브러리 로 사용 가능하며, Go 앱에 내장하면 인증/쿼리 라우팅/과부하 시 요청 제한 정책을 직접 구현 가능\n- 트랜잭션마다 다른 DB 연결을 사용해도 드라이버가 등록한 이름 있는 prepared statement 를 계속 사용할 수 있음\n- 설정에 따라 읽기 쿼리를 복제본으로 분산 해 기본 서버의 부하를 줄임 \n- 복제 지연으로 방금 쓴 데이터가 다음 조회에 바로 보이지 않을 수 있음\n- 클\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38571,
+   "title": "Java는 기존 코드를 깨뜨리지 않고 어떻게 진화하는가 [영상]",
+   "url": "https://news.hada.io/topic?id=38571",
+   "publishedAt": "2026-12-08T09:31:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Oracle의 Java 언어 아키텍트 Brian Goetz 가 람다, 레코드, 패턴 매칭 등을 사례로 Java에 새 기능을 넣을 때 무엇을 검토하고 어떤 제안을 포기하는지 짚음\n- 메서드 매개변수를 기본적으로 final 로 만들면 기존 코드가 깨짐. 람다에만 적용해도 선언 위치에 따라 규칙이 달라져, 작은 개선이 언어 전체를 더 복잡하게 만들 수 있음\n- 람다를 단일 메서드 인터페이스에 연결 해 Runnable , Comparator 를 받던 기존 라이브러리에서도 람다를 쓸 수 있게 함\n- 문법, 명세, 바이트코드 설계는 함께 검토 해야 함. Java 8의 디폴트 메서드도 이미 컴파\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38572,
+   "title": "문화의 획일화, AI 시대로 접어들다",
+   "url": "https://news.hada.io/topic?id=38572",
+   "publishedAt": "2026-12-08T09:31:31+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 2010년대 소셜 미디어의 확산으로 세계 각지의 카페, 숙박시설, 공유 오피스가 비슷한 미적 양식을 갖추게 된 현상을 AirSpace 라고 명명했으며, 10년이 지난 지금 문화적 획일화는 더욱 심화됨\n- Instagram에서 TikTok과 X로 이어지는 알고리듬 기반 추천 은 유행하고 익숙한 콘텐츠를 증폭시키며 개인의 취향과 개성을 약화시킴\n- 생성형 AI는 문화적 획일화의 새로운 매개체로, Claude와 ChatGPT가 특정 소설을 공통으로 추천하거나 AI 모델들이 흰색 티셔츠 추천 요청의 94%에서 Uniqlo를 제안하는 현상이 나타남\n- 디지털 플랫폼의 영향력이\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38575,
+   "title": "다단계 페이월이 전환율을 높일 수 있는 이유와 테스트 방법",
+   "url": "https://news.hada.io/topic?id=38575",
+   "publishedAt": "2026-12-08T09:40:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 다단계 페이월 은 앱 구독의 혜택, 무료 체험 조건, 요금제를 여러 화면에 나눠 보여주고 마지막 화면에서 결제하도록 구성함\n- RevenueCat 데이터에서 앱별 페이월 조회 대비 체험 또는 구매 전환율의 중앙값은 다중 페이지 5.2%, 단일 페이지 2.7% 였지만, 동일 앱의 도입 전후 비교가 아니므로 개선을 보장하지 않음\n- 화면 수보다 사용자의 어떤 의문을 해소할지 가 중요하며, 추가 화면은 기능 홍보뿐 아니라 체험 종료 시점과 과금 조건을 명확히 해 신뢰를 쌓는 데 쓰임\n- 성과는 초기 체험 시작률보다 환불 반영 후 사용자당 평균 매출(A \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38580,
+   "title": "Show GN: awesome-happywan-prompts — 45초 원테이크 AI 영상 HappyWan 실전 프롬프트 150+ 오픈소스 아카이브",
+   "url": "https://news.hada.io/topic?id=38580",
+   "publishedAt": "2026-12-08T10:33:26+09:00",
+   "author": "beatapi",
+   "originalUrl": null,
+   "content": "HappyWan (코드명 Black Falcon)의 45초 단일 생성 AI 영상 실사례 150개 이상과 크리에이터 원본 프롬프트를 한곳에 모은 오픈소스 저장소입니다.\n- GitHub 저장소: https://github.com/BeatAPI/awesome-happywan-prompts\n- 한국어 온라인 HD 갤러리 (네이티브 오디오 바로 재생): https://beatapi.io/ko/happywan-prompts\n 왜 정리했나요?\n 5~10초짜리 클립을 이어 붙이는 방식과 달리, 45초 단일 생성에서는 추상적인 수식어만으로 후반부 캐릭터·소품·공간 일관성을 유지하기 어렵습니다. 실제 해외 크리에이터들이 공개한 150+ 클립(40초 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38581,
+   "title": "Ask HN: AI \"활용 능력\"은 별 의미가 없을까요?",
+   "url": "https://news.hada.io/topic?id=38581",
+   "publishedAt": "2026-12-08T10:35:49+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 지난달 직장에서 여러 목적의 AI 작업 방식 을 공유한 뒤, AI 활용 능력은 별 의미가 없거나 아예 존재하지 않을 수도 있다는 생각이 강해짐\n- 작업 품질은 사용자의 분야 지식 과 모델의 능력 이 거의 전적으로 결정한다는 생각임\n- 다만 기본적인 맥락을 제공하지 못하는 등 AI 도구를 매우 미숙하게 사용하는 경우 는 예외로 둠\n- 위키, 그래프 데이터베이스, 프로젝트 관리 프레임워크, 스킬 등은 최종 결과물의 품질 을 크게 좌우하지 않는다고 봄\n- 작업 방식 은 개인의 선호나 반복 작업에 따라 의미가 있지만, 분야 지식과 모델 능력으로 얻는 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38582,
+   "title": "Exit Signs: 주거용 프록시의 백홀 인프라 심층 분석",
+   "url": "https://news.hada.io/topic?id=38582",
+   "publishedAt": "2026-12-08T10:38:48+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 주거용 프록시(RESIP) 제공업체 17곳의 사용자 설치형 소프트웨어를 역공학해, 네트워크 운영자가 기존 플로 데이터 만으로 프록시 출구 장치를 탐지하는 방법을 개발함\n- 출구 장치가 고객 트래픽을 주고받는 백홀 서버 를 추적해 8개월 동안 고유 IP 주소 3,900개를 식별하고, 지속적으로 갱신하는 업체별 탐지 목록을 구축함\n- 대규모 국가 연구교육망(NREN) 에 적용한 결과 연결된 기관 고객의 약 80%에서 출구 장치를 발견했으며, 주간 및 학기별 트래픽 패턴은 주로 캠퍼스 내 개인 기기에서 실행될 가능성을 시사함\n- 통지를 받은 72개 기\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  }
+ ],
+ "gaps": [
+  {
+   "between": [
+    "2026-12-08T02:31:28+09:00",
+    "2026-12-08T05:34:37+09:00"
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-08T10:53:02+09:00",
+ "counts": {
+  "items": 20,
+  "candidates": 20,
+  "aiGuess": 11
+ },
+ "status": "ok"
+}
