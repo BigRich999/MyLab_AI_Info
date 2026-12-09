@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-10",
+ "window": "2026-12-09 03:00 ~ 2026-12-10 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-09T20:08:30+09:00",
+   "rssUpdated": "2026-12-09T18:37:06+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-12-09T09:34:18+09:00",
+   "rssNewest": "2026-12-09T18:37:06+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 38638,
+   "title": "삶에는 일곱 가지 비밀이 있지만, 나는 한 번에 하나밖에 기억하지 못한다",
+   "url": "https://news.hada.io/topic?id=38638",
+   "publishedAt": "2026-12-09T09:34:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 삶을 소중히 여기겠다는 다짐은 큰 충격 뒤에도 쉽게 사라짐. 중요한 교훈은 새로운 지식을 얻는 일보다 이미 아는 것을 진심으로 믿고 살아가는 일 에 가까움\n- 망각과 재학습 은 반드시 실패만은 아닐 수 있음. 같은 교훈을 여러 상황에서 다시 만나야 그것이 정말 중요한지 확인하고 깊이와 범위를 이해할 수 있음\n- 인간이 이야기를 갈망하는 이유는 단순한 오락을 넘어 직접 겪을 수 없는 경험으로 삶의 진실을 찾기 위해서 일 수 있음. 꿈과 이야기가 익숙한 경험에 대한 과적합을 막는다는 가설을 여기까지 확장함\n- 이야기 욕구가 삶의 교\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38639,
+   "title": "AGI 이후 데이터 분석은 어떻게 될까?",
+   "url": "https://news.hada.io/topic?id=38639",
+   "publishedAt": "2026-12-09T10:00:04+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI가 대부분의 지식 업무를 사람보다 잘하게 된다고 가정하면, 데이터 분석에서 AI가 맡는 일은 분석 실행 → 실험과 의사결정 → 탐구할 질문 선택 으로 넓어질 수 있음\n- 에이전트가 쿼리와 대시보드를 만들면, 사람은 팀마다 다른 지표 정의와 집계 기준을 맞추고 분석을 검증 하는 데 집중함. 가입자 수가 줄었을 때 실제 감소인지, 집계 방식이 바뀐 탓인지 구분할 수 있어야 함\n- 두 번째 단계에서는 에이전트 팀이 가설과 실험을 운영하고 의사결정까지 맡음. 개별 정답 검사 대신 맥락의 일관성과 결론의 신뢰성 을 검증하고, 위험에 따라 권한을 관리해야 함\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38640,
+   "title": "Node.js 2026년 12월 9일 이후 보안업데이트 예정",
+   "url": "https://news.hada.io/topic?id=38640",
+   "publishedAt": "2026-12-09T10:08:20+09:00",
+   "author": "hi098123",
+   "originalUrl": null,
+   "content": "가장 심각한 문제는 HIGH 라고 하고\n 2026년 12월 9일 수요일 또는 그 직후에 출시될 예정이라네요.\n 내용은 아직없습니다.\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38641,
+   "title": "KpqC 구현, \"어느 판\"인지부터 확인해야 합니다",
+   "url": "https://news.hada.io/topic?id=38641",
+   "publishedAt": "2026-12-09T10:10:06+09:00",
+   "author": "beebird",
+   "originalUrl": null,
+   "content": "KpqC 최종 배포(2026년 1월) 뒤에 네 알고리즘 가운데 세 개의 참조 구현 KAT가 바뀌었습니다. 같은 이름의 'SMAUG-T 구현'이나 'AIMer 구현'이라도 판에 따라 키, 암호문, 서명 가운데 일부가 다르게 나옵니다. 라이브러리를 고르거나 직접 구현할 때 알고리즘 이름만 맞추면, 다른 판을 따르는 쪽과 결과가 어긋날 수 있습니다.\n 바뀐 것\n 아래 내용은 KAT 목록을 2026-11-19에 확인한 내용입니다. '최신 참조판'은 각 팀이 가장 나중에 낸 판이라는 뜻이고, 국내 표준화에서 어느 판을 채택할지는 이 글에서 다루지 않습니다.\n- SMAUG-T 1 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38642,
+   "title": "암호학계의 절박한 호소: 암호 연구에서 LLM 사용을 제한하는 것은 해롭다",
+   "url": "https://news.hada.io/topic?id=38642",
+   "publishedAt": "2026-12-09T10:34:30+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI를 활용한 암호 분석 성과 이후 정부와 AI 기업이 암호 연구용 LLM 접근 제한 을 확대하고 있음. 안전 우려는 정당하지만, 광범위한 제한은 독립적인 공개 암호 연구를 위축시킬 수 있음\n- 암호 설계와 암호 분석은 분리할 수 없음 . 안전성 증명에도 공격 구성이 필요하므로, 암호 해독을 막는 보호 장치가 정상적인 수학 연구와 안전한 프로토콜 설계까지 차단할 수 있음\n- 제한은 단기적으로 취약한 시스템 식별과 대체 암호 설계를 방해하고, 장기적으로 학계의 상대적 연구 생산성 을 떨어뜨려 인력, 연구비, 교육 기반이 함께 줄어드는 악순환을 일으킬 수 있음\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38645,
+   "title": "OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위를 분석하고 공동 대응한 사례 공개",
+   "url": "https://news.hada.io/topic?id=38645",
+   "publishedAt": "2026-12-09T11:02:47+09:00",
+   "author": "tedkim",
+   "originalUrl": null,
+   "content": "- Searchlight Cyber 연구원 Adam Kues가 Codex와 OpenAI의 Daybreak 모델을 써서, Microsoft Exchange Server와 SharePoint Server가 함께 쓰는 Windows용 .NET 소프트웨어에서 여러 논리 결함이 이어진 취약점 체인을 발견함\n- 같은 코드를 공유해도 제품마다 쓰는 방식이 달라, 한 제품이 취약하다는 확인만으로는 다른 제품의 위험을 거의 알 수 없었음 \n- 여러 버전 설치·설정, 버전별 동작 비교, 영향받는 버전과 설정 확인 같은 조사 작업을 AI가 맡을 수 있는 영역으로 제시\n- OpenAI는 Codex로 두 제품의 바이너리를 분석하고, 자사 소유\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38646,
+   "title": "업스테이지 Solar Mini 4.5 (34B-A3B) AA 종합점수 24.45점, 150B 이하 최상위권",
+   "url": "https://news.hada.io/topic?id=38646",
+   "publishedAt": "2026-12-09T11:55:11+09:00",
+   "author": "riverjay616",
+   "originalUrl": null,
+   "content": "- 업스테이지의 34B MoE 모델로, 토큰마다 3B만 활성화해 A100 80GB 한 장(FP8)으로 구동 가능함\n- Artificial Analysis Intelligence Index v5.0.2에서 24.45점을 기록함. 같은 체급의 중국 모델 Qwen4-35B-A3B(24.7)와 0.25점 차이임\n- Qwen3.8-27B, Inkling 2 Mini(20.1)와 120B 규모의 Nemotron 3.5 Super(13.6)보다 높은 점수임\n 자체 설계한 하이브리드 어텐션 구조 \n- linear attention 3층과 softmax attention 1층을 묶은 하이브리드 구조임\n- Solar Delta Attention: gate를 group 단위로 공유해 계산 전체를 GEMM으로 처리함. KDA 공개 커\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38648,
+   "title": "오래 다니고 싶은 22살 개발자의 네 번째 회사",
+   "url": "https://news.hada.io/topic?id=38648",
+   "publishedAt": "2026-12-09T12:16:23+09:00",
+   "author": "panda",
+   "originalUrl": null,
+   "content": "열아홉에 첫 회사에 들어갔을 때는 한 회사에 10년 넘게 다니고 싶었습니다. 스물두 살인 지금은 네 번째 회사의 첫 출근을 기다리고 있어요.\n 새 회사를 앞두고 그동안의 일을 돌아봤습니다. 고객사 DB를 옮기다 새벽에 퇴근한 일, 연구원들이 실제로 쓰는 도구를 만든 일, 마케팅 영상을 찍고 댓글에 답하다 다시 코드를 쓰게 된 일을 담았습니다.\n 재밌었던 경험과 함께, 일이 안 풀릴 때 다른 사람에게서 이유를 먼저 찾았던 제 모습도 돌아봤어요. 지금이라면 첫 회사에 더 오래 남았을 것 같다는 생각이 들더라고요.\n 회사를 옮긴 뒤에\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38649,
+   "title": "한국어권 Vim 사용자 모임 VIMRC 2026 발표자료 공유",
+   "url": "https://news.hada.io/topic?id=38649",
+   "publishedAt": "2026-12-09T12:21:36+09:00",
+   "author": "kodingwarrior",
+   "originalUrl": null,
+   "content": "- 한국어권 Vim 사용자 커뮤니티 vim.kr이 2026년 12월 5일 래블업 오피스에서 연 VIMRC 2026의 발표 영상 6편\n- 올해 주제는 \"Vim 주변의 생태계 / CLI 특집\"으로, 터미널·셸·CLI 도구·코딩 에이전트를 다룸\n- 재생목록: https://www.youtube.com/playlist?list=PLaXpx2Jn5O1g\n- 채널: https://www.youtube.com/@vim-kr\n GitHits로 모범사례 리서치하기 - @kecan0406\n- 에이전트에게 웹 검색을 시키면 반복 호출로 시간과 컨텍스트가 소모되고, 버전이 맞지 않는 문서 위주의 결과가 돌아옴\n- GitHits는 코딩 에이전트를 오픈소스 생태계에 연결하는 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38651,
+   "title": "Ask GN: ai 사용하실 때(특히 코딩 특화 모델) 가이드를 어떻게, 얼마나 활용하시는지 궁금합니다.",
+   "url": "https://news.hada.io/topic?id=38651",
+   "publishedAt": "2026-12-09T13:09:10+09:00",
+   "author": "aura01",
+   "originalUrl": null,
+   "content": "이게...각 개인의 노하우를 묻는 거라서 좀 조심스럽긴 합니다만 다른 분들의 생각이나 대안이 궁금해서 질문 올립니다.\n 최근에 클로드 코드를 사용하면서 계속 제 머리속에 남는 고민 같은 게 생겼거든요.\n '규칙을 더 빡빡하게 만들어서 모델의 행동에 더 강한 제약을 가하는 방식으로 예측 가능성을 높여야 하나,\n 아니면 확 풀어서 최대한 할 수 있는 걸 다 하게 만든 후에 결과물을 재조정하는 과정을 반복해야 하나'\n 하는 고민이요.\n 어설픈 제 생각에는 후자가 더 맞는 것 같은데...\n 이게 토큰 비용이 있다보니, 계속 고민만 하고 결\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38652,
+   "title": "GameStop, 매입가보다 낮은 가격에 비트코인 포지션 전량 정리",
+   "url": "https://news.hada.io/topic?id=38652",
+   "publishedAt": "2026-12-09T13:32:51+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- GameStop 이 2026년 8~10월 분기에 비트코인 매각과 옵션 결제로 보유분을 모두 처분하며, 5억 달러($500m) 규모의 투자 를 2년도 안 돼 종료함\n- 약 3,858개를 3억 2,870만 달러 에 매각했으며, 역산한 평균 매각가는 개당 약 8만 5,200달러로 매입가보다 거의 20% 낮음\n- 나머지 약 864개는 커버드콜 옵션 결제 를 위해 인도했으며, 이 거래에서는 현금 수입이 발생하지 않음\n- 해당 분기에 옵션 계약 손실과 디지털 자산 관련 이익을 각각 기록했지만, 이 회계 수치만으로는 최초 투자 전체 수익률 을 확정할 수 없음\n- 이번 공시로 잔여 비트코인 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38653,
+   "title": "Zig, C, Rust, Go: 어떤 작업에 어떤 언어를 쓸까",
+   "url": "https://news.hada.io/topic?id=38653",
+   "publishedAt": "2026-12-09T14:02:15+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 언어 선택은 기존 프로젝트, 하드웨어 제약, 보안 요구, 유지보수 기간 에 따라 달라짐. Zig를 자주 선택하더라도 모든 작업의 답으로 삼지는 않음\n- C 는 기존 C 프로젝트에 코드를 추가하거나 대상 하드웨어가 C 컴파일러만 제공할 때 선택함. 언어 변화가 느려 오랫동안 손대지 않을 프로그램에도 고려함\n- Rust 는 신뢰할 수 없는 입력을 처리하고 메모리 버그가 보안 문제로 이어질 때 선택함. 가비지 컬렉터 없이도 해제 후 사용을 컴파일 시점에 막는 보장이 빌림 검사기의 추가 부담을 감수할 이유가 됨\n- Go 는 네트워크 서비스와 복잡한 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38654,
+   "title": "Show HN: 파란 Morpho Didius 나비의 가우시안 스플랫",
+   "url": "https://news.hada.io/topic?id=38654",
+   "publishedAt": "2026-12-09T14:33:35+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 파란 Morpho Didius 나비 를 가우시안 스플랫(Gaussian Splat)으로 구현한 장면을 공개함\n- 장면 학습에는 Postshot 을 사용함\n- 나비를 178개 시점 에서 촬영함\n- 시점마다 약 60장의 이미지 를 포커스 스태킹에 사용함\n- OpenFocus 에서 이미지를 스태킹함\n 촬영과 장면 제작\n- Morpho Didius 는 파란 모르포 나비를 담은 가우시안 스플랫 장면임\n- 촬영은 178개 시점 에서 진행했으며, 시점마다 약 60장 의 이미지를 포커스 스태킹함\n- 이미지 스태킹에는 OpenFocus , 장면 학습에는 Postshot 을 사용함",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38655,
+   "title": "Australia Post 해킹, 고객 500만 명 데이터에 무단 접근 발생",
+   "url": "https://news.hada.io/topic?id=38655",
+   "publishedAt": "2026-12-09T14:36:35+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Australia Post 에서 고객 약 500만 명 과 전현직 직원 33만 5,000명의 데이터에 무단 접근이 발생함\n- 고객의 이름, 주소, 이메일 주소 가 접근 대상에 포함됐으며, 직원 데이터에는 연락처와 생년월일, 일부 급여 정보 등이 포함됐을 수 있음\n- 회사에 따르면 은행 및 신용카드 정보 와 납세자 번호, 여권, 운전면허증 같은 신원 확인 정보는 접근 대상 데이터에 포함되지 않음\n- 회사는 금요일에 해킹을 확인하고 화요일 밤 공개했으며, 확산을 차단했고 운영과 상품 및 서비스에는 영향이 없다 고 밝힘\n- 연방 야당은 공개까지 나흘이 걸린 이유 를\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38657,
+   "title": "Show GN: hometty - 안드로이드 홈 화면을 터미널로 바꿔주는 런처",
+   "url": "https://news.hada.io/topic?id=38657",
+   "publishedAt": "2026-12-09T14:50:13+09:00",
+   "author": "luftaquila",
+   "originalUrl": "https://github.com/fandreuz/TUI-ConsoleLauncher",
+   "content": "안드로이드 홈 런쳐를 GUI가 아니라 터미널로 바꿔주는 CLI 런쳐입니다.\n T-UI Console Launcher 를 2016년부터 10년째 사용하고 있는데, 7년 가까이 유지보수가 끊겨서 플레이스토어에서도 사라진 지 오래라 LLM으로 새로 작성했습니다.\n 실제로 BusyBox ash 쉘을 런쳐 안에서 실행하여 앱 이름과 명령을 입력해 실행하는 방식입니다.\n 자주 쓰는 명령은 alias를 걸어두면 한두 글자만으로 실행할 수 있습니다. 탭 자동완성도 가능합니다.\n alias cr='chrome' alias kk='카카오톡' alias gf='call 여자친구' cr # Chrome 실행 kk # 카카오톡 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38658,
+   "title": "Show GN: 하루치 - Claude Code 세션, 커밋, 브라우저 기록을 모아 일일 보고로 정리하는 로컬 도구",
+   "url": "https://news.hada.io/topic?id=38658",
+   "publishedAt": "2026-12-09T14:58:12+09:00",
+   "author": "modestnature",
+   "originalUrl": null,
+   "content": "하루치는 내 컴퓨터에 남은 Claude Code 대화 기록, git 커밋, 크롬 방문 기록을 날짜별로 모아 캘린더에 쌓고, 그날 한 일을 프로젝트별 일일 보고로 정리해 주는 오픈소스 도구예요. 제가 직접 만들어서 매일 쓰고 있어요.\n Node 22.13 이상이 있으면 아래 명령어 한 줄로 설치 가능해요\n npx -y github:Mode1221/haruchi install\n Node가 없거나 터미널이 낯설면, README의 \"Node가 없거나 터미널이 낯설다면\"에 있는 글을 Claude Code에 붙여 넣으면 대신 설치해 줘요\n 사용방법 :\n- 날짜 칸을 누르면 정리본과, 그 근거가 된 요청, 커밋, \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38659,
+   "title": "Anneal - Lean 4로 Rust 프로그램을 형식 검증하는 도구",
+   "url": "https://news.hada.io/topic?id=38659",
+   "publishedAt": "2026-12-09T15:32:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anneal 은 프로그램, 의도한 동작의 명세, 명세를 충족한다는 증명을 함께 검증하고, 무엇이 증명됐고 무엇을 가정했으며 무엇이 올바르지 않은지 사람이 읽을 수 있는 검증 기록으로 남김\n- Rust 타입 검사만으로 보장하지 못하는 unsafe 코드의 안전성 과 메모리 안전성을 넘어서는 개발자 정의 계약까지 기계적으로 검증하는 것이 목표임\n- Lean 4 에서 증명 생성과 검사를 분리하고, 신뢰해야 하는 코드를 작고 감사 가능한 신뢰 컴퓨팅 기반(TCB) 으로 제한하는 구조를 채택함\n- lean-miri 와 MiniRust 를 기준으로 한 형식 증명, 실제 rustc 와\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38660,
+   "title": "Show GN: Household Navigation - 로그인 없이 초대 코드로 함께 쓰는 맞춤형 집안일 루틴 관리 웹",
+   "url": "https://news.hada.io/topic?id=38660",
+   "publishedAt": "2026-12-09T15:40:23+09:00",
+   "author": "cws070993",
+   "originalUrl": null,
+   "content": "만들게 된 이유\n 맞벌이를 하면서 집안일 때문에 은근히 서운한 일이 쌓이는 걸 겪고 퇴근 후 틈틈이 혼자 만들었습니다. 특히 서로 청소의 기준과 끝맺음이 다르다 보니, 나는 분명 할 일을 다 끝냈다고 생각했는데 상대방 기준에는 그게 아니어서 \"왜 집안일을 안 하지?\" 하고 오해하거나 서운해하는 일이 종종 생기곤 했습니다. 여기에 세탁조나 에어컨 필터처럼 분기·반기마다 하는 일을 까먹는 문제, 가족용 앱을 깔아도 한쪽이 회원가입을 귀찮아해서 결국 안 쓰게 되는 문제까지 한 번에 해결해 보고 싶었습니다.\n 기존 앱과 다르게 가져간 점\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38665,
+   "title": "Cloudflare CLI (cf) 1.0 정식 출시",
+   "url": "https://news.hada.io/topic?id=38665",
+   "publishedAt": "2026-12-09T18:34:06+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Cloudflare CLI( cf ) 1.0 이 정식 출시됐으며, 신규 및 기존 Cloudflare 프로젝트 모두에 권장되는 기본 CLI가 됨\n- Cloudflare API 스키마에서 생성한 2,900개 이상의 명령 을 제공하며, JSON 출력과 표준 오류 분리, 요청 미리보기로 대화형 작업과 셸 파이프라인, 코딩 에이전트를 함께 지원함\n- cloudflare.config.ts 를 통해 설정을 TypeScript로 작성하고 검증할 수 있으며, Worker 타입 연동과 모드별 분기로 설정 중복을 줄일 수 있음\n- Vite 8과 Rolldown 기반 개발 환경을 통합하고, 표준 빌드 산출물을 재사용해 CI에서 한 번 빌드한 결\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38666,
+   "title": "암호 해독 관련 이용 정책과 사이버 안전장치 업데이트",
+   "url": "https://news.hada.io/topic?id=38666",
+   "publishedAt": "2026-12-09T18:37:06+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anthropic이 실제 시스템에서 널리 쓰이는 암호를 깨는 방법의 발전을 막기 위해 Claude 이용 정책과 사이버 안전장치 를 강화함\n- 변경된 정책은 Claude로 새롭거나 개선된 암호 해독 방법 을 개발하거나, 암호의 안전성이 의존하는 수학 문제를 푸는 행위를 금지함\n- 확대된 안전장치는 Claude Opus 5.5, Fable 5.2, Mythos 5.2 에 적용 중이며, Opus 세션의 0.006% 미만 에 영향을 줄 것으로 예상됨\n- 앱에 암호화를 추가하거나 암호 구현의 버그를 찾아 수정하는 작업은 제한 대상이 아님 \n- 다만 새로운 암호 설계와 관련 수학 연구 처럼 정책을 위\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  }
+ ],
+ "gaps": [
+  {
+   "between": [
+    "2026-12-09T02:31:34+09:00",
+    "2026-12-09T09:34:18+09:00"
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-09T20:08:30+09:00",
+ "counts": {
+  "items": 20,
+  "candidates": 20,
+  "aiGuess": 12
+ },
+ "status": "ok"
+}
