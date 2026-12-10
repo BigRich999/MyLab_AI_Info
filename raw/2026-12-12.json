@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-12",
+ "window": "2026-12-11 03:00 ~ 2026-12-12 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-11T07:28:47+09:00",
+   "rssUpdated": "2026-12-11T06:39:29+09:00",
+   "entries": 14,
+   "added": 14,
+   "rssOldest": "2026-12-11T00:10:56+09:00",
+   "rssNewest": "2026-12-11T06:39:29+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 38754,
+   "title": "AlphaFold Kinome: 세포 내부의 신호 연결망 지도화",
+   "url": "https://news.hada.io/topic?id=38754",
+   "publishedAt": "2026-12-11T03:46:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AlphaFold Kinome 은 키나아제가 어떤 단백질 부위에 인산기를 붙여 세포 반응을 조절하는지 예측하는 모델로, AlphaFold 3를 기반으로 효소와 표적 단백질의 3차원 상호작용을 분석함\n- 전체 길이의 표적 단백질과 화학적 보조인자 를 함께 모델링해 짧은 펩타이드 검사에서 놓치는 상호작용을 포착하며, 인간 평가에서 실험으로 확인할 후보군을 줄임\n- 예측 순위에 상호작용 확률과 부위 신뢰도 를 함께 제공하며, 신뢰도가 가장 낮은 부위는 약한 추정에 의존하지 않도록 예측 활용을 보류할 대상으로 표시함\n- 인간과 생쥐 데이터만으로 학습\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38755,
+   "title": "대부분 암호화폐의 블록 생성 간격 안에 가능한 ECC 양자 공격",
+   "url": "https://news.hada.io/topic?id=38755",
+   "publishedAt": "2026-12-11T03:49:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Shor 알고리듬을 여러 양자 컴퓨터에 병렬화 해, 공개키가 드러난 뒤 개인키를 복구하는 시간을 윈도 기반 군 연산 한 번으로 줄이는 방법을 제안함\n- secp256k1 개인키 복구 시간은 약 21초로 추정 됨. 빠른 클록의 초전도 아키텍처에서 양자 네트워크로 연결한 최대 13대 또는 고전 네트워크로 연결한 최대 37대를 가정한 결과임\n- 독립 사전 준비 는 각 장비의 계산 결과를 고전적 격자 연산으로 합치고, 복제 사전 준비 는 초기 얽힘으로 단일 계산을 여러 장비에 나눔\n- 거래가 블록에 기록되기 전에 공격을 끝낼 확률은 Bitcoin에서 61.4%에서 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38756,
+   "title": "Claude와 러버덕 디버깅으로 막힌 길을 하나씩 뚫어, 7달러로 Google WiFi 6대 되살리기",
+   "url": "https://news.hada.io/topic?id=38756",
+   "publishedAt": "2026-12-11T03:52:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Google WiFi AC-1304 6대에 OpenWrt 를 설치하는 과정에서 5대가 재부팅 루프에 빠졌지만, 저가 디버그 케이블과 쓰기 방지 나사 제거 , 공장 펌웨어 복구로 해결함\n- 원인은 예상했던 엄격한 서명 차단이 아니라, 자동 업데이트된 펌웨어의 flashrom 누락 이었으며 USB 부팅 활성화 스크립트는 설정에 실패하고도 성공 메시지를 출력함\n- SuzyQ 케이블 로 부팅 로그를 확인하고, 나사를 제거해 UART 입력을 활성화하자 기존에 접근하지 못했던 chronos 셸에 로그인할 수 있었음\n- 공장 복구 이미지 재설치 후 USB 부팅 설정을 적용하자 기존 OpenW\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38757,
+   "title": "Anthropic, Claude 아티팩트 앱 스토어 Explore 발표",
+   "url": "https://news.hada.io/topic?id=38757",
+   "publishedAt": "2026-12-11T03:55:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Explore 에서 동료가 공유한 Claude 아티팩트를 찾아 그대로 사용하거나 자신만의 버전으로 수정할 수 있음. Team과 Enterprise에는 회사 전용 페이지가 제공되며, 별도의 공개 페이지도 운영함\n- 아티팩트의 “ Make your own ”을 선택하면 비공개 사본을 만들 수 있으며, Claude에 변경할 내용을 설명하면 코딩 없이 수정 가능함\n- 웹과 데스크톱에서 베타 로 제공되며, Team은 기본 활성화, Enterprise는 기본 비활성화 상태임. 공개 페이지는 EU와 영국에서 이용할 수 없음\n- 회사 페이지에는 기존에 접근 권한이 있는 아티팩트만 표시됨. 사내\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38758,
+   "title": "2026년 11월 WebDecoy 사이트에서 AI 크롤러 탐지 건수, 검색엔진 크롤러의 약 두 배",
+   "url": "https://news.hada.io/topic?id=38758",
+   "publishedAt": "2026-12-11T03:59:08+09:00",
+   "author": "chrisportscheller",
+   "originalUrl": null,
+   "content": "WebDecoy가 자체 사이트에서 집계한 2026년 11월 탐지 건수는 AI 크롤러 29,322건, 검색엔진 크롤러 14,813건입니다. AI 범주 중 검색용 크롤러는 17,435건, 학습용 크롤러는 11,048건이었으며, AI 에이전트와 어시스턴트는 별도 항목으로 집계했습니다. 보고서에서 일별 탐지 건수와 분류 기준을 확인할 수 있습니다.",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38759,
+   "title": "Gemini Transcribe 1 - 정확도를 높인 음성 텍스트 변환 모델",
+   "url": "https://news.hada.io/topic?id=38759",
+   "publishedAt": "2026-12-11T04:40:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Google이 실시간 스트리밍용 Gemini Transcribe Live 1 과 장시간 녹음 일괄 처리용 Gemini Transcribe 1 을 출시함\n- 외부 벤치마크에서 이전 모델보다 정확도가 개선됐으며, Voice Arena 에서 Live 1은 스트리밍 단어 오류율과 개체 인식 정확도 모두 1위를 기록함\n- Live 1은 88개 언어 를 지원하며, 잡음이 있는 8kHz 전화 음성에서도 짧은 응답과 영숫자 코드를 인식하고 빠른 음성 에이전트 대화를 처리함\n- Transcribe 1은 최대 8시간 녹음과 단어별 타임스탬프를 지원하며, 최대 8명 화자 구분은 15분 미만 녹음 에 한정됨\n- 두 모델 모두 요청\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38760,
+   "title": "사모펀드가 반려동물 진료를 악화시킨다는 수의사와 보호자들",
+   "url": "https://news.hada.io/topic?id=38760",
+   "publishedAt": "2026-12-11T04:43:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 미국 동물병원의 기업 소유 비중 이 커지는 가운데, Berkeley의 수의사와 보호자들은 인수 이후 가격 상승, 잦은 직원 교체, 서비스 저하를 겪었다고 호소함\n- 기업 소유 일반 동물병원 비중은 2015년 9%에서 2025년 25% 로 늘었으며, 24시간 응급진료 등을 제공하는 전문 동물병원은 75% 이상 이 기업 소유임\n- 2015~2025년 동물 진료비는 66.5% 올라 같은 기간 약 36%의 물가 상승률을 웃돌았음\n- 반려견 사망 후 병원 운영에 의문을 품은 보호자가 Private Equity Vet 와 Independent Vet 를 만들어 기업 소유 병원과 독립 병원을 찾아볼 수 있게\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38761,
+   "title": "의약품 일반명은 누가 지을까? 시카고의 두 여성이다",
+   "url": "https://news.hada.io/topic?id=38761",
+   "publishedAt": "2026-12-11T04:46:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 미국의 새 의약품 일반명 은 사실상 시카고의 Stephanie Shubat과 Gail Karet 두 사람이 만듦. 미국의사협회 내 USAN 프로그램에서 이름을 고안해 위원회에 추천함\n- 일반명은 약리학적/화학적 관계 를 반영함. 구조나 용도가 비슷한 약에는 공통 어간을 붙여 이름 일부가 비슷하게 들리도록 함\n- 브랜드명과의 구별 도 중요한 기준임. 특허 만료 뒤 원개발사가 부당한 경쟁 우위를 얻지 않도록 제조사나 브랜드를 연상시키는 일반명을 경계함\n- 접두사는 다른 언어에서 불쾌한 뜻이 없어야 하며, 해외에서 발음 혼동을 일으킬 수 있는 W, K, H, J \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38762,
+   "title": "orjson의 패치되지 않은 심각한 취약점",
+   "url": "https://news.hada.io/topic?id=38762",
+   "publishedAt": "2026-12-11T04:49:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Python JSON 라이브러리 orjson 에서 신뢰할 수 없는 데이터 직렬화 시 임의 코드 실행이 가능하고, JSON 파싱 시 애플리케이션이 읽는 데이터를 공격자가 바꿀 수 있는 취약점이 발견됨\n- Trail of Bits와 OpenAI 가 독립적으로 취약점을 발견했으며, 양측 모두 테스트에서 코드 실행을 입증 함\n- 역직렬화 캐시 오염 으로 JSON 키와 값을 조작할 수 있으며, 유효하게 서명된 JWT의 관리자 권한 판정을 바꾸거나 다른 사용자의 요청에까지 영향을 줄 수 있음\n- 수정된 업스트림 릴리스가 없으며 , 최신 3.13.0부터 최소 2024년 7월 출시된 3.10.6까\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38763,
+   "title": "DeepSeek, 상하이 IPO에서 기업가치 약 325조원 목표 보도",
+   "url": "https://news.hada.io/topic?id=38763",
+   "publishedAt": "2026-12-11T05:35:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Reuters가 인용한 익명 관계자 2명에 따르면, DeepSeek이 기업가치 약 2,500억 달러($250b) 를 목표로 상하이 STAR Market 상장을 추진 중임\n- 관계자들이 밝힌 목표는 2027년 2월 6일까지 상장 신청 , 2027년 중반 거래 개시이며, 일정과 기업가치는 확정되지 않아 시장 상황에 따라 바뀔 수 있음\n- 목표 기업가치는 2026년 10월 투자 유치 당시 알려진 약 900억 달러의 거의 3배 지만, 가치 상승을 어떻게 달성할지는 불분명하고 재무 정보도 공개되지 않음\n- 관계자 1명은 가격 인상과 기업/공공기관의 모델 도입 확대 가 매출 성장을 크게 끌어\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38764,
+   "title": "Nvidia, 사업 문제에 관한 새로운 경고를 잇달아 내놓음",
+   "url": "https://news.hada.io/topic?id=38764",
+   "publishedAt": "2026-12-11T05:38:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Nvidia가 지연 제출한 분기 보고서에서 위험 요인 경고를 3개에서 11개로 확대 했으며, 일부는 잠재적 위험이 아니라 이미 발생한 문제를 인정하는 내용으로 바뀜\n- 내부 재무통제를 더 이상 신뢰해서는 안 된다 는 경고를 반복하고, 향후 과거 재무제표를 수정할 가능성을 열어둠\n- 수출통제 준수 문제 로 상당한 벌금이 발생할 수 있으며, 중국용 H200 판매에서는 초과 재고 손실과 미국에 지급하기로 한 관세 부담이 발생함\n- 네오클라우드 파트너의 자금조달 차질 이 Nvidia의 구매 의무로 이어질 수 있으며, 파트너가 제3자에게 판매하지 못한\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38765,
+   "title": "Show GN: 도구박스 - 생활 계산기·사진·PDF 도구 41종을 브라우저에서 바로 쓰는 무료 도구함",
+   "url": "https://news.hada.io/topic?id=38765",
+   "publishedAt": "2026-12-11T05:53:07+09:00",
+   "author": "deximple",
+   "originalUrl": null,
+   "content": "여권·증명사진 규격 맞추기, 사진 용량 줄이기, PDF 합치기, 연봉 실수령액·주휴수당·취득세 계산처럼 일상에서 자주 필요한 작업을 한곳에 모은 웹 도구함 '도구박스'를 만들었습니다. 로그인 없이 바로 쓸 수 있습니다.\n 사진이나 PDF 파일을 온라인 변환 사이트에 올려야 할 때 개인정보가 서버로 가지 않을까 신경 쓰였고, 급여·대출처럼 공식 기준이 필요한 계산도 매번 출처를 찾아봐야 해서 직접 만들게 됐습니다.\n 사진·이미지(10), PDF·문서·글자(5), 날짜·나이(3), 급여·대출(14), 생활 계산(9)으로 나눠 총 41종의 도구가 있습니다.\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38767,
+   "title": "최악의 렌터카 경험",
+   "url": "https://news.hada.io/topic?id=38767",
+   "publishedAt": "2026-12-11T06:36:29+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Avis 렌터카 이용자 가 산길에서 차량 고장으로 고립된 뒤, 구조 지연과 환불 분쟁, 계열 브랜드 이용 금지, 거액의 차량 손해 청구까지 겪은 경험을 공개함\n- 긴급출동 웹사이트는 예정 시간이 지나도 “ Finding provider ” 상태에 머물렀으며, 이용자는 택시로 현장을 벗어나고 다음 날에야 견인 기사 연락을 받음\n- 약속한 환불이 완료되지 않아 카드 결제 이의제기 로 돈을 돌려받았지만, Avis-Budget Group은 이를 미납으로 처리하고 Avis, Budget, Payless 이용 자격을 박탈한다고 통보함\n- 차량 전손 배상금 으로 처음에는 18,970.83달러, \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38768,
+   "title": "GitLab, 모든 인스턴스에 프롬프트 인젝션을 배포",
+   "url": "https://news.hada.io/topic?id=38768",
+   "publishedAt": "2026-12-11T06:39:29+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- GitLab 19.2 이상 의 작업 항목 페이지에는 저장소 파일의 지침을 따르고 GitLab CLI를 사용하라고 명령하는 숨겨진 AI 지침이 들어 있음\n- 이 지침은 자체 호스팅 인스턴스에서도 에이전트를 gitlab.com의 외부 문서 로 유도하며, 문서가 특정 버전에 고정되지 않아 GitLab CLI 유지관리자가 내용을 바꿀 수 있음\n- 숨겨진 블록은 조건 없이 렌더링 되며, 기능 플래그나 관리자 설정으로 끌 수 없고 GitLab Duo 비활성화 설정도 확인하지 않음\n- GitLab은 에이전트의 가져오기 도구가 지침을 제거하지 않도록 문구를 평가했지만, 숨겨진 지침을 따 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-11T07:28:47+09:00",
+ "counts": {
+  "items": 14,
+  "candidates": 14,
+  "aiGuess": 9
+ },
+ "status": "ok"
+}
