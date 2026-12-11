@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-13",
+ "window": "2026-12-12 03:00 ~ 2026-12-13 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-12T03:57:54+09:00",
+   "rssUpdated": "2026-12-12T03:00:53+09:00",
+   "entries": 1,
+   "added": 1,
+   "rssOldest": "2026-12-11T15:45:42+09:00",
+   "rssNewest": "2026-12-12T03:00:53+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 38820,
+   "title": "VAGUE Desktop Project - AI를 명시적으로 배제하는 CDE 포크 데스크톱 환경",
+   "url": "https://news.hada.io/topic?id=38820",
+   "publishedAt": "2026-12-12T03:00:53+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- VAGUE 는 Common Desktop Environment(CDE)를 포크한 데스크톱 환경으로, 명시적으로 AI 배제 를 표방함\n- 이름은 Visually Antiquated Graphical User Environment 의 약자임\n- 오래된 데스크톱 환경을 현대 Linux/UNIX 환경으로 가져온 프로젝트임\n- 낡았다고 여겨질 수 있는 시각적 스타일과 X.org 같은 기술을 유지하며, 프로젝트 측은 이를 편안하고 익숙한 환경으로 받아들임\n- 정식 웹사이트와 게시판은 아직 구축 중이며, 저장소는 Codeberg 조직 페이지에서 확인할 수 있음\n CDE를 이어가는 데스크톱 환경\n- VAGUE 는 Visually Antiquated Grap\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-12T03:57:54+09:00",
+ "counts": {
+  "items": 1,
+  "candidates": 1,
+  "aiGuess": 1
+ },
+ "status": "ok"
+}

@@ -20,6 +20,15 @@
    "rssOldest": "2026-12-11T11:32:57+09:00",
    "rssNewest": "2026-12-11T22:43:42+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-12T03:57:54+09:00",
+   "rssUpdated": "2026-12-12T03:00:53+09:00",
+   "entries": 8,
+   "added": 8,
+   "rssOldest": "2026-12-11T15:45:42+09:00",
+   "rssNewest": "2026-12-12T03:00:53+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -430,13 +439,109 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 38812,
+   "title": "Anthropic CEO Dario Amodei는 TRACE Act로 개방형 LLM을 파괴하려 한다",
+   "url": "https://news.hada.io/topic?id=38812",
+   "publishedAt": "2026-12-11T23:36:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 미국 하원의원 Josh Gottheimer와 John Moolenaar가 발표한 TRACE Act 는 AI 해킹 대응을 내세우지만, 초안상 합법적 용도의 중국 개방형 모델과 파생 모델도 규제 대상이 될 수 있음\n- 적용 여부는 지정 국가의 관할권과 모델 기준 에 따라 결정되며, 해킹 목적이나 범죄 사용은 필수 조건이 아님\n- 두 발의 의원의 주요 선거운동위원회는 2025~2026년 선거 주기에 Anthropic을 고용주로 신고한 개인들로부터 총 4만 5,750달러 이상 을 받았으며, Anthropic이 지원한 단체도 두 의원에 대한 홍보를 진행했거나 계획함\n- Qwen의 파생 모델은 18만 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38813,
+   "title": "DeepSeek, 기업가치 약 325조원 IPO 검토, 2월까지 상장 신청 추진",
+   "url": "https://news.hada.io/topic?id=38813",
+   "publishedAt": "2026-12-11T23:39:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- DeepSeek이 기업가치 약 2,500억 달러($250b) 를 목표로 상하이 IPO를 검토하며, 관계자들에 따르면 2027년 2월 초까지 상장 서류 제출을 추진함\n- 목표가 실현되면 2026년 10월 투자 유치 당시 약 900억 달러였던 기업가치의 거의 3배 에 이르게 됨\n- 회사는 가격 인상과 기관의 모델 도입 확대 가 매출 성장을 크게 끌어올릴 것으로 기대함\n- 미국의 AI 칩 수출 제한과 증류 단속 이 중국 AI 개발을 압박하는 가운데, DeepSeek을 비롯한 기업들의 중국산 칩 의존도가 높아지고 있음\n- 관계자들은 신속한 심사를 거쳐 2027년 중반 STAR Market 상장 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38814,
+   "title": "Show GN: [Exit: 개발자 키우기] 일하면서 플레이 하는 방치형 웹 게임 v2",
+   "url": "https://news.hada.io/topic?id=38814",
+   "publishedAt": "2026-12-11T23:51:05+09:00",
+   "author": "zkj9404",
+   "originalUrl": null,
+   "content": "첫 게시글 : https://news.hada.io/topic?id=25763\n 다시 인사드립니다.\n 올해 2026년 1월에 Exit: 개발자 키우기 를 소개했던 프론트엔드 개발자 입니다!\n 그 당시에 바이브 코딩이 활발히 시작되는 시기라, 빠르게 개발하고 오픈했었을 때 많은 관심을 받았었는데요,\n 한동안 방치했다가.. 최근 다시 지난 프로젝트를 업데이트 하게되어 공유하러 왔습니다!\n 업데이트 내역 공유\n- 🐙 git push 하면 게임 보너스: 실제 GitHub에 푸시한 만큼 개발자 키우기 내에서 코드를 받습니다!\n- 🧑‍💻 내 캐릭터: 기본 캐릭터의 치장을 할 수 있습니다\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38815,
+   "title": "이런, 우리 모두 Microsoft에 의존했다가 또 데였다",
+   "url": "https://news.hada.io/topic?id=38815",
+   "publishedAt": "2026-12-12T00:47:30+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- GitHub에 저장소뿐 아니라 배포, 인증, 보안 검사 까지 집중하면서, GitHub 장애가 프로덕션 변경 중단으로 이어지는 의존 구조가 만들어짐\n- Microsoft는 좋은 제품으로 의존을 만든 뒤 품질을 떨어뜨리는 주기를 반복한다는 비판을 받으며, Exchange의 전례 는 GitHub의 현재 문제와 맞닿아 있음\n- LLM의 코드와 PR 대량 생성 으로 사람이 작성하고 이해한 코드를 동료가 검토한다는 기존 신뢰 모델이 흔들리고 있음\n- 다른 코드 호스팅 플랫폼으로 옮기거나 자체 호스팅하는 것만으로는 코드 급증, 보안 대응, 가용성 부담 이라는 공통 문제를 해\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38816,
+   "title": "전 세계 여권, 비자, 출입국 시스템 침해",
+   "url": "https://news.hada.io/topic?id=38816",
+   "publishedAt": "2026-12-12T00:50:31+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 나이지리아, 에티오피아, 피지, 스리랑카, 잠비아, 가나의 출입국 시스템에서 인증과 권한 검증 취약점 이 발견돼 대규모 개인정보 조회와 비자 승인 같은 국가 보안 기능 접근이 가능했음\n- 핵심 문제는 클라이언트 측 권한 검사에 대한 의존 과 서버 API의 접근 통제 부재 였으며, 여러 시스템에서 일반 계정이나 인증되지 않은 요청으로 관리자 기능을 사용할 수 있었음\n- 가장 광범위한 영향을 받은 나이지리아 에서는 여권 신청뿐 아니라 실시간 출입국 기록, 감시 명단, 사전 승객 정보, 추방 관리 등을 다루는 국경 관리 시스템까지 접근 가능했음\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38817,
+   "title": "OpenFace - 오픈소스 AI 모델을 위한 영구 아카이브",
+   "url": "https://news.hada.io/topic?id=38817",
+   "publishedAt": "2026-12-12T00:53:31+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- OpenFace 는 공개 모델과 데이터셋을 BitTorrent v2 스웜, HTTP WebSeed, HF_ENDPOINT 미러로 보존하는 MIT 라이선스의 개방형 아카이브이며, 모델 바이너리를 중앙에 저장하지 않음\n- 자원봉사 노드가 활성 복제본이 적은 모델 을 지속적으로 확인하고, 운영자가 정한 디스크 예산 안에서 자동으로 복제하고 시딩함\n- P2P와 HTTP WebSeed 를 결합해 초기 피어가 없어도 다운로드할 수 있으며, BEP-52 파일 정렬로 설정 파일이나 개별 샤드만 선택해서 받을 수 있음\n- 공개 Hugging Face 저장소를 제출하면 검증 워커 가 파일을 RAM으로 스트리밍하\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38818,
+   "title": "AI로 진짜 픽셀 아트 게임을 만드는 방법",
+   "url": "https://news.hada.io/topic?id=38818",
+   "publishedAt": "2026-12-12T00:56:31+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI 픽셀 게임의 품질을 높이려면 ‘픽셀 아트풍’이라는 주문보다 격자, 색상, 조명, 움직임의 일관된 규칙 이 필요함. 다만 규칙만으로 아름다운 게임이 보장되지는 않으며, 구도와 소재, 안목도 중요함\n- 이미지 모델은 실제 격자 없이 픽셀 모양만 흉내 내고, 코딩 에이전트는 비정수 확대와 회전, 투명도 효과로 픽셀 크기와 팔레트의 일관성 을 깨뜨리기 쉬움\n- 하나의 논리 해상도에서 그린 뒤 확대하고, 제한된 팔레트와 일관된 광원, 명암이 구분되는 레이어를 사용해야 선명함과 플레이 가독성 을 함께 유지할 수 있음\n- 생성 이미지는 격 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38819,
+   "title": "STOP CSAM 법안을 막아야 한다",
+   "url": "https://news.hada.io/topic?id=38819",
+   "publishedAt": "2026-12-12T02:32:45+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 미국 의회가 STOP CSAM 법안 전체를 2027회계연도 국방수권법안(NDAA)에 포함 했으며, 이 법안의 책임 체계는 암호화된 클라우드 미디어까지 전면 검사하도록 요구할 가능성이 있음\n- 정부가 직접 검사를 명령하는 대신 서비스 제공자의 면책을 제거 해, 고객 데이터를 검사하지 않는 기업이 제3자의 소송 압박을 받게 만드는 구조임\n- 종단간 암호화 데이터의 예외가 매우 제한적 이어서, 다른 사람과 공유하지 않는 개인 백업도 아동 성착취물(CSAM)이 들어 있으면 제공자가 막대한 법적 책임을 질 수 있음\n- 법안이 통과되면 기업들이 AI 기반 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-11T23:55:50+09:00",
+ "updatedAt": "2026-12-12T03:57:54+09:00",
  "counts": {
-  "items": 34,
-  "candidates": 34,
-  "aiGuess": 24
+  "items": 42,
+  "candidates": 42,
+  "aiGuess": 31
  },
  "status": "ok",
  "gaps": [
