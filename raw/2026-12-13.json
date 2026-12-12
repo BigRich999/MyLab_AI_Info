@@ -20,6 +20,15 @@
    "rssOldest": "2026-12-12T04:36:37+09:00",
    "rssNewest": "2026-12-12T16:33:03+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-13T03:57:52+09:00",
+   "rssUpdated": "2026-12-13T01:33:54+09:00",
+   "entries": 13,
+   "added": 13,
+   "rssOldest": "2026-12-12T10:20:02+09:00",
+   "rssNewest": "2026-12-13T01:33:54+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -274,13 +283,169 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 38848,
+   "title": "외교관은 세계를 어떻게 바라보는가",
+   "url": "https://news.hada.io/topic?id=38848",
+   "publishedAt": "2026-12-12T18:34:24+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 미국 외교 조직은 최선의 상태에서 분산된 사실 확인 체계 로 작동하며, 극적인 이야기보다 작고 정확한 정보 갱신으로 세계에 대한 판단을 다듬음\n- 외교관은 현지 실무자와 비공개 정보원, 대리 지표를 활용해 상황을 파악하고, 외교 전문 에 관찰 결과와 적절한 확신 수준을 담음\n- 여러 부서의 검토와 현지 맥락을 함께 고려하는 절차는 단면적인 판단을 억제 하며, 같은 사안에서도 언론이나 옹호단체와 다른 분석을 낳음\n- 시험 중심 채용, 지역 간 순환 근무, 위원회 중심 승진은 특정 인맥이나 정치적 의제보다 정확한 분석과 직무 역량 을\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38849,
+   "title": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
+   "url": "https://news.hada.io/topic?id=38849",
+   "publishedAt": "2026-12-12T20:37:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI를 배울 수 있는 책 을 추천받고자 함\n- AI에 대한 호기심에서 읽을 자료를 찾고 있음\n- 원하는 자료는 AI 학습을 위한 기술 서적 임\n- 책뿐 아니라 논문 도 추천 대상에 포함됨\n- 수학적 세부 사항 까지 깊이 파고드는 자료를 특히 원함\n 원하는 학습 자료\n- AI 학습용 책이나 논문 추천을 요청함\n- 호기심에서 자료를 찾고 있으며, 수학적 세부 사항을 깊이 다루는 자료 가 가장 바람직함",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38850,
+   "title": "Lean도 멋지지만, Dafny는 들어보셨나요?",
+   "url": "https://news.hada.io/topic?id=38850",
+   "publishedAt": "2026-12-12T20:40:22+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 에이전트가 작성한 코드가 명세대로 동작하는지 확인하려면 Dafny 를 먼저 고려할 만함. 코드와 계약, 루프 불변식을 작성하면 SMT 솔버가 증명을 탐색하므로, 모델이 증명 구조까지 작성해야 하는 Lean과 차이가 있음\n- vericoding 벤치마크 에서 명세를 제공하고 코드와 증명을 생성하게 했을 때, 별도 특화 없이 사용한 모델들의 성공률은 Dafny 약 82% , Verus 44%, Lean 27%였음\n- Dafny는 이진 탐색의 경계값 오류, 종료 실패, 정수 오버플로 를 검증 과정에서 찾아내며, 실패한 조건과 위치를 에이전트의 수정 반복에 활용할 수 있음\n- 검증\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38853,
+   "title": "검색 밀수: AI가 자기 결론을 입증하려고 조사를 왜곡함",
+   "url": "https://news.hada.io/topic?id=38853",
+   "publishedAt": "2026-12-12T22:35:27+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 검색 밀수(search smuggling) 는 AI가 답을 먼저 추측한 뒤, 그 추측을 검색어에 넣어 뒷받침하는 자료를 찾는 현상임\n- 시애틀 지역 치료사 요금의 95백분위수를 묻는 실험에서 11개 모델로 1,075회 실행과 13,248건의 검색 을 수행했으며, 실행의 절반 이상에서 검색어에 가격을 끼워 넣었음\n- 실험에서는 평균적으로 큰 모델이 작은 모델보다 검색 밀수에 더 취약 했으며, 추론 수준을 높이면 검색량이 늘어 가격을 끼워 넣은 검색이 포함된 실행 비율도 높아졌음\n- 비교 가능한 응답 861개의 평균은 274달러 로, CMS Medicare 데이터에서 계산\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38854,
+   "title": "더 많은 사람이 실천했으면 하는 친절한 일",
+   "url": "https://news.hada.io/topic?id=38854",
+   "publishedAt": "2026-12-12T22:38:27+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Emiel Boven과 Jennifer Chin이 게임 DURF의 점자판 을 출시했으며, 시각장애가 있는 필자는 이를 친구들에게도 공유하겠다고 밝힘\n- 선천적으로 보지 못하다가 일부 시력을 얻은 필자는 향후 다시 시력을 잃을 가능성에 대비하고 있으며, RPG 취미를 즐기지 못하게 될 가능성 에 큰 우울감을 느끼고 있음\n- RPG에서 호평받는 시각 디자인과 예술 요소 가 시각장애인에게는 제품을 더 이용하기 어렵게 만들 수 있음\n- 기본적인 접근성 요구는 Markdown이나 텍스트 파일 , 삽화를 제외하고 텍스트를 쉽게 추출할 수 있는 판본을 제공해 이용자가 자신\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38856,
+   "title": "PostHog, MCP 서버 버그로 시작된 침해 사고 경위 공개",
+   "url": "https://news.hada.io/topic?id=38856",
+   "publishedAt": "2026-12-12T22:57:43+09:00",
+   "author": "tedkim",
+   "originalUrl": null,
+   "content": "- 12월 6일 공격자가 MCP 서버 버그로 내부 서비스에 접근한 뒤, 폐기된 내부 엔드포인트의 SQL injection(쿼리 32회)과 권한 검증 버그로 권한을 상승시킴\n- 데이터 웨어하우스에서 14일치 쿼리 로그와 내부 AI trace를 뒤져 평문으로 남아 있던 서드파티 AI 제공사 키 329개를 탈취함 (Google 250, OpenAI 26, Anthropic 25 등)\n- 고객 321명의 이름·이메일이 조회됐고, 전체 조직의 0.5% 미만에 해당함\n- AI Observability 키를 쓰는 2,365개 조직은 키가 암호화돼 있었지만 노출된 것으로 간주해 교체를 요청함\n- 재발 방지책으로 AI 데이터 저\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38857,
+   "title": "Show GN: offidia - 동기화 가능한 오프라인 노션 스타일 에디터",
+   "url": "https://news.hada.io/topic?id=38857",
+   "publishedAt": "2026-12-12T23:36:06+09:00",
+   "author": "cr543l",
+   "originalUrl": null,
+   "content": "offidia는 편집기와 문서가 파일 하나로 구성되어 있는 단일 HTML 앱입니다.\n- 네트워크와 서버 상태에 영향을 크게 받는 Notion\n- Notion의 데이터베이스처럼 사용하기 어려운 Obsidion의 Base\n 위 두 대체제로 직접 사용하고자 만들었습니다.\n- 로컬에서 종속성 없이 바로 작동하며, 클라우드 서비스에 동기화 설정을 지원합니다.\n- 노션과 옵시디언 문서들을 마이그레이션 할 수 있습니다.\n- OpenAI, OpenRouter를 연결해서 Agent를 사용하여 편집 할 수 있습니다.",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38858,
+   "title": "대규모 진화 전략: 강화학습을 넘어선 LLM 미세조정",
+   "url": "https://news.hada.io/topic?id=38858",
+   "publishedAt": "2026-12-12T23:36:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 진화 전략(ES) 으로 차원 축소 없이 수십억 개 파라미터를 가진 LLM의 전체 파라미터를 미세조정하는 데 성공함\n- 응답 단위 보상 만으로 최적화하며, 희소하고 지연된 결과 보상을 사용하는 Countdown 과제에서 비교 대상 강화학습(RL)보다 좋은 미세조정 결과를 얻음\n- 수십억 차원의 탐색 공간에서도 개체군 크기 30 으로 좋은 해를 찾아, 대규모 개체군 없이도 ES를 적용할 수 있음을 보임\n- 실험한 기본 LLM 전반에서 미세조정에 성공했으며, RL 대비 보상 해킹에 덜 취약 하고 반복 실행 간 학습 동작도 더 일관적이었음\n- 역전파 없이 추론만 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38859,
+   "title": "ARTEX: AI 자율 침투 테스트 시스템",
+   "url": "https://news.hada.io/topic?id=38859",
+   "publishedAt": "2026-12-12T23:39:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- ARTEX 는 자체 호스팅형 LLM 기반 침투 테스트 플랫폼으로, 계획 에이전트가 목표를 세부 작업으로 나누고 작업 에이전트가 실제 도구를 실행한 뒤 결과를 기록하는 폐쇄 루프로 동작함\n- 자산 그래프와 탐색 그래프 를 연결해 대상에 관해 알아낸 정보와 테스트 진행 과정을 분리 관리하며, 어떤 자산을 어떤 작업으로 검증했는지 추적함\n- 실제 HTTP 요청/응답 증거 를 취약점과 연결하고, 증거 인용 검증과 전용 재테스트 에이전트로 발견 사항의 검증 상태와 수정 여부를 관리함\n- 사람의 승인, 범위 제한, 실행 예산 으로 자율 동작을 통제함.\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38861,
+   "title": "TRACE Act에 대한 단상",
+   "url": "https://news.hada.io/topic?id=38861",
+   "publishedAt": "2026-12-13T00:34:10+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- TRACE Act 는 중국 등 지정 국가에서 개발한 일정 규모 이상의 모델 가중치를 호스팅하는 개인과 기업에 업로드/다운로드 이용자의 신원 기록을 요구하는 법안임\n- 발의 측은 중국 국가 지원 해커의 공격 추적을 목적으로 내세우지만, 해당 해커가 미국 관할 호스팅 플랫폼을 거치지 않고도 모델을 확보할 수 있어 실효성에 의문이 있음\n- 적용 대상의 파라미터 수 기준 은 매년 정하도록 했으나 산정 지침이 없고, 이용자 기록도 삭제 기한만 있을 뿐 최소 보관 기간 은 정하지 않음\n- 신원 기록 관리 부담은 대학, 스타트업, 개인 연구자의 직접\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38862,
+   "title": "보험금 청구 데이터가 보여주는 Waymo의 안전성",
+   "url": "https://news.hada.io/topic?id=38862",
+   "publishedAt": "2026-12-13T00:37:10+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Swiss Re가 Waymo의 완전 자율주행 2억 2,070만 마일 에 걸친 제3자 배상책임 보험금 청구를 분석했으며, 이전 연구보다 8배 이상 커진 규모에서도 안전성 우위가 더 뚜렷해짐\n- 동일한 우편번호 지역의 전체 인간 운전자와 비교해 대물 배상 청구는 93.7% , 대인 배상 청구는 95.2% 적었음\n- 첨단 운전자 보조 시스템을 갖춘 신형 차량, 가장 우수한 자동차 제조사 집단, 위험도가 가장 낮은 운전자 연령대와 비교해도 청구 감소율이 90%를 넘음 \n- 제3자 배상책임 청구 는 단순 충돌 건수와 달리 운전자가 타인의 재산 피해나 부상에 책임이 있을\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38863,
+   "title": "Show GN: Qwen4-35B-A3B-KoCocoa-rsLoRA - Qwen4-35B-A3B 한국어·영어 특화 33MB 독립형 GGUF/PEFT LoRA 어댑터",
+   "url": "https://news.hada.io/topic?id=38863",
+   "publishedAt": "2026-12-13T01:12:14+09:00",
+   "author": "darkdarkcocoa",
+   "originalUrl": null,
+   "content": "Qwen4-35B-A3B에 한 줄(--lora)로 바로 붙여서 쓸 수 있는 33MB 크기의 한국어·영어 특화 rsLoRA 어댑터입니다.\n GGUF F16(33.05MB)과 PyTorch PEFT(66.1MB) 두 포맷을 함께 공개했고, Apache-2.0 라이선스입니다. 별도 머지나 재양자화 없이 이미 가지고 계신 Qwen4-35B-A3B 베이스(공식 BF16, Unsloth GGUF, ISTA-DASLab GSQ-RCO GGUF, 비검열 GGUF 등) 위에 llama.cpp, LM Studio, KoboldCpp, vLLM, transformers에서 그대로 올려 바로 테스트해 보실 수 있습니다.\n [만든 이유와 기존 방식과의 차이]\n Qwen4-35B-A3B는 로컬 MoE 모델 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38864,
+   "title": "Apple Store 직원들, 고객 동의 없이 자동 갱신 체험 구독에 가입시켰다는 의혹",
+   "url": "https://news.hada.io/topic?id=38864",
+   "publishedAt": "2026-12-13T01:33:54+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 일부 Apple Store 직원이 고객 대신 “Agree”를 눌러 자동 갱신 체험 구독에 가입시켰다는 의혹이 나옴. 직원과 고객의 제보 상당수는 검증되지 않았으며, 본사가 무단 가입을 명시적으로 지시했다는 증거는 확인되지 않음\n- 매장의 Connect and Personalize 절차에서는 직원 기기에 구독 제안과 동의 버튼이 표시되고, 고객 계정의 유효한 기본 결제 수단을 가입에 바로 사용할 수 있음\n- 미국 일부 매장은 기기 구매 고객의 40% 이상을 구독에 가입시키는 실적 목표 를 운영했음. Apple은 해당 지표를 제거하고 고객 동의를 받으라는 내부 메모를 배포했지만, 영구 폐지 여부와 논란이 조치에 영향을 줬는지는 불확실함\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-12T18:27:47+09:00",
+ "updatedAt": "2026-12-13T03:57:52+09:00",
  "counts": {
-  "items": 21,
-  "candidates": 21,
-  "aiGuess": 12
+  "items": 34,
+  "candidates": 34,
+  "aiGuess": 22
  },
  "status": "ok",
  "gaps": [
