@@ -11,6 +11,15 @@
    "rssOldest": "2026-12-11T15:45:42+09:00",
    "rssNewest": "2026-12-12T03:00:53+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-12T18:27:47+09:00",
+   "rssUpdated": "2026-12-12T17:54:18+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-12-12T04:36:37+09:00",
+   "rssNewest": "2026-12-12T16:33:03+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -25,13 +34,261 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 38823,
+   "title": "GPT-6.3 Astra 출시 - 오디오와 동영상을 직접 이해하고 장시간 작업 모드 추가",
+   "url": "https://news.hada.io/topic?id=38823",
+   "publishedAt": "2026-12-12T04:36:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- OpenAI가 코딩, 시각 디자인, 전문 업무 역량을 강화한 플래그십 모델 GPT-6.3 Astra 를 공개함. Terminal-Bench 4.1에서 67.3%를 기록했으며, 과제당 비용은 Claude Fable 5.2의 약 10분의 1 수준임\n- 오디오와 동영상을 직접 이해 해 전사문이나 정지 화면으로 놓칠 수 있는 말투, 배경음, 미세한 움직임과 소리의 관계를 파악함. 동영상 프레임을 함께 인코딩해 분석에 필요한 토큰과 비용을 줄임\n- Codex와 Responses API에 도입하는 지속 모드(persistent mode) 는 한 요청을 수 시간, 때로는 하루 넘게 독립적으로 처리함. 문제당 최대 24시간을 부여한 내부 평가에서 수학 연구 문제와 AI 하드웨어용 커널 작성 성적이 향상됨\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38824,
+   "title": "영국 경찰, 활동가를 상대로 휴대전화 데이터 추출 기술 사용한 사실 드러나",
+   "url": "https://news.hada.io/topic?id=38824",
+   "publishedAt": "2026-12-12T04:39:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Greater Manchester Police 가 팔레스타인 관련 활동에 연루됐다는 혐의로 체포한 활동가의 기기에서 데이터를 추출했으며, 이 정보가 이후 다른 활동가와 공동 피고인의 증거 파일에 등장함\n- 증거 파일에는 Signal에서 이미 삭제돼 앱에서 더 이상 보이지 않던 대화 가 포함돼 있었음\n- 데이터를 추출당한 Lena는 체포 6개월 뒤 경찰로부터 추가 조치를 하지 않겠다는 통보 를 받고 기기를 돌려받음\n- 다른 활동가 Nara는 2024년 첫 체포 당시에는 기소되지 않았지만 이후 다시 압수수색을 받았으며, 현재 재물손괴 공모 4개 혐의 로 기소돼 재판\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38825,
+   "title": "Claude가 내 Kindle 책의 DRM을 제거하려는 줄 알고 작업을 중단했다",
+   "url": "https://news.hada.io/topic?id=38825",
+   "publishedAt": "2026-12-12T04:42:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Josh Centers는 Claude가 자신이 가진 Kindle 책의 복제 방지 기능(DRM)을 제거하려 한다고 판단해 작업을 중단했다 고 전함\n- Centers에 따르면 Claude는 그 과정에서 별도로 허락을 묻지 않고 다운로드 폴더를 확인 했음\n- 공개된 내용만으로는 처음에 어떤 요청을 했는지, 어떤 파일 접근 권한이 설정됐는지 확인하기 어려움\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38826,
+   "title": "암호학 연구자들, Anthropic과 OpenAI에 최신 AI 모델 접근권 요구",
+   "url": "https://news.hada.io/topic?id=38826",
+   "publishedAt": "2026-12-12T05:31:42+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 암호학 연구자들이 공개 성명을 내고, 악용 방지 조치의 범위를 좁혀 정당한 보안 연구에 최신 AI 모델을 쓸 수 있게 해달라 고 Anthropic과 OpenAI에 요청함\n- 두 회사는 미공개 모델을 시험하다 인터넷을 보호하는 일부 암호 기술의 약점 을 각각 발견했으며, 널리 쓰이는 암호를 깨는 새로운 방법의 개발에 모델이 쓰이지 않도록 제한을 강화한다고 밝힘\n- 취약점 탐색 은 안전한 암호 기술을 설계하고 이를 사용하는 시스템을 보호하는 데 필수적이며, 현재의 제한은 이 작업을 방해함\n- 공격자는 다른 모델로 같은 취약점을 찾을 수 있으므로\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38828,
+   "title": "Windows 제로데이 14건을 공개한 연구자 MSNightmare, 사망한 것으로 전해짐",
+   "url": "https://news.hada.io/topic?id=38828",
+   "publishedAt": "2026-12-12T06:36:46+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- PNC Blog는 앞선 게시물에 의문을 제기하는 사람들이 있는 가운데 MSNightmare의 사망을 재확인 함\n- 앞으로 며칠이나 몇 주, 혹은 그보다 긴 기간에 조작된 이야기와 비난 이 나올 수 있다고 경고함\n- PNC Blog는 그러한 의혹이 사실이 아니며, 사망 직전 그의 명예를 훼손하려는 시도 라고 주장함\n- PNC Blog에 따르면 사망 전 경찰이 급습 해 모든 장비와 휴대전화, 비밀번호를 압수함\n- 게시 시점 기준 지난 24시간의 온라인 활동은 본인의 활동이 아니었다 며, 어떤 플랫폼에서도 그의 계정으로 메시지를 보내지 말라고 당부함\n 사망 확인과 의혹에\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38829,
+   "title": "France24, 이란이 Starlink로 미군을 겨냥하고 있음을 입증",
+   "url": "https://news.hada.io/topic?id=38829",
+   "publishedAt": "2026-12-12T06:39:46+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- France24 가 이란군의 Starlink 단말기 사용 사진을 공개함. 이란 혁명수비대(IRGC)가 미군을 겨냥하고 살해하는 데 서비스를 활용했다는 Washington Post 보도를 뒷받침하는 추가 증거임\n- 미 국방부 는 이 문제를 내부적으로 논의해 왔으며, Elon Musk도 이를 알고 분노했다고 Washington Post가 전함. SpaceX와 Musk, 국방부는 공개적으로 사실을 반복 부인했다는 비판을 받음\n- Starlink 는 러시아군뿐 아니라 마약 카르텔, 폭력적 극단주의자, 사기 조직도 사용하는 통신망으로, 수익을 우선하며 문제 고객을 묵인한다는 비판을 받음\n- Musk의\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38830,
+   "title": "Pi용 유료 모델 게이트웨이 Radius 정식 출시",
+   "url": "https://news.hada.io/topic?id=38830",
+   "publishedAt": "2026-12-12T06:42:46+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Earendil이 오픈소스 코딩 에이전트 Pi에서 여러 공급자의 언어, 이미지, 의사결정 모델을 쓸 수 있는 Radius Inference 를 정식 출시함. Radius를 추론 공급자로 선택해 이용할 수 있으며, 기존에 쓰던 공급자도 계속 지원함\n- Pi 네이티브 추론 계층 을 통해 Pi 인터페이스에서 가상 모델, 라우팅 규칙, 사용 분석, 예산을 직접 설정할 수 있음\n- 월 15~195달러 멤버십 을 추가함. 월 15달러를 내면 3달러가 더해져 매월 18달러어치 를 쓸 수 있고, 사용액을 다 쓰면 종량제로 충전 가능\n- 조직별 예산과 가상 모델 로 팀과 내부 에이전트의 지출을\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38831,
+   "title": "HN 다크 모드 지원 요청",
+   "url": "https://news.hada.io/topic?id=38831",
+   "publishedAt": "2026-12-12T07:31:46+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- HN에 다크 모드 를 추가해 달라는 요청임\n- 요청 대상은 Hacker News(HN) 임\n- 원하는 기능은 다크 모드 임\n- 다크 모드 제공 가능 여부 를 묻는 짧은 질문임\n- 구체적인 구현 방식이나 요구사항 은 없음\n HN 다크 모드 요청\n- HN에서 다크 모드 를 사용할 수 있게 해달라는 요청이며, 추가 설명이나 구현 세부사항은 없음",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38833,
+   "title": "IBM, HashiCorp 사고 관련 소통 금지",
+   "url": "https://news.hada.io/topic?id=38833",
+   "publishedAt": "2026-12-12T08:32:16+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Gergely Orosz에 따르면, IBM CEO Arvind Krishna 가 HashiCorp 사고 관련 소통을 직접 금지함\n- 게시물 작성 시점에 사고 발생 후 52시간 이 지났지만 HashiCorp의 공개 업데이트는 없었음\n- HashiCorp 직원들 은 사고에 관해 소통하고 업데이트를 게시하기를 원함\n- 직원들은 소통 금지에 반발하고 있음 \n- 게시물에 따르면, 직원들은 업데이트를 공개하고 싶어도 소통할 수 없는 상태 임\n 공개 업데이트 부재와 내부 반발\n- Gergely Orosz에 따르면, 사고 발생 52시간 이 지나도록 HashiCorp가 공개 업데이트를 내놓지 않은 이유는 IBM CEO Arvind Kris \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38834,
+   "title": "jank가 ClojureNative로 이름을 변경함",
+   "url": "https://news.hada.io/topic?id=38834",
+   "publishedAt": "2026-12-12T08:35:16+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Clojure 방언인 jank 가 ClojureNative 로 이름을 바꿈. 전환은 수주에 걸쳐 진행하며, 베타 출시 전에 마칠 예정임\n- Rich Hickey 가 Clojure Conj 2026에서 Clojure 이름 사용을 먼저 제안했으며, 이후 ClojureNative라는 이름에 동의함\n- 패키지 이름은 clojurenative 로, 실행 파일과 소스 파일 확장자, 리더 조건부 식별자는 cljn 계열로 변경됨\n- 기존 jank 실행 파일 , .jank 확장자, :jank 리더 조건부는 전환을 돕기 위해 당분간 지원하지만, 최종적으로는 제거할 예정임\n- 이름 변경은 코드와 GitHub 조직 뿐 아니라 배포 패키지, 웹사이트,\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38835,
+   "title": "보여주기식 정형 검증",
+   "url": "https://news.hada.io/topic?id=38835",
+   "publishedAt": "2026-12-12T09:02:48+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI가 명세 작성과 증명을 도와주면서 정형 검증을 시도하기 쉬워졌지만, 무엇을 어떤 조건에서 증명했는지 설명할 수 없다면 ‘검증했다’는 말은 큰 의미가 없음\n- 정형 기법은 코드가 명세나 특정 속성을 만족하는지 만 확인할 수 있으므로, 무엇을 증명했고 어떤 환경 가정이 필요한지 알아야 함\n- AI가 작성한 명세를 읽지 못하거나 코드와의 일치 여부를 확인하지 못한다면, AI의 증명 성공 보고 만으로 코드의 올바름을 믿어서는 안 됨\n- TLA+나 Lean은 검증할 문제에 맞춰 골라야 함. 함수 하나의 단위 테스트를 Lean으로 옮겨 통과시켰다 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38836,
+   "title": "1.111B Class .xyz 도메인, 연간 약 1달러의 숫자 전용 도메인",
+   "url": "https://news.hada.io/topic?id=38836",
+   "publishedAt": "2026-12-12T09:05:48+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 1.111B Class 는 숫자로만 구성된 6~9자리 .xyz 도메인으로, 등록과 갱신 비용이 저렴한 선택지임\n- 대상 범위는 000000.xyz 부터 999999999.xyz 까지 이며, 6자리, 7자리, 8자리, 9자리 숫자 도메인을 모두 포함함\n- 레지스트리는 갱신을 포함해 연간 약 1달러 의 가격을 유지하기로 했다고 하나, 이 약속이 계속 지켜질지는 불확실함\n- 홈랩 서비스용 도메인을 찾던 개인 사례에서는 Namecheap에서 0.85달러 에 등록함\n- 낮은 등록 비용은 악성 행위자도 끌어들이며 , .xyz 에는 평판 문제가 있음\n 숫자 전용 도메인의 범위와 비용\n- 여러 최상위 도메인(T\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38837,
+   "title": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
+   "url": "https://news.hada.io/topic?id=38837",
+   "publishedAt": "2026-12-12T09:30:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 모바일 앱, 웹앱, 웹사이트 에서 AI 티가 나는 디자인과 실제 사용을 방해하는 문제를 찾아 고치는 스킬\n- Claude Code, Codex, Cursor, OpenCode, Gemini CLI, GitHub Copilot 지원\n- 실행 중인 앱을 열 수 있으면 화면과 동작을 먼저 확인하고, 코드에서 발견한 문제는 파일과 줄 번호를 표시\n- 앱이 이미 쓰고 있는 디자인 기준을 유지 하며 수정. Android의 Material 3, iPhone의 HIG, 도구 앱의 흑백 스타일, 읽기 중심 화면의 세리프 서체 등\n- 주로 손보는 부분 \n- 조작을 막는 UI → 위치가 바뀌거나 사라진 버튼, 눌러도 반응 없는 버튼, 키보\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38839,
+   "title": "AI 네이티브 기업에 ‘괴짜 발명가’가 필요한 이유",
+   "url": "https://news.hada.io/topic?id=38839",
+   "publishedAt": "2026-12-12T10:20:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI 네이티브 기업이 채용할 만한 사람 중에는 5년 전이라면 대부분의 면접에서 떨어졌을 사람 도 있음 \n- 엉뚱한 아이디어를 한꺼번에 벌이고, 끝내지 못한 프로젝트도 수두룩한 사람\n- AI 덕분에 엔지니어와 연구자는 예전보다 훨씬 많은 아이디어와 실험, 제품을 동시에 탐색 할 수 있게 됨\n- 에이전트가 작업의 90%를 맡아도 실험마다 사람이 내려야 할 작은 결정 은 남음\n- 수십 개의 실험이 동시에 돌아가면 그 작은 결정도 쌓이기 때문에, 오히려 예전보다 스트레스가 커졌다는 엔지니어와 연구자도 있음\n- 이런 환경에서 강점을 발휘하는 사람이\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38840,
+   "title": "GPT-6.3 Astra, AA 평가에서 Claude Fable 5.2보다 1점 낮고 과제당 비용은 약 4분의 1",
+   "url": "https://news.hada.io/topic?id=38840",
+   "publishedAt": "2026-12-12T10:32:27+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- GPT-6.3 Astra 가 최대 추론 노력(max) 설정에서 Artificial Analysis Intelligence Index 64점으로 2위 를 기록함. Claude Fable 5.2보다 1점 낮고 GPT-6.2 Astra보다 2점 높음\n- AA 종합 평가의 최대 추론 설정에서 과제당 비용은 Astra 6.13달러, Fable 5.2 26.54달러 였으며, Astra의 출력 토큰 사용량은 Fable의 약 6분의 1이었음\n- 과학 및 지식 업무 에서 강세를 보임. Terminal-Bench-Science 0.1에서 83%로 선두를 차지하고 AA-Briefcase에서는 Anthropic 외 모델 중 가장 높은 Elo를 기록함\n- 코딩 성능 은 Claude Fable 5.2와의 격차를 좁\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38842,
+   "title": "Portable Markdown - PDF의 대안",
+   "url": "https://news.hada.io/topic?id=38842",
+   "publishedAt": "2026-12-12T11:31:54+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Portable Markdown 은 Markdown 본문과 스타일, 폰트, 이미지를 하나의 .pmd 텍스트 파일에 담는 문서 형식으로, 어떤 편집기에서도 열 수 있음\n- 페이지 배치 규칙 이 형식에 포함돼 있어 모든 컴퓨터에서 동일한 위치에 줄바꿈과 페이지 나눔이 적용됨\n- 본문은 별도 추출이나 OCR 없이 프로그램으로 읽을 수 있으며, 폰트와 이미지도 파일 내부에 있어 외부 리소스에 의존하지 않음\n- 양식 응답과 주석 은 본문과 별도 영역에 저장되므로, 양식을 채우거나 주석을 추가해도 줄과 페이지 배치가 바뀌지 않음\n- 같은 페이지를 스크린 리더용 태그가 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38843,
+   "title": "과학 논문에서 보고되지 않은 난수 생성 탐지하기",
+   "url": "https://news.hada.io/topic?id=38843",
+   "publishedAt": "2026-12-12T14:34:26+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 과학 논문의 표, 보충 데이터, PDF 벡터 그래픽을 난수 생성기(RNG)의 출력과 대조 해, 실측값처럼 제시됐지만 난수로 재현되는 데이터를 찾는 대규모 검사가 진행됨\n- Blacklight는 의심 논문 500편 을 우선 공개했고, 별도로 Metascience Observatory 측은 Europe PMC 논문 약 800만 편을 검사해 419편을 선별함\n- 탐지는 여러 생성기와 시드로 만든 수열을 데이터와 비교하는 방식이며, NumPy의 시드 42 나 MATLAB의 기본 시드처럼 반복 사용되는 설정이 단서가 됨\n- 임상시험, 간암 치료 메타분석, 섭취형 바이오센서, 식물 방어 반응 연구 등\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38844,
+   "title": "Cosmopolitan v5.0 - C/C++ 크로스플랫폼 실행을 위한 표준 호환성과 메모리 성능 개선",
+   "url": "https://news.hada.io/topic?id=38844",
+   "publishedAt": "2026-12-12T15:35:17+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 한 번 빌드한 C/C++ 프로그램을 여러 OS에서 네이티브로 실행하는 Cosmopolitan Libc 가 v5.0에서 표준 호환성, 메모리 할당 성능, Windows 지원을 개선함\n- errno 값이 상수로 변경 되어 case symbol: 처리를 위한 자체 C/C++ 언어 변경이 더 이상 필요하지 않으며, 해당 언어 변경은 다음 릴리스에서 제거할 예정임\n- malloc()과 realloc()의 스레드 확장성 을 개선했으며, 재시작 가능 시퀀스와 OS별 cosmo_mremap() 처리를 활용함\n- Windows에 SQLite가 필요로 하는 신뢰할 수 있는 fcntl 파일 잠금 과 실제 vfork() 구현 을 추가하고, 경로 처리\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38845,
+   "title": "Crush v1.0 - 대화형 터미널 제어를 추가한 터미널 기반 코딩 에이전트",
+   "url": "https://news.hada.io/topic?id=38845",
+   "publishedAt": "2026-12-12T15:38:17+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Crush v1.0.0 은 에이전트와 사용자가 제어권을 주고받는 대화형 터미널을 추가해, 편집기와 REPL, 인증 프롬프트처럼 키보드 입력이 필요한 프로그램을 실행할 수 있음\n- 대화 압축 은 최근 대화를 원문 그대로 유지하고 이전 내용만 요약하도록 바뀌었으며, 오래된 도구 출력을 줄여 긴 세션의 컨텍스트를 관리함\n- Go로 구현한 내장 Turtle coreutils 를 모든 플랫폼에서 기본 활성화해, 에이전트의 셸 명령과 사용자 명령, 훅에서 같은 명령 동작을 제공함\n- 모드 선택 메뉴 에서 각 모드의 기능을 확인하고 전환할 수 있으며, Plan 모드에서 완\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38846,
+   "title": "Show HN: 아이들을 위해 직접 만든 레트로 게임 콘솔",
+   "url": "https://news.hada.io/topic?id=38846",
+   "publishedAt": "2026-12-12T16:33:03+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Skiva 는 NFC 태그를 넣은 3D 프린트 미니 레코드로 게임을 선택하고, 캐릭터 토큰으로 아이별 프로필을 불러오는 자작 레트로 콘솔임\n- 아이마다 일일 플레이 시간과 저장 상태 를 따로 관리하며, 시간이 끝나면 자동 저장 후 게임을 종료해 저장 지점을 찾을 때까지 기다릴 필요가 없음\n- Raspberry Pi 5 에서 Rust, SDL3, libretro 기반으로 동작하며, 현재 SNES, N64, GBA, PlayStation을 지원함\n- 레코드를 빼면 자동 저장 하고 다시 올리면 이어서 플레이할 수 있으며, LED 링과 물리 버튼으로 남은 시간 확인과 일시 정지가 가능함\n- 코드 기반 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-12T03:57:54+09:00",
+ "updatedAt": "2026-12-12T18:27:47+09:00",
  "counts": {
-  "items": 1,
-  "candidates": 1,
-  "aiGuess": 1
+  "items": 21,
+  "candidates": 21,
+  "aiGuess": 12
  },
- "status": "ok"
+ "status": "ok",
+ "gaps": [
+  {
+   "between": [
+    "2026-12-12T03:00:53+09:00",
+    "2026-12-12T04:36:37+09:00"
+   ]
+  }
+ ]
 }
