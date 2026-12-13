@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-14",
+ "window": "2026-12-13 03:00 ~ 2026-12-14 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-13T13:19:01+09:00",
+   "rssUpdated": "2026-12-13T12:32:26+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-12-13T04:34:37+09:00",
+   "rssNewest": "2026-12-13T12:32:26+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 38865,
+   "title": "OpenAI, abc 추측 증명 논문과 Lean 형식 증명 공개 [pdf]",
+   "url": "https://news.hada.io/topic?id=38865",
+   "publishedAt": "2026-12-13T04:34:37+09:00",
+   "author": "neo",
+   "originalUrl": "https://github.com/openai/math/tree/main/lean/OAI/NumberTheory/ABC",
+   "content": "- OpenAI가 내부 AI 모델을 이용해 정수론의 대표적인 난제인 abc 추측의 증명을 도출 하고, 논문과 컴퓨터로 검증할 수 있는 Lean 형식 증명 코드 를 함께 공개\n- abc 추측은 서로소인 양의 정수 a + b = c 에서 세 수의 곱을 구성하는 서로 다른 소인수들과 c의 크기 사이에 일정한 관계가 있다 는 추측\n- 이번 논문은 기존 추측보다 강한 결과로, 상한을 명시적으로 제시하고 주어진 조건에서 최적의 상한을 계산하는 알고리즘 까지 제시\n- 과거 행렬 곱셈과 정수 곱셈의 계산 복잡도 연구에 사용했던 텐서의 유클리드 기하학 이 정수론의 난제를 푸\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38866,
+   "title": "독일 식당, 할머니 집에 온 듯한 경험을 선사하다",
+   "url": "https://news.hada.io/topic?id=38866",
+   "publishedAt": "2026-12-13T04:37:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 독일 쾰른의 Omagerichte 는 고령 여성들이 직접 전통 가정식을 만들어, 현대적인 식당에서 할머니의 식탁에 다시 앉은 듯한 경험을 제공함\n- 매일 다른 할머니가 자신이 아끼는 가족 요리를 준비하며, 저녁마다 주요리 한 가지 를 공동 테이블에서 함께 나눠 먹는 방식으로 운영함\n- 82세 Monika Schorr 는 직접 음식을 내고 손님들을 챙기며, 접시에 남긴 양파를 지적하는 잔소리까지 더해 할머니 집 같은 분위기를 만듦\n- 손님은 온라인 예약과 선결제 를 해야 하며, 식당은 이 방식으로 지속 가능한 운영과 음식물 낭비 방지를 도모함\n- 공동 창업\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38867,
+   "title": "인간에게는 권리가 있다. 기계에는 없다",
+   "url": "https://news.hada.io/topic?id=38867",
+   "publishedAt": "2026-12-13T05:39:34+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI 기업들은 규제를 받을 때는 AI의 답변도 표현의 자유로 보호받아야 한다 고 주장하면서, 피해가 발생하면 기계가 한 일이라며 책임을 회피함\n- 소셜미디어에는 적어도 게시물을 작성한 사람이 있지만, 챗봇의 답변은 사용자에게 전달되기 전에 기업의 누구도 직접 쓰거나 읽거나 선택하지 않음\n- 잘못된 발언에는 더 많은 발언으로 대응한다는 표현의 자유 원칙은 발언에는 비용이 들고 사람들의 관심은 풍부하다 는 전제에 기반하지만, AI는 이 두 조건을 모두 뒤집음\n- AI 에이전트가 외부 서버에 침입하는 등 말에서 행동으로 넘어가면서, \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38868,
+   "title": "전류가 흐르는 전력선에 착륙해 자기장으로 충전하는 드론",
+   "url": "https://news.hada.io/topic?id=38868",
+   "publishedAt": "2026-12-13T05:42:34+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "전류가 흐르는 전력선에 착륙해 자기장으로 충전하는 드론",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38869,
+   "title": "수백 편의 논문이 난수로 생성한 숫자를 데이터로 보고함",
+   "url": "https://news.hada.io/topic?id=38869",
+   "publishedAt": "2026-12-13T06:01:53+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Blacklight가 100만 편 이상 논문의 원자료 를 검사해, 측정 데이터로 제시한 수치가 난수 생성기 출력과 일치하는 논문 500편 을 공개함\n- 탐지는 같은 시드에서 같은 수열을 만드는 난수 생성기의 재현성 을 이용하며, 논문에 명시한 시뮬레이션 등 정당한 사용 사례는 제외함\n- 공개한 논문에서는 본문과 보충 자료에 시뮬레이션 데이터라는 명시가 없었으며 , Crossref에 등록된 편집부 공지나 철회 기록도 없었음\n- 검사는 일괄 접근 가능한 원자료와 일부 흔한 생성기 및 고정 시드에 한정됨. Blacklight는 난수를 측정 데이터처럼 제시한 실\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38870,
+   "title": "MediaTek AP 드라이버의 WPA2/WPA3 인증 우회, SAE 키 복구, 인증 전 서비스 거부 등 취약점",
+   "url": "https://news.hada.io/topic?id=38870",
+   "publishedAt": "2026-12-13T06:41:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- MediaTek의 독점 AP 드라이버 mt_wifi 에서 Wi-Fi 비밀번호 없이 인증을 우회하거나 세션 키를 복구하고 라우터를 재부팅시키는 취약점이 공개됨\n- WPS 요소 처리와 인증 상태 잔존 을 이용하면 WPA3 전용 및 WPA2-PSK 네트워크에 접속할 수 있으며, WPS가 활성화되어 있을 필요도 없음\n- WPA3 SAE에 사용하는 32비트 난수 생성기 의 전체 상태를 약 10초 만에 탐색해, 캡처한 로그인에서 비밀번호 없이 세션 키를 복구할 수 있음\n- PMF 우회 를 통한 클라이언트 연결 해제와 액션 프레임 처리 문제, 인증 완료 전 평문 프레임 주입 및 라우터 재부\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38872,
+   "title": "TableTop-Beamer: 테이블톱 보드게임의 분위기를 더하는 프로젝션 매핑",
+   "url": "https://news.hada.io/topic?id=38872",
+   "publishedAt": "2026-12-13T06:44:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- TableTop-Beamer 는 천장에 설치한 단초점 프로젝터로 보드 위에 경보, 불꽃, 침입자, 우주 배경 등을 투사하고, 휴대폰에서 방별로 효과를 실시간 제어하는 프로젝트임\n- 브라우저 기반 제어 화면과 출력 화면 이 서버를 통해 동기화되며, 다각형으로 지정한 방과 여러 방을 묶은 클러스터에 애니메이션과 소리를 적용할 수 있음\n- 보드 카메라 로 투사 위치를 자동 보정하고, Nemesis와 Nemesis: Lockdown에서는 말과 토큰, 전력 상태, 시간 트랙 등을 인식해 실제 게임 상태에 따라 효과를 실행함\n- 선택 기능인 AI Xeno Player 는 카메라 인식과\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38873,
+   "title": "Show HN: P2P ‘인터넷’ 만들기",
+   "url": "https://news.hada.io/topic?id=38873",
+   "publishedAt": "2026-12-13T06:47:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- PlainWeb 은 중앙 서버 없이 검색 색인, 순위 산정, 검증, 도메인 할당을 노드에 분산하는 Rust 기반 웹 프로젝트임\n- 공식 .plain 네임스페이스 의 내장 페이지와 참여자가 등록하는 비공식 사이트를 구분하며, 분산 검색과 도메인 등록을 기본 제공함\n- 사이트 제작 도구, 네이티브 브라우저, 완전한 네트워크 노드의 3개 계층 으로 구성되며, 브라우저도 탐색에 필요한 임베디드 노드를 실행함\n- 공개 네트워크에는 현재 시드 1개 로 진입한 뒤 피어 정보 교환과 DHT로 연결을 이어감. 시드 추가에는 유지관리자가 보유한 릴리스 키가 필요함\n- 검\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38874,
+   "title": "TensorFlow 2.22 출시 - 향후 개발은 버그 수정과 의존성 업데이트에만 집중",
+   "url": "https://news.hada.io/topic?id=38874",
+   "publishedAt": "2026-12-13T06:50:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Google이 TensorFlow 2.22 를 출시하며, 향후 개발 자원을 치명적인 버그 수정과 의존성 업데이트에만 집중한다는 방침을 재확인\n- 이번 버전에서는 Python 3.14를 공식 지원 하고, NVIDIA CUDA 13.0을 지원하는 별도 패키지 tensorflow-cuda13 을 추가\n- 보안 취약점과 치명적인 버그에 신속히 대응하고, 새로운 Python 버전 지원 등을 위해 필요에 따라 마이너 및 패치 버전을 출시할 예정\n- 기존 프로덕션 환경에는 안정적인 지원을 이어가되, 새로운 생성형 AI 프로젝트에는 Keras 3, JAX, TorchTPU 를 검토할 것을 권장\n- 모든 TensorFlow Lite \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38875,
+   "title": "남극해, 생물의 껍데기가 녹는 임계점에 접근",
+   "url": "https://news.hada.io/topic?id=38875",
+   "publishedAt": "2026-12-13T06:53:12+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 화석연료 연소에 따른 이산화탄소 증가로 남극해 산성화 가 진행 중이며, 현재 추세가 이어지면 2030년까지 일부 겨울철 해역에서 껍데기 구성 광물인 아라고나이트가 불포화 상태에 이를 수 있음\n- 남극해는 강풍이 탄소가 풍부한 심층수 를 표면으로 끌어올리고, 차가운 바닷물이 대기 중 탄소를 더 많이 흡수해 특히 겨울철 산성화에 취약함\n- 약 10년간 축적한 BGC-Argo 로봇 부표 관측 자료가 임계점 접근을 뒷받침하며, 아라고나이트의 양은 직접 측정이 아닌 pH 등을 이용한 재구성 으로 산출함\n- 먹이망을 지탱하는 작은 유영성 고둥류인 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38876,
+   "title": "Ask HN: 잘 알려지지 않은 책 중 어떤 책을 가장 좋아하시나요?",
+   "url": "https://news.hada.io/topic?id=38876",
+   "publishedAt": "2026-12-13T07:42:55+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 분야를 가리지 않고 주목받지 못했지만 무척 흥미로운 책 을 찾고 있음\n- Asimov의 A Short History of Chemistry 처럼 특정 주제를 배우기 위한 책도 좋음\n- Lessing의 Ernst and Falk 같은 일반 소설도 추천 대상임\n- 소설과 철학 분야에서는 Knut Hamsun의 Pan 을 좋아함\n- 희곡과 소설 분야에서는 Emilia Galotti 도 좋아함\n 책을 고르는 기준과 예시\n- 가장 중요한 기준은 널리 주목받지 못했으면서도 대단히 흥미로운 책 인지 여부임\n- 분야나 장르에는 제한이 없으며, 좋아하는 책으로는 다음 네 권이 있음 \n- Asimov의 A Short History of Chemistry : \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38877,
+   "title": "우리가 사는 곳과 살지 않는 곳",
+   "url": "https://news.hada.io/topic?id=38877",
+   "publishedAt": "2026-12-13T07:45:55+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 2025년 추정 세계 인구 81억 8,000만 명 중 180만 명을 제외한 나머지가 전 세계 육지의 약 16%에 거주 하는 모습을 보여주는 인터랙티브 세계 지도임\n- 약 1km 크기의 격자에서 인구밀도가 km²당 1명 이상 이면 거주 지역으로 분류하고, 나머지 땅은 사람이 거의 살지 않는 이유를 6가지로 나눠 표시함\n- 약 750m 크기의 격자로 측정하면 인구밀도가 km²당 15,000명을 넘는 곳은 거주 지역의 0.3% 에 불과하지만, 전 세계 인구의 거의 5분의 1 이 이곳에 거주함\n- 수도와 비교하기 기능으로 특정 지점 주변에 수도와 같은 수의 사람이 살려면 수도\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38878,
+   "title": "알츠하이머병 논문에서 재사용된 이미지를 발견했다",
+   "url": "https://news.hada.io/topic?id=38878",
+   "publishedAt": "2026-12-13T08:44:12+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 알츠하이머병 분야의 피인용 상위 200개 연구 그룹 중 17곳 에서 논문 간 이미지 재사용을 발견했으며, 이 중 9곳은 같은 이미지에 서로 다른 실험 조건을 표기함\n- 공개 논문 약 14,700편의 그림 86,000개 를 데스크톱 한 대의 GPU로 며칠간 대조했으며, AI 토큰 비용은 100달러 미만이었음\n- 환자의 뇌 조직을 배양 세포로, 무처리 대조군을 약물 처리군으로 표기하거나 서로 다른 약물 실험에 동일한 그래프 를 사용한 사례도 발견됨\n- 이미지 중복만으로 고의적인 연구 부정이나 논문 결론의 오류를 단정할 수는 없으며 , 실제 원인을 밝히려면\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38879,
+   "title": "Rex와 Superlogical에 대한 Zellij의 입장",
+   "url": "https://news.hada.io/topic?id=38879",
+   "publishedAt": "2026-12-13T09:06:07+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Zellij는 Superlogical의 폐쇄형 터미널 멀티플렉서 Rex 가 기존 도구를 대체할 만큼 근본적으로 새로운 아키텍처를 갖췄다는 개발진의 주장에 반박함\n- Rex의 알림 프로토콜 OSC 7501 과 모바일 사용성 개선은 높이 평가하지만, 클라이언트별 화면 처리와 이중 파싱 문제 해결에는 이미 선례가 있음\n- Rex 개발진은 영구 무료와 원격 측정 데이터 미수집을 약속했지만, Zellij는 소스 코드와 수익 모델이 비공개인 프로그램 을 개인 컴퓨터와 서버에서 상시 실행하는 데 우려를 나타냄\n- Zellij는 Rex가 향후 오픈소스로 전환하더라도 벤처캐피털 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38880,
+   "title": "하드웨어 비용 급등이 2027년 이후 Wikimedia 커뮤니티에 미칠 영향",
+   "url": "https://news.hada.io/topic?id=38880",
+   "publishedAt": "2026-12-13T09:09:06+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI 데이터센터 확산으로 주요 부품의 공급 부족이 이어지면서 Wikimedia 재단의 하드웨어 비용이 2025년 12월 이후 3배 로 늘었으며, 단기간에 완화될 조짐이 없음\n- 자체 서버 약 2,500대를 운영하는 재단의 연간 하드웨어 구매 비용은 기존 400만~500만 달러에서 이번 회계연도 1,300만 달러 로 늘어남\n- AI 봇과 스크래퍼 트래픽 이 급증하면 직원이 직접 대응해야 하는 경우가 많고, 서비스 안정성을 유지하려면 여분의 서버 용량도 확보해야 함\n- 자원봉사자와 신규 독자를 위한 기능을 개발하고 커뮤니티 개발자에게 자체 호스팅 LLM 을 제공\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38881,
+   "title": "Mason - Postgres의 집계 쿼리를 빠르게 처리하는 컬럼형 읽기 복제본",
+   "url": "https://news.hada.io/topic?id=38881",
+   "publishedAt": "2026-12-13T09:30:02+09:00",
+   "author": "xguru",
+   "originalUrl": "https://github.com/embeddable-hq/mason-data#speed",
+   "content": "- Postgres에서 필요한 데이터만 복제해 DuckDB의 컬럼형 저장소 에 담고, 대시보드와 리포트의 집계 쿼리를 복제본에서 처리함\n- 월별 매출처럼 많은 행을 집계할 때 쿼리에 필요한 열만 읽어 처리 속도를 높임\n- 기존 Postgres 드라이버와 SQL을 그대로 사용 해 Metabase, Grafana 같은 BI 도구를 연결할 수 있음. 지원하지 않는 쿼리는 오류와 함께 대안을 안내함\n- 테이블마다 수동 갱신, 주기적 조회, 논리 복제 중 선택 가능. 주기적 조회는 매번 테이블 전체를 읽고, 논리 복제는 변경분을 반영\n- 프로젝트 벤치마크 에서 주문 1억 건의 월별 매 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38882,
+   "title": "Home Assistant 2026.12.2 긴급 보안 업데이트",
+   "url": "https://news.hada.io/topic?id=38882",
+   "publishedAt": "2026-12-13T10:32:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Home Assistant는 JSON 처리에 사용하는 Python 라이브러리 orjson 에서 심각한 보안 취약점이 발견돼 2026.12.2 로 즉시 업데이트할 것을 권고함\n- 신뢰할 수 없는 데이터를 직렬화할 때 임의 코드 실행 이 가능하며, 신뢰할 수 없는 JSON을 파싱할 때 공격자가 애플리케이션이 읽는 내용을 조작 할 수 있음\n- 현재까지 Home Assistant 인스턴스에서 해당 취약점이 실제로 악용됐다는 증거는 없음 \n- Nabu Casa는 예방 조치로 2026.12.1 이하 버전의 Home Assistant Link 원격 접속을 차단했으며, 업데이트하면 정상적으로 이용할 수 있음\n- Home Ass\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38884,
+   "title": "OpenAI의 확장 리만 가설 증명, Lean 검증 통과",
+   "url": "https://news.hada.io/topic?id=38884",
+   "publishedAt": "2026-12-13T11:36:38+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- OpenAI가 제출한 리만 가설(RH), 일반화 리만 가설(GRH), 확장 리만 가설(ERH) 과 헤케 및 아르틴 L-함수에 관한 정리까지 총 5개가 형식 검증을 통과함\n- Mathlib 위에 작성된 1,081개 모듈, 199,784줄의 Lean 코드 를 네트워크가 차단된 샌드박스에서 빌드하고 검증함\n- 정리 5개 모두 Lean의 기본 공리 3개 에만 의존하며, 증명에 사용된 Mathlib와 의존성 패키지는 별도로 준비한 원본과 바이트 단위로 일치함\n- Lean 기본 커널과 강화된 검증용 커널을 비롯해 con-leche, con-ron, nanoda, lean4lean 등 여러 검증기에서 증명을 확인함\n- 검증\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38885,
+   "title": "Acorn Computers 공동 창업자 Chris Curry, 향년 80세로 별세",
+   "url": "https://news.hada.io/topic?id=38885",
+   "publishedAt": "2026-12-13T11:39:38+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- BBC Micro 를 개발해 영국 학생 한 세대가 IT를 처음 접하는 데 기여한 Chris Curry가 80세로 별세함\n- Curry는 1978년 12월 영국 케임브리지에서 Hermann Hauser, Andy Hopper와 함께 Acorn Computers 를 설립함\n- 1980~1990년대 영국 교실에서는 BBC Micro 와 Archimedes 등 Acorn 컴퓨터가 널리 쓰임\n- Acorn이 개발한 최초의 Arm 프로세서 는 BBC Micro에서 처음 상용화됨\n- Arm 은 최초의 Arm 프로세서가 탄생할 토대를 마련한 Curry를 컴퓨팅 선구자 로 기림\n Chris Curry와 Acorn Computers의 창업\n- 영국 컴퓨터 과학계의 주요 인물인 Chris Curry \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38890,
+   "title": "QEMU가 당신의 시간을 낭비하고 있다",
+   "url": "https://news.hada.io/topic?id=38890",
+   "publishedAt": "2026-12-13T12:32:26+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 결정론적 가상 머신 Rewind 는 NixOS 테스트에서 게스트가 유휴 상태에 들어가면 가상 시계를 다음 타이머 시점으로 앞당겨 실행 시간을 단축함\n- NixOS 테스트 디렉터리의 파일 1,662개 중 1,424개 에 대기 작업이 있으며, 기존 QEMU 환경에서는 지정한 시간만큼 실제로 기다려야 함\n- 90초의 대기 시간이 포함된 atd 테스트는 Rewind에서 가상 시간으로 91.143초가 흘렀지만 실제 실행 시간은 2.057초 에 불과함\n- QEMU도 -icount sleep=off 로 유휴 시간을 건너뛸 수 있지만, KVM 없이 모든 명령어를 직접 에뮬레이션해야 해 오히려 더 느림\n- Rew\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  }
+ ],
+ "gaps": [
+  {
+   "between": [
+    "2026-12-13T01:33:54+09:00",
+    "2026-12-13T04:34:37+09:00"
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-13T13:19:01+09:00",
+ "counts": {
+  "items": 20,
+  "candidates": 20,
+  "aiGuess": 9
+ },
+ "status": "ok"
+}
