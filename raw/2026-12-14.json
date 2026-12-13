@@ -11,6 +11,15 @@
    "rssOldest": "2026-12-13T04:34:37+09:00",
    "rssNewest": "2026-12-13T12:32:26+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-14T03:57:49+09:00",
+   "rssUpdated": "2026-12-14T02:46:36+09:00",
+   "entries": 18,
+   "added": 18,
+   "rssOldest": "2026-12-13T11:39:38+09:00",
+   "rssNewest": "2026-12-14T02:46:36+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -253,6 +262,222 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 38891,
+   "title": "고양이 쓰다듬기 시뮬레이터",
+   "url": "https://news.hada.io/topic?id=38891",
+   "publishedAt": "2026-12-13T13:31:08+09:00",
+   "author": "neo",
+   "originalUrl": "https://pet-the-cat.pages.dev/",
+   "content": "- 고양이의 머리나 등 을 따라 쓸면 해당 부위를 쓰다듬을 수 있음\n- 꼬리에서 바깥쪽으로 쓸면 꼬리가 늘어남 \n- 꼬리 밑동보다 왼쪽으로 돌아오면 등을 쓰다듬는 동작 으로 전환됨\n- 키보드의 스페이스 키 로 등을 쓰다듬을 수 있음\n- T 키 로 꼬리를 쓰다듬을 수 있음\n 고양이 쓰다듬기 조작법\n- 고양이 쓰다듬기 시뮬레이터 에서는 쓰다듬는 부위와 움직이는 방향에 따라 동작이 달라짐 \n- 머리나 등 을 따라 쓸면 해당 부위를 쓰다듬음\n- 꼬리에서 바깥쪽으로 쓸면 꼬리가 늘어나고 , 꼬리 밑동보다 왼쪽으로 돌아오면 등을 쓰다듬음\n- 키보드에서 스페이스 키 를\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38893,
+   "title": "Show GN: a'log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스",
+   "url": "https://news.hada.io/topic?id=38893",
+   "publishedAt": "2026-12-13T13:55:17+09:00",
+   "author": "ho4121e",
+   "originalUrl": null,
+   "content": "정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그를 만들었습니다.\n 평소 내 생각을 글로 남기고 싶은 욕구는 있지만, 정제된 글로 정리하는 것에 피로를 느껴 글 쓰기를 미루게 되는 점,\n 사람들의 이야기를 보고 싶지만 인스타나 유튜브 같은 플랫폼에 피로를 느꼈던 점에서 이 서비스를 만들게 되었습니다.\n 사람들이 생각을 공유할 때 부가적으로 생기는 비효율적인 요소가 최소화되기를 바라며 만들었습니다.",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38895,
+   "title": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
+   "url": "https://news.hada.io/topic?id=38895",
+   "publishedAt": "2026-12-13T15:32:29+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 프로젝트나 에이전트를 바꿀 때마다 반복하던 UI 수정 요청 을 에이전트가 읽고 재사용할 수 있는 스킬 파일로 만듦\n- 사용자가 화면에서 찾으려는 정보를 먼저 파악하고, 기존 기능을 유지하면서 최소한의 변경 으로 필요한 정보가 보이도록 UI를 개선함\n- 릴리스 관리 화면에서는 카드 목록에서 찾기 어려웠던 진행이 막힌 릴리스와 담당자 를 한눈에 확인할 수 있도록 개선함\n- 기존 화면 수정뿐 아니라 초대장을 보내기 전에 상대방의 편집 권한을 확인할 수 있도록 하는 등 UI 초안 설계 에도 활용함\n- 별도 설치 없이 사용할 수 있는 화면 검토 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38898,
+   "title": "Seagate, 내년 HDD 생산분 전량 판매… 가격을 계속 올려도 아직 상한선 못 찾아",
+   "url": "https://news.hada.io/topic?id=38898",
+   "publishedAt": "2026-12-13T16:32:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Seagate는 2027년 HDD 예상 생산량 전량 에 대한 공급 계약을 마쳤으며, 납품 일정과 가격까지 확정함\n- 추가 생산 물량은 고객이 어디까지 지불할 의향이 있는지 확인하기 위해 가격을 조금씩 올려 판매하지만, 아직 가격 상한선을 찾지 못함 \n- HDD 업계의 공급 부족이 14분기 연속 이어지면서 Seagate의 매출총이익률은 약 20%에서 60%로 상승 \n- 열 보조 자기 기록(HAMR) 기술과 제조 효율 개선으로 향후 2~3년간 저장 용량 기준 출하량 증가율을 20%대 중반으로 전망하며, 내년 말 50TB HDD 의 적격성 검증을 시작할 예정\n- HAMR 기반 HDD는 제조\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38900,
+   "title": "Chrome과 Edge, HTML ` ` 태그로 PWA 설치 지원",
+   "url": "https://news.hada.io/topic?id=38900",
+   "publishedAt": "2026-12-13T17:33:38+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Chrome과 Edge 158부터 Web Install API 를 기본 지원해 웹사이트에 PWA 설치 버튼을 손쉽게 추가할 수 있음\n- HTML에 한 줄 만 추가하면 브라우저가 제공하는 설치 버튼이 표시되며, navigator.install() 으로 직접 UI를 구현하는 것도 가능\n- 다른 출처의 웹 앱 설치 도 지원해 앱스토어나 추천 사이트에서 페이지를 떠나지 않고 여러 웹 앱을 설치할 수 있음\n- 설치 절차는 브라우저가 통제하므로 사용자 모르게 앱을 설치할 수 없으며, 설치된 앱은 독립된 창과 아이콘을 갖게 됨\n- Windows, macOS, Linux, ChromeOS에서 지원\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38902,
+   "title": "OpenAI, 11월 매출 성장률 3%로 둔화… 주요 고객 3사의 신규 모델 지출은 전작 대비 95% 감소",
+   "url": "https://news.hada.io/topic?id=38902",
+   "publishedAt": "2026-12-13T18:32:53+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- WSJ가 입수한 내부 자료에 따르면 OpenAI의 11월 매출은 전월 대비 3% 증가 에 그쳤으며, 기업 고객 매출은 1%, 소비자 매출은 6% 증가함\n- GitHub, Jane Street, OpenRouter 3개사의 GPT-6.2 Astra 지출액은 전작 출시 초기 대비 95% 감소 했으며, 이들만으로 Astra 매출 목표 미달분의 약 절반을 차지함\n- Google의 Gemini 4 Neon 출시 이후 OpenAI가 여름 동안 확보한 시장 점유율 일부를 잃으면서, 대형 고객이 AI 모델 공급업체를 얼마나 쉽게 바꿀 수 있는지 드러남\n- 소비자 구독부터 기업 대상 판매까지 거의 모든 사업 부문이 4분기 목표\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38903,
+   "title": "네이버의 물류 투자는 주주 입장에서도 일자리 측면에서도 좋지 않습니다",
+   "url": "https://news.hada.io/topic?id=38903",
+   "publishedAt": "2026-12-13T19:17:42+09:00",
+   "author": "spp00",
+   "originalUrl": null,
+   "content": "네이버가 물류에 결국 손을 대는 듯 하더니 결국은 물류 자회사를 세웠음. 문제는 이게 주주 입장에서도 일자리 측면에서도 좋지 않다는 것입니다.\n 일단 주주 입장에서 보자면, 기업의 주가가 오르려면 아래의 조건 중 하나를 만족한다는 것을 시장에 보여야 합니다.\n 1 .사업해서 최대한 돈을 남기고, 남긴 돈으로 배당하거나, 혹은 자사주 매입 후 자사주 소각해서 주주 환원이 되고 그 액수도 꾸준히 늘 것이다.\n 2. 당장 1은 안되지만 회사의 성장성이 커서 언젠가는 1이 될 것이다.\n 쿠팡과 달리 내제화 수준이 느슨하지만, 어찌됬건 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38906,
+   "title": "컴파일 시점에 메모리 안전성을 검사하는 C와 C++",
+   "url": "https://news.hada.io/topic?id=38906",
+   "publishedAt": "2026-12-13T20:32:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Safe C와 Safe C++는 Clang에 내장된 정적 분석기 로, ISO C와 C++에서 메모리 안전성을 검증할 수 있는 하위 집합만 허용함\n- 포인터 연산, 검사 없는 형 변환, 이동 후 사용 등을 금지하고, 안전성을 증명할 수 없는 코드 는 오류로 처리하면서 수정 방법도 함께 안내함\n- 수명, 이동, 스레드는 컴파일 시점에 검사하며, 런타임에는 컴파일러가 제거하지 못한 경계 검사 와 일부 미정의 동작을 차단하는 트랩만 남음\n- 프로젝트 자체 검증에서 Lean으로 규칙 46개를 모두 증명 했으며, 실제 CVE 21건을 모두 차단하고 NIST Juliet 테스트 8,330건\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38909,
+   "title": "Ask HN: 여러분은 무엇에 대해 낙관하고 있나요?",
+   "url": "https://news.hada.io/topic?id=38909",
+   "publishedAt": "2026-12-13T21:36:33+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.edge.org/annual-questions",
+   "content": "- HN에서 연례 질문 시리즈 를 시작해 보려 함\n- Brockman과 edge.org 의 연례 질문 형식을 본보기로 삼음\n- 이번 질문의 주제는 각자 무엇을 낙관하는지 임\n- edge.org에서 역대 연례 질문 목록을 확인할 수 있음\n- 같은 질문의 원문도 edge.org에 공개돼 있음\n 연례 질문 시리즈와 원문\n- edge.org 연례 질문 목록 : HN에서 시도하려는 질문 시리즈의 본보기\n- What Are You Optimistic About? : 이번 질문의 원문",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38910,
+   "title": "Show GN: BitChord - 아이폰·아이패드용 오픈소스 YouTube Music 클라이언트",
+   "url": "https://news.hada.io/topic?id=38910",
+   "publishedAt": "2026-12-13T22:21:24+09:00",
+   "author": "flyingsquirrel",
+   "originalUrl": null,
+   "content": "안녕하세요. Bitchord 라는 안드로이드 유튜브 뮤직 클라이언트가 무척 탐나서 , 아이폰에서 쓰기 편하도록 개선한 포크를 만들어보았습니다.\n YouTube Music에서 곡을 검색하고 재생할 수 있고, 재생 위치에 맞춰 가사가 표시됩니다. 곡을 내려받아 오프라인에서 듣거나, 같은 앱에서 로컬 파일과 WebDAV에 있는 음악을 재생할 수도 있습니다. 이미 여러 IOS용 포크가 있지만 버그가 무척 많아서 직접 만들어보기로 결정하였습니다. 이 앱은 안드로이드 버전과 마찬가지로 애드온 기능 무손실 음악 등 여러 소스를 재생 할 수도 있습니다. 또한 싱크 가사 , AutoMix , 이퀄라이저 등 여러 기능들이 있습니다.\n iOS·iPadOS 18 이상에서 .IPA 파일을 받아 써볼 수 있습니다. 앱스토어 배포는 아니고, IPA라 서명 후 사이드로딩이 필요합니다.\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38911,
+   "title": "텍사스주에서 건설이 제안된 데이터센터 중 과반은 고객 없어",
+   "url": "https://news.hada.io/topic?id=38911",
+   "publishedAt": "2026-12-13T22:32:07+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "텍사스주에서 건설이 제안된 데이터센터 중 과반은 고객 없어",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38912,
+   "title": "미국인들은 의료비에 짓눌리는데, 헬스케어 기업 CEO들은 43억 달러 챙겨",
+   "url": "https://news.hada.io/topic?id=38912",
+   "publishedAt": "2026-12-13T23:32:33+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 2025 회계연도 미국 주요 헬스케어 기업 237곳의 CEO 평균 보수는 1,700만 달러 로 전년 대비 19% 증가 함\n- 미국 헬스케어 기업 CEO 350명이 넘는 인원이 받은 보수는 총 43억 달러 로, 1억 달러 이상을 받은 CEO도 6명에 달함\n- STAT은 미국 증권거래위원회(SEC) 공시 자료에서 기업의 임원 보수표 대신 과거에 부여받은 주식 보상까지 반영한 실현 이익 을 기준으로 보수를 산정함\n- Regeneron Pharmaceuticals 공동 창업자 겸 CEO인 Leonard Schleifer가 5억 1,400만 달러 로 1위를 차지했으며, 보수의 거의 전부가 주식 보상과 스톡옵션에서 나\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38913,
+   "title": "사라져 가는 화이트 크리스마스",
+   "url": "https://news.hada.io/topic?id=38913",
+   "publishedAt": "2026-12-14T00:34:29+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 2021~2025년 화이트 크리스마스를 맞은 도시 비율은 연평균 미국 16% , 독일, 오스트리아, 스위스 3개국 5% 에 그침\n- 미국 28개 대도시권과 유럽 3개국 22개 도시의 1951년 이후 적설 기록 을 바탕으로 해마다 화이트 크리스마스를 맞은 도시 비율을 비교함\n- 유럽 조사 대상 22개 도시 중 2010년에는 18곳 이 화이트 크리스마스를 맞았지만, 2012~2016년에는 5년 연속 한 곳도 없었음 \n- 화이트 크리스마스의 기준은 당일 강설 여부가 아니라 크리스마스 아침에 쌓인 눈의 깊이 로, 미국은 1인치 이상, 유럽은 3cm 이상임\n- 1996~2025년 화이트 크리\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38914,
+   "title": "전자기 결함 주입으로 스마트 홈 기기 펌웨어 추출하기",
+   "url": "https://news.hada.io/topic?id=38914",
+   "publishedAt": "2026-12-14T00:37:29+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Bosch 스마트 홈 기기에 탑재된 EFM32 마이크로컨트롤러 의 디버그 잠금을 우회해 펌웨어 전체를 추출하는 데 성공함\n- 정상적인 절차로 잠금을 해제하면 플래시 메모리와 SRAM의 내용이 삭제 되므로 기존 펌웨어를 보존할 수 없음\n- 전자기 결함 주입 (EM-FI)은 국소적으로 발생시킨 순간적인 자기장으로 집적회로 내부에 비트 반전 등의 오류를 유발하는 기법임\n- 전자기 적합성(EMC) 시험 장비 를 활용했으나 실험 변수가 많고 온도에 따라 동작 주파수가 달라져 결함을 재현하기 어려웠음\n- 결함 주입으로 디버그 잠금이 일시적으로 풀렸지만, 기\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38915,
+   "title": "Apple 계정 비밀번호 재설정 서비스, 503 오류로 이용 불가",
+   "url": "https://news.hada.io/topic?id=38915",
+   "publishedAt": "2026-12-14T01:31:54+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "Apple 계정 비밀번호 재설정 서비스, 503 오류로 이용 불가",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38916,
+   "title": "새 서버에서 가장 먼저 할 일",
+   "url": "https://news.hada.io/topic?id=38916",
+   "publishedAt": "2026-12-14T02:40:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 지난 10년간 여러 업체의 서버 수십 대를 사용하며 다듬은 개인용 초기 설정 체크리스트 로, Debian 설치부터 HTTPS 접속 확인까지 이어짐\n- 서버용 배포판은 안정적이고 지원 기간이 긴 Debian 을 선호하며, 향후 파티션별 용량 수요를 예측하기 어려워 루트 파일 시스템 하나 를 크게 구성함\n- 첫 로그인 후에는 sudo 권한이 있는 일반 계정 으로 전환하고, SSH 키로 접속할 수 있는지 확인한 뒤 최소한 root 계정의 비밀번호 인증은 비활성화함\n- 방화벽 으로 인바운드 트래픽을 기본 차단하고 필요한 포트만 허용하며, 보안 패치 적용과 무차별 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38917,
+   "title": "RSCode - Rust로 구현한 VS Code 클론",
+   "url": "https://news.hada.io/topic?id=38917",
+   "publishedAt": "2026-12-14T02:43:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- VS Code 1.150.0의 워크벤치, 편집기, 서비스를 Rust와 GPUI 기반 네이티브 앱 으로 재구현하고 기존 UI와 조작 방식을 유지함\n- 기존 VS Code 확장 프로그램은 Bun에서 구동하는 VS Code 자체 확장 호스트 를 통해 수정 없이 실행할 수 있음\n- 프로젝트 자체 벤치마크에서 VS Code 소스 21,627개 파일을 열었을 때 준비 완료까지 1.9초 , 최대 메모리 사용량은 199MiB 로, VS Code의 12.6초, 1,153MiB보다 낮았음\n- 이식 대상으로 선정한 442개 구성 요소 가 모두 원본과의 일치 검증을 통과했으나, AI 기능과 Microsoft 서비스, 텔레메트리, 원격 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38918,
+   "title": "Zinc: FPGA에 구현한 OCaml 바이트코드 CPU",
+   "url": "https://news.hada.io/topic?id=38918",
+   "publishedAt": "2026-12-14T02:46:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Digilent Nexys A7-100T 보드에 OCaml 바이트코드를 직접 실행하는 CPU를 구현해, 개발 12일 만에 OCaml 5.5.2 대화형 환경 (톱레벨)을 수정 없이 구동함\n- CPU 자체를 OCaml 기반 하드웨어 설계 라이브러리 Hardcaml 로 작성하고, ocamlrund 의 실행 상태와 시뮬레이션 결과를 명령어마다 비교해 검증함\n- 가비지 컬렉션, 클로저, 효과 처리기 등을 하드웨어로 구현하고 입출력 등 나머지 런타임 기능은 Raspberry Pi 5 에 위임해 OCaml 공식 테스트 215개 중 142개를 통과함\n- 50MHz에서 바이트코드 명령어당 평균 4.5사이클 이 걸려 Xeon에서 실행\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
  "gaps": [
@@ -263,11 +488,11 @@
    ]
   }
  ],
- "updatedAt": "2026-12-13T13:19:01+09:00",
+ "updatedAt": "2026-12-14T03:57:49+09:00",
  "counts": {
-  "items": 20,
-  "candidates": 20,
-  "aiGuess": 9
+  "items": 38,
+  "candidates": 38,
+  "aiGuess": 14
  },
  "status": "ok"
 }
