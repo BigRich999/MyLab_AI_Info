@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-15",
+ "window": "2026-12-14 03:00 ~ 2026-12-15 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-14T06:22:01+09:00",
+   "rssUpdated": "2026-12-14T05:02:12+09:00",
+   "entries": 8,
+   "added": 8,
+   "rssOldest": "2026-12-13T19:17:42+09:00",
+   "rssNewest": "2026-12-14T05:02:12+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 38919,
+   "title": "오래된 Echo Dot에 말을 걸어 고향을 144km² 규모의 오픈 월드로 만들었다",
+   "url": "https://news.hada.io/topic?id=38919",
+   "publishedAt": "2026-12-14T03:43:08+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 게임이나 3D 모델을 만들어 본 적 없는 개발자가 폴란드의 고향 마을을 3주 만에 144km² 규모의 3D 게임 으로 구현해 체코 국경 너머까지 탐험할 수 있게 함\n- 10년 된 Echo Dot과 Mac Studio를 연결한 음성 비서 Jarvis 로 게임 대부분을 제작했으며, OpenClaw가 대화를 관리하고 Codex가 구현을 맡음\n- OpenStreetMap과 라이다 데이터 를 결합하고 Blender와 Three.js로 3D 세계를 구현했으며, 지도에 없는 시설은 공공 조달 포털에서 설계도까지 찾아 반영함\n- GPT-6.2 Astra 가 Chrome에서 수 시간씩 자율적으로 게임을 테스트하고 건물을 수정\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38920,
+   "title": "극심한 더위 속에서 모의 피부 온도를 면 원단보다 최대 12°C 낮춘 기능성 원단",
+   "url": "https://news.hada.io/topic?id=38920",
+   "publishedAt": "2026-12-14T03:46:08+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 킹압둘라과학기술대학교(KAUST) 연구진이 전기 없이 피부 온도를 낮추면서 땀에 젖은 옷에서 세균 증식을 억제하는 Anti-B 원단 을 개발함\n- 천연 항균 소재인 키토산 과 발수성 플라스틱인 폴리옥시메틸렌 사이의 수소 결합을 이용해 고분자 광섬유 자체에 항균 기능을 구현함\n- 고온다습한 야외 실험에서 모의 피부 온도 가 면 원단보다 최대 12.3°C 낮았으며, 땀을 모사한 조건에서도 냉각 성능이 유지됨\n- 자원자 1명 이 티셔츠를 입고 비교한 결과, Anti-B 쪽 피부 온도가 시판 냉감 원단 쪽보다 최대 5.1°C 낮았음\n- 4개 균주를 대상으로 한 실\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38921,
+   "title": "J. R. R. 톨킨의 작품이 세월이 흘러도 빛바래지 않는 이유",
+   "url": "https://news.hada.io/topic?id=38921",
+   "publishedAt": "2026-12-14T03:49:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "J. R. R. 톨킨의 작품이 세월이 흘러도 빛바래지 않는 이유",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38922,
+   "title": "A12Z SoC를 탑재한 2020년형 iPad Pro에서 Debian Linux 구동",
+   "url": "https://news.hada.io/topic?id=38922",
+   "publishedAt": "2026-12-14T03:52:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 11인치 iPad Pro 2세대에서 iPadOS를 그대로 유지하면서 내부 저장장치의 이미지 파일로 Debian 13과 GNOME 을 구동함\n- Linux로 부팅할 때마다 외부 RP2350 보드 와 부트 ROM 익스플로잇이 필요하며, 개발자 환경에서 시도당 성공률은 약 60%임\n- 120Hz 디스플레이 , 멀티터치, GPU 가속, 하드웨어 동영상 디코딩, Wi-Fi, Bluetooth, 외부 디스플레이 등이 동작함\n- 카메라, Face ID, Apple Pencil, 깊은 절전 모드 등은 지원하지 않으며, 스피커는 보호 기능 부재 로 기본 비활성화됨\n- 기기 한 대에서 테스트 한 개발용 환경으로, GPU 드라이버의 커\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38923,
+   "title": "오픈 웨이트 모델을 위한 결정론적 BitTorrent 인포해시",
+   "url": "https://news.hada.io/topic?id=38923",
+   "publishedAt": "2026-12-14T04:37:20+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Canonical Packing Standard v1 은 서로 다른 도구가 동일한 모델 폴더에서 같은 토렌트를 생성할 수 있도록 패키징 규칙을 표준화함\n- 기존 BitTorrent 명세는 조각 크기, 파일 순서, 패딩 방식 등에 선택의 여지를 남겨 같은 파일도 인포해시가 달라지고 스웜이 분리 될 수 있음\n- 항상 v1과 v2를 결합한 하이브리드 토렌트 를 사용하고, 경로 구성요소별 UTF-8 바이트 정렬 순서와 전체 파일 크기에 따른 조각 크기 계산법을 고정함\n- v1은 패딩을 포함한 파일 스트림을 조각별로 SHA-1으로 해싱하고, v2는 파일별로 16 KiB 블록 기반의 SHA-25 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38924,
+   "title": "S-Transistors, 그래핀 트랜지스터 파일럿 라인 웨이퍼 수율 99.86% 발표",
+   "url": "https://news.hada.io/topic?id=38924",
+   "publishedAt": "2026-12-14T04:40:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- S-Transistors가 150mm 웨이퍼에 제조한 그래핀 기반 조셉슨 전계효과 트랜지스터(JoFET) 2,178개 중 2,175개가 상온 전기 검사를 통과함\n- 99.86% 수율 은 상온 웨이퍼 프로빙 결과로, 밀리켈빈 온도에서 초전도 특성을 검증한 결과는 아님\n- CMOS 호환 공정 으로 제조한 초전도 트랜지스터로, 표준 CMOS 수준의 게이트 전압으로 동작을 조절할 수 있도록 설계됨\n- 희석냉동기 내부에서 저전력 스위칭, 다중화, 신호 라우팅을 수행해 큐비트 수 확장을 제한하는 동축 케이블 배선 병목 을 줄이는 것이 목표임\n- 웨이퍼 전체에서 균일한 소자 특성 을\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38925,
+   "title": "옛 인터넷은 어떤 모습이었고 왜 더 나았을까?",
+   "url": "https://news.hada.io/topic?id=38925",
+   "publishedAt": "2026-12-14T04:43:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 1990년대 후반부터 2000년대까지의 웹은 자기 도메인으로 온라인 정체성을 유지하고 데이터를 옮길 수 있어 다른 서비스로 옮겨 가는 비용 이 낮았음\n- 상위 150개 콘텐츠 및 서비스 제공업체가 차지하는 인터넷 트래픽 비중 은 2007년 7월 26%에서 2009년 52%로 두 배가 됨\n- 소셜 플랫폼이 시간순 피드를 추천 알고리듬 으로 대체하면서 사용자가 직접 웹을 탐색하고 무엇을 볼지 선택하기 어려워짐\n- 스팸 필터부터 소셜 플랫폼의 채널 삭제와 수익화 중단까지, 소수 사업자가 메시지 전달과 콘텐츠 유통 여부 를 결정하는 영역이 넓어짐\n- 독립 창\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38926,
+   "title": "realloc보다 나은 방법이 있다",
+   "url": "https://news.hada.io/topic?id=38926",
+   "publishedAt": "2026-12-14T05:02:12+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- realloc 처럼 메모리를 옮길 때 데이터까지 복사하는 대신, 제자리 크기 조절만 시도하는 API 를 두면 실패 시 처리 방식을 호출자가 선택할 수 있음\n- 해시 테이블은 확장할 때 항목을 다시 배치해야 하므로, 새 메모리에 직접 재해싱하면 realloc 의 불필요한 메모리 복사 를 피할 수 있음\n- 제자리 확장에 성공하면 기존 포인터의 유효성 을 보장할 수 있어, 단순 복사로 옮길 수 없는 C++ 객체에도 이 최적화를 적용할 수 있음\n- Windows, mimalloc, jemalloc, Zig는 이미 비슷한 기능을 제공하지만 C 표준과 POSIX , Rust의 Allocator API에는 아\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-14T06:22:01+09:00",
+ "counts": {
+  "items": 8,
+  "candidates": 8,
+  "aiGuess": 3
+ },
+ "status": "ok"
+}
