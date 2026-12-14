@@ -11,6 +11,15 @@
    "rssOldest": "2026-12-13T19:17:42+09:00",
    "rssNewest": "2026-12-14T05:02:12+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-14T22:55:25+09:00",
+   "rssUpdated": "2026-12-14T20:40:35+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-12-14T09:39:44+09:00",
+   "rssNewest": "2026-12-14T16:43:06+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -109,13 +118,261 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 38947,
+   "title": "Ask HN: 요즘 어떤 일을 하고 계신가요? (2026년 12월)",
+   "url": "https://news.hada.io/topic?id=38947",
+   "publishedAt": "2026-12-14T09:39:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 현재 어떤 작업이나 프로젝트 를 진행하고 있는지 궁금함\n- 최근 어떤 주제에 호기심 을 느끼고 있는지도 궁금함",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38948,
+   "title": "스콧 갤러웨이의 10년간 예측을 돌아보며 - 132개 예측 중 얼마나 맞혔을까?",
+   "url": "https://news.hada.io/topic?id=38948",
+   "publishedAt": "2026-12-14T09:40:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 스콧 갤러웨이와 Prof G Media 연구팀이 지난 10년간 내놓은 132개 예측을 다시 채점한 결과, 적중률은 52% 로 부분 적중과 아직 실현되지 않은 예측까지 포함하면 73%\n- 인간의 행동과 습관에 기반한 기업의 흥망 예측에는 강했지만, 정치처럼 자신의 희망이 개입하기 쉬운 분야에는 약했음\n- 메타버스의 실패, WeWork의 몰락, Facebook의 암호화폐 Libra 실패 등을 예측했지만, 50% 하락을 예상했던 Tesla 주가는 오히려 743% 상승 \n- 최근 예측 24개 중 틀린 것은 단 하나였는데, 오히려 예측이 모호해지고 자체 채점이 관대해졌다는 신호 로 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38952,
+   "title": "모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로",
+   "url": "https://news.hada.io/topic?id=38952",
+   "publishedAt": "2026-12-14T10:10:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 에이전트 하네스의 모든 구성 요소를 플러그인 으로 만들면 기존 플러그인과 독립적으로 새 기능을 추가하거나 교체할 수 있음\n- 하네스는 Codex나 Claude Code 같은 제품과 구분되는 헤드리스 런타임 으로, 실행 상태 유지, 도구 실행, 컨텍스트 관리 등을 담당함\n- 지금 만드는 하네스 기능의 절반은 모델 발전으로 쓸모없어질 수 있음. 몇 주간 개발한 컨텍스트 압축 로직 도 1,000만 토큰 컨텍스트 창이 등장하면 불필요해질 수 있음\n- 설계 결정을 바꾸는 비용이 낮아야 모델이 발전할 때마다 아키텍처를 재구축하지 않고 플러그인을 교체하고 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38954,
+   "title": "CSS Wrapped 2026 - 올해 Chrome에 추가된 CSS, HTML, UI 기능 33가지",
+   "url": "https://news.hada.io/topic?id=38954",
+   "publishedAt": "2026-12-14T10:20:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Google Chrome 팀이 매년 공개하는 웹 플랫폼 기능 연말 결산으로, 2026년에 도입된 주요 기능 33가지 를 5개 분야로 나눠 소개\n- text-fit 으로 컨테이너 너비에 맞춰 글자 크기를 자동 조절하고, contrast-color() 로 배경색에 따라 가독성이 높은 글자색을 자동 선택\n- JavaScript 없이 스크롤 방향에 따라 헤더를 숨기거나, 특정 위치에서 애니메이션을 시작하고, 키보드 방향키로 UI 요소 간 포커스를 이동할 수 있음\n- 반응형 iframe , HTML 문서의 순서와 무관하게 콘텐츠를 전달하는 Out-of-order Streaming , Canvas에 HTML을 직접 그리는\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38955,
+   "title": "데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법",
+   "url": "https://news.hada.io/topic?id=38955",
+   "publishedAt": "2026-12-14T10:30:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI 코딩 에이전트를 적극 활용하는 Thoughtworks 개발자 26명을 인터뷰한 결과, 전원이 기존 테스트를 그다지 신뢰하지 않는다 고 답함\n- AI가 새 기능을 추가하면서 기존 코드와 테스트를 함께 수정하면, 처음에 사람이 검토한 테스트가 여전히 올바른 동작을 검증하는지 확신하기 어려워짐\n- AI가 구현을 맡을수록 개발자는 원하는 동작을 정의하는 고객에 가까워지므로, 인수 테스트를 사람과 AI 사이의 핵심 계약 으로 삼아야 함\n- 초기 상태, 입력, 기대 결과를 표나 도메인 특화 언어(DSL)로 작성해 실행 코드와 분리 하면 사람이 검토하기 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38957,
+   "title": "BMDS(Bare Metal Do Stuff) - ESP32-P4 보드를 개인용 컴퓨터로 만드는 운영체제",
+   "url": "https://news.hada.io/topic?id=38957",
+   "publishedAt": "2026-12-14T10:31:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 360MHz 듀얼 코어 RISC-V 기반의 Olimex ESP32-P4-PC에 모니터와 키보드, 마우스, SD 카드를 연결하면 데스크톱, 셸, 파일 관리자, 개발 환경을 갖춘 독립형 PC로 사용할 수 있음\n- Linux가 아닌 DOS식 단일 사용자 모델 을 지향하며, FreeRTOS 커널 위에 드라이버부터 윈도우 시스템, 프로그램 로더, 안정적인 C 인터페이스까지 자체 구현함\n- 보드에서 AngelScript 프로그램을 직접 작성하고 실행 할 수 있으며, 별도 PC에서 SDK로 빌드한 C 프로그램과 Doom을 비롯한 게임도 구동함\n- 패키지 관리자 를 통한 프로그램 설치와 업그레이드, 펌웨어\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38958,
+   "title": "좋은 개발 도구에는 만든 사람의 개성이 묻어난다",
+   "url": "https://news.hada.io/topic?id=38958",
+   "publishedAt": "2026-12-14T10:40:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Ghostty와 Rex 같은 좋은 개발 도구 는 작업을 방해하지 않으면서도, 사용자가 원하는 작업 방식이 구체화될수록 이를 뒷받침하는 기능이 이미 갖춰져 있어 만든 사람의 안목 이 드러남\n- AI와 함께 진행하는 프로젝트가 늘면서 여러 터미널 세션 중 어느 세션에 왜 개입해야 하는지 파악하기 어려워지고, 기기를 바꿀 때마다 미완료 작업을 확인해야 했음\n- Ghostty 개발자가 만든 Rex 는 터미널 세션을 여러 기기에서 실시간으로 공유해 Mac과 iPhone 어디서든 같은 작업을 이어갈 수 있게 함\n- 성공한 1인 개발자의 소프트웨어 는 쓸수록 개발자\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38961,
+   "title": "내가 Canonical을 떠나는 이유",
+   "url": "https://news.hada.io/topic?id=38961",
+   "publishedAt": "2026-12-14T11:33:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Canonical에서 5년 반 동안 문서화를 총괄한 Daniele Procida가 2026년 12월 31일 퇴사 하고, 2027년에는 나미비아의 오픈소스 활동 에 전념할 계획임\n- 재직 기간 전체 직원이 650명에서 1,650명으로 늘어나는 동안 문서화 팀은 4명에서 40명으로 성장 했으며, 채용 규모도 계속 확대되고 있음\n- 엔지니어들이 테크니컬 라이터와 협업하는 것은 물론 직접 문서 작성에 참여하는 일도 자랑스럽게 여길 만큼 문서화가 엔지니어링 문화에 정착 함\n- 전 세계 누구에게나 품질과 기능, 보안 및 공급망 보장이 동일한 소프트웨어를 제공한다는 Canonical \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38962,
+   "title": "랍스터에 대한 고찰(2004) [PDF]",
+   "url": "https://news.hada.io/topic?id=38962",
+   "publishedAt": "2026-12-14T11:36:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "랍스터에 대한 고찰(2004) [PDF]",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38964,
+   "title": "Show GN: WithHuman - 코딩 에이전트의 Tool Call을 실행 전에 검증하는 오픈소스 보안 엔진",
+   "url": "https://news.hada.io/topic?id=38964",
+   "publishedAt": "2026-12-14T12:04:16+09:00",
+   "author": "pxxguin",
+   "originalUrl": "https://github.com/pxxguin",
+   "content": "WithHuman은 Claude Code, Codex, Cursor 같은 코딩 에이전트의 Tool Call이 사용자가 요청한 범위 안에 있는지 실행 전에 검증하고, 벗어나면 차단하는 오픈소스(MIT) 보안 엔진입니다. https://withhuman.org/try 에서 설치 없이 Claude Code 세션을 실행해 보고 어떤 호출이 왜 차단됐는지 확인할 수 있고, macOS에서는 brew로 바로 설치할 수 있습니다.\n WithHuman 팀에서 개발에 참여한 MLOps Engineer pxxguin 입니다.\n- 데모: https://withhuman.org/try\n- 공식 사이트: https://withhuman.org\n- 문서: https://bobwithhuman.github.io/do\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38966,
+   "title": "CVE-2026-146431: Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키 추출 가능",
+   "url": "https://news.hada.io/topic?id=38966",
+   "publishedAt": "2026-12-14T12:34:59+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "CVE-2026-146431: Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키 추출 가능",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38967,
+   "title": "OnePlus Pad 2 Pro에서 네이티브로 구동하는 macOS",
+   "url": "https://news.hada.io/topic?id=38967",
+   "publishedAt": "2026-12-14T12:37:59+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- XNU 커널 이 가상화 계층 없이 태블릿 하드웨어를 직접 제어해 macOS 27.3 개발자 베타를 실행하는 오픈소스 프로젝트임\n- Snapdragon 8 Elite 의 코어 8개를 모두 활용해 Apple M2와 M3 사이의 CPU 성능을 내며, Adreno 830 GPU로 하드웨어 그래픽 가속을 지원함\n- 13.2인치 120Hz 화면에서 멀티터치와 필압 감지 스타일러스 를 사용할 수 있고, 마그네틱 키보드 커버의 트랙패드도 macOS 기본 제스처를 지원함\n- Android, Ubuntu, macOS 를 한 기기에 설치하고 통합 부팅 메뉴나 메뉴 막대에서 운영체제를 전환할 수 있음\n- 아직 iCloud, 외부 디스\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38968,
+   "title": "Show GN: ocr-rs – Rust로 만든 로컬 AI OCR, 수식·표·차트 인식 및 MCP 지원",
+   "url": "https://news.hada.io/topic?id=38968",
+   "publishedAt": "2026-12-14T13:28:12+09:00",
+   "author": "kirinonakar",
+   "originalUrl": null,
+   "content": "이미지와 PDF를 Markdown, HTML, 검색 가능한 PDF 등으로 변환하는 오픈소스 Windows OCR 프로그램을 만들었습니다.\n 기존 OCR 라이브러리를 사용하려면 Python 환경이나 별도의 추론 서버를 구성해야 하는 경우가 많아, Rust와 GPUI를 기반으로 독립적으로 실행되는 데스크톱 앱을 개발했습니다.\n 주요 기능 \n- PaddleOCR-VL 1.8 기반 문서 인식\n- PP-DocLayoutV4 및 PP-OCRv6 기반 레이아웃 분석과 텍스트 검출\n- 한국어를 포함한 다국어 및 일본어 세로쓰기 인식\n- 수식을 LaTeX로, 표를 Markdown으로 변환\n- 차트 데이터 추출 및 일부 차트 재구성\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38969,
+   "title": "젊은 시청자들, AI가 만든 콘텐츠에 빠르게 흥미를 잃고 있다",
+   "url": "https://news.hada.io/topic?id=38969",
+   "publishedAt": "2026-12-14T13:34:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 미국 알파세대와 Z세대는 2025년 5월부터 11월까지 6개월 사이 영화와 TV 제작에서 AI를 활용하는 11개 조사 항목 모두에서 거부감이 커짐 \n- AI가 각본을 썼다는 사실을 알았을 때 시청 의향이 줄어든다는 응답이 늘어난다는 응답보다 13%p 더 많았음 \n- AI 생성 음악도 청취 의향이 줄어든다는 응답과 늘어난다는 응답의 격차가 6%p에서 16%p로 확대 돼 모든 세대 중 가장 큰 변화를 보임\n- 실제 배우를 디지털 복제본으로 대체하는 데 가장 부정적이었지만, 음향 효과와 시각 효과, 더빙 에는 여전히 긍정적인 응답이 더 많았음\n- 저품질 AI 콘텐츠\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38970,
+   "title": "Opus와 Sonnet, 스킬에 명시된 규칙을 반복해서 위반",
+   "url": "https://news.hada.io/topic?id=38970",
+   "publishedAt": "2026-12-14T13:37:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 최상위 모델을 쓰는 코딩 에이전트라면 Superpowers 같은 스킬을 제거 하고 결과를 검증하는 스크립트만 남길 것을 권장함\n- 실제 이슈 42건을 대상으로 한 Codex 벤치마크에서 Superpowers를 적용하자 Sol과 Terra의 해결률이 하락 했고, 세 모델 모두 실행 시간과 비용이 늘어남\n- 세 모델 중 성능이 가장 낮은 Luna 만 이슈 해결률이 27.4%에서 34.5%로 높아짐\n- Hatamoto 개발 과정에서 Opus와 Sonnet이 스킬에 명시된 절차를 어겨 도구 호출이 차단된 사례가 7주간 3,787건 에 달함\n- 반면 테스트와 리뷰 결과 등을 스크립트로 검사하는 배포 게 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38971,
+   "title": "창업자 주도 마케팅이 대중화되기 전, a16z의 전략",
+   "url": "https://news.hada.io/topic?id=38971",
+   "publishedAt": "2026-12-14T14:24:59+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- Andreessen Horowitz(a16z)는 벤처캐피털 업계가 마케팅을 꺼리던 2009년부터 창업자를 대상으로 투자사 자체를 제품처럼 마케팅 하고, 15년에 걸쳐 사내 미디어 조직을 구축함\n- 펀드 출범 전부터 PR 전문가와 함께 언론 노출을 설계 했으며, 두 공동 창업자가 이미 쌓아둔 명성과 사업 실적이 전략의 신뢰도를 뒷받침함\n- ‘ 소프트웨어가 세상을 집어삼키고 있다 ’ 같은 에세이는 a16z의 투자 철학을 창업자가 자기 사업의 존재 이유를 설명하는 데 쓸 수 있는 틀로 바꿔놓음\n- 독립 매체 Future의 실패 이후에는 자체 브랜드와 파트너 중심으로\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38972,
+   "title": "Show GN: personal-harness-kit - AI 코딩 에이전트가 내 규칙을 제때 기억하게 하는 개인 하네스 공개합니다.",
+   "url": "https://news.hada.io/topic?id=38972",
+   "publishedAt": "2026-12-14T15:21:06+09:00",
+   "author": "eremes81",
+   "originalUrl": null,
+   "content": "본문:\n- 24년 차 게임 기획자가 실제로 쓰는 하네스에서 개인정보와 회사 자료만 걷어 낸 공개판을 만들어 보았습니다.\n- 만든 계기: 게임 기획은 규칙이 전부라, 규칙 파일이 5만 자를 넘자 주입 상한(6천 자)에 잘려서, 뒤쪽 89%가 한 번도 AI에게 전달되지 않는 경우가 많았습니다. 그래서 규칙을 더 쓰는 대신 필요한 규칙만 필요한 순간에 넣는 쪽으로 바꿨습니다.\n- 필요한 기억만 그때 넣기: 규칙 하나를 파일 하나(atom)에 둡니다. 말을 걸 때마다 프롬프트에 정규식이 맞는 atom을 점수 순으로 최대 3개 골라 먼저 건넵니다. atom 에는\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38973,
+   "title": "변호사 없이 혼자 민사소송에 나서는 사람들을 위한 안내서",
+   "url": "https://news.hada.io/topic?id=38973",
+   "publishedAt": "2026-12-14T15:33:08+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Free Law Project가 변호사 없는 소송 당사자의 사건 파악부터 서류 준비, 기한 관리까지 돕는 Litigant Portal 을 미국 4개 주의 법원과 함께 개발하고 있음\n- 미국 주 법원의 민사사건 중 적어도 한쪽 당사자에게 변호사가 없는 사건이 75%를 넘으며 , 기한을 놓치거나 잘못된 양식을 쓰면 재판 결과가 달라질 수 있음\n- 각 포털은 담당 법원의 이름을 내걸고 법원 소속 전문가 가 직접 제공하고 검토한 정보를 바탕으로 소송 절차를 안내함\n- 사용자는 단계별 안내를 직접 따라가거나 AI 도우미 에 자신의 상황을 설명할 수 있으며, AI를 꺼도 모\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38974,
+   "title": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
+   "url": "https://news.hada.io/topic?id=38974",
+   "publishedAt": "2026-12-14T16:02:44+09:00",
+   "author": "hiio420official",
+   "originalUrl": null,
+   "content": "12월 4일 아침, 블로그 글 배포를 맡긴 Claude Code 에이전트가 글을 다 써 놓고 빌드 직전에 멈춰 있었습니다. 빌드 스크립트 안에 사이트 문의용 개인 메일 주소가 있었고, 저희가 깔아 둔 개인정보 지킴이 플러그인이 그 파일을 실행하는 명령을 막은 것이었습니다. 실패를 알리는 메일 스크립트에도 같은 주소가 있어서 실패 메일도 못 보냈습니다. 주소를 공용 주소로 바꿔 10곳을 고친 뒤에야 배포가 다시 돌았습니다.\n 저희는 사람 한 명이 결재만 하고, 기획·코드·배포·스토어 제출은 Claude Code 서브에이전트 26개가 나눠 맡는 1인 앱 스튜디오입니다. 그렇게 굴리면서 실제로 쓴 설정을 한국어 가이드 7편으로 정리했습니다. 각 글은 공식 문서(code.claude.com/docs)와 한 줄씩 대조했고, 대조한 날짜를 글에 적었습니다.\n 7편 목록 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38975,
+   "title": "Show GN: GridNib - SQL 조회 결과에서 셀을 고치고 커밋 전에 변경을 검토하는 에디터",
+   "url": "https://news.hada.io/topic?id=38975",
+   "publishedAt": "2026-12-14T16:43:06+09:00",
+   "author": "dydwls140",
+   "originalUrl": null,
+   "content": "가볍게 쓸 수 있고 셀 편집까지 무료인 DB 툴을 찾다가, 제 손에 맞는 게 잘 안 보여서 직접 만들었습니다.\n 테이블을 열어 값을 확인하다가 오타 하나를 발견할 때가 있습니다. 고치고 싶은 값이 있는데 그 한개 때문에 키를 복사하고 UPDATE 문을 다시 쓰는 게 번거로웠습니다.\n 그래서 GridNib에서는 엑셀처럼 셀을 더블클릭해서 바로 고칠 수 있게 했습니다. 커밋하기 전에 어느 행의 어떤 값이 바뀌는지 한눈에 볼 수 있고, 마음이 바뀌면 롤백할 수 있습니다.\n PostgreSQL, MySQL, SQLite 등 17개 SQL 엔진에서 연결을 개수 제한 없이\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-14T06:22:01+09:00",
+ "updatedAt": "2026-12-14T22:55:25+09:00",
  "counts": {
-  "items": 8,
-  "candidates": 8,
-  "aiGuess": 3
+  "items": 28,
+  "candidates": 28,
+  "aiGuess": 15
  },
- "status": "ok"
+ "status": "ok",
+ "gaps": [
+  {
+   "between": [
+    "2026-12-14T05:02:12+09:00",
+    "2026-12-14T09:39:44+09:00"
+   ]
+  }
+ ]
 }
