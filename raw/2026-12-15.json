@@ -20,6 +20,15 @@
    "rssOldest": "2026-12-14T09:39:44+09:00",
    "rssNewest": "2026-12-14T16:43:06+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-15T03:57:42+09:00",
+   "rssUpdated": "2026-12-15T03:39:53+09:00",
+   "entries": 10,
+   "added": 10,
+   "rssOldest": "2026-12-14T13:28:12+09:00",
+   "rssNewest": "2026-12-15T03:39:53+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -358,13 +367,133 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 38981,
+   "title": "GitHub Sponsors, 오픈소스 개발자들에게 여전히 수천 달러 미지급",
+   "url": "https://news.hada.io/topic?id=38981",
+   "publishedAt": "2026-12-14T21:38:08+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 2025년부터 GitHub Sponsors에서 후원금 지급 지연을 공개적으로 호소한 개발자는 최소 13명 으로, 미지급되거나 뒤늦게 지급된 금액이 5,553호주달러 를 넘음\n- 계정 승인 후에도 별도 안내 없이 수동 지급 상태 로 남아, 개발자가 지원팀에 직접 문의해야 자동 지급으로 전환되는 버그로 추정됨\n- GitHub 약관은 첫 후원 개시 60일 후 에 후원금을 지급하도록 규정하지만, 750호주달러를 131일 만에 수령 한 사례가 있음\n- 1,000달러 후원금 전액을 수수료로 부과한 별도 버그는 Hacker News에서 논란이 된 뒤 신속히 수정됐지만, 지급 지연에 관한\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38982,
+   "title": "체크섬의 승리: 2026년 하반기 Btrfs, bcachefs, OpenZFS, XFS, NTFS, ReFS 비교",
+   "url": "https://news.hada.io/topic?id=38982",
+   "publishedAt": "2026-12-14T21:41:08+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- HDD 배열에 데이터 손상을 주입하자 데이터 체크섬을 사용하는 파일시스템 은 모두 테스트 파일을 온전히 유지했지만, 일반 md/LVM RAID 위의 XFS와 ext4는 세 차례 모두 오류를 알리지 않은 채 손상된 데이터를 반환함\n- 체크섬에 따른 성능 부담도 크지 않았음. HDD에서 ZFS와 bcachefs 의 fsync 동반 무작위 쓰기 처리량은 XFS와 Btrfs의 3~13배에 달함\n- OpenZFS 는 NVMe와 HDD 모두에서 종합 점수가 가장 높았지만, 기본 128K 레코드 크기에서는 스냅샷 10개만 쌓여도 작은 블록의 덮어쓰기 속도가 30~43% 떨어짐\n- Btrfs 는 스냅샷과 파일 복\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38983,
+   "title": "Show GN: showpiece - 만들기 전에 고르는, AI 프로덕션급 디자인 스킬",
+   "url": "https://news.hada.io/topic?id=38983",
+   "publishedAt": "2026-12-14T22:14:29+09:00",
+   "author": "sh5623",
+   "originalUrl": null,
+   "content": "AI 코딩 에이전트로 여러 웹사이트를 만들다 보니 결과물이 서로 비슷해지는 문제가 있었습니다. ui-ux-pro-max, hallmark, impeccable 같은 유명 스킬들을 붙여 봐도 늘 상용 서비스에 못 미치는 아쉬움이 남았고, 금지 목록을 아무리 늘려도 다른 흔한 기본값으로 옮겨 갈 뿐이었습니다.\n 디자인을 마음에 들게 수정하려면 이미 구현한 코드를 여러 번 엎어야 했습니다. 그래서 디자이너와 일할 때처럼 구현 전에 시안을 먼저 받아보고 고를 수 있도록 showpiece를 만들었습니다.\n- 실제 사이트 조사 (scout) : 코드를 먼저 읽어 아는 건 묻지 않고, 문제를 세 줄로 정의한 뒤 실제 운영 중인 사이트 6~8곳을 직접 열어 분석합니다.\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38984,
+   "title": "DeepSeek-V4.1-Flash-1214 - 자율 컴퓨터 조작 능력 강화, 도구 병렬 호출로 작업 시간 단축",
+   "url": "https://news.hada.io/topic?id=38984",
+   "publishedAt": "2026-12-14T22:35:17+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- NVIDIA GPU와 Ascend 950DT 를 함께 사용해 학습한 DeepSeek-V4.1-Flash-1214를 웹, 앱, API에 동시 적용함\n- 이전 버전과 비슷한 출력 길이를 유지하면서 도구 병렬 호출 로 도구 응답을 기다리는 횟수와 시간을 줄여 전체 작업 시간을 크게 단축함\n- DeepSeek 자체 평가에서 Terminal Bench 4.1 61.1점 , OSWorld V2.1 83.3점, THU-ResearchMath 65.7점을 기록함\n- 컴퓨터 조작(Computer Use) 능력이 향상돼 사용자가 필요한 권한을 부여하고 명확한 지시를 내리면 백그라운드에서 화면을 읽고 복잡한 장기 작업을 자율적으로 수행할 수 있음\n- 적\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38985,
+   "title": "Google Antigravity CLI, 25MB짜리 백그라운드 작업 로그에 약 3시간 30분 동안 287GB 기록",
+   "url": "https://news.hada.io/topic?id=38985",
+   "publishedAt": "2026-12-14T22:38:17+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Antigravity CLI가 백그라운드 명령의 출력이 갱신될 때마다 약 1초 간격으로 기존 로그 파일을 비우고 전체 내용을 다시 쓰는 버그 가 발견됨\n- 출력량이 일정한 명령도 누적 로그가 커질수록 매번 쓰는 데이터가 늘어나 총 쓰기량이 실행 시간의 제곱에 비례 함\n- Linux, macOS, Windows에서 재현됐으며, 최초 신고 이후 약 한 달이 지난 CLI 1.5.30과 Antigravity Desktop 2.40.0 에서도 같은 현상이 확인됨\n- Linux 블록 장치 수준의 측정에서도 압축이 잘 되지 않는 출력은 프로세스 쓰기량의 약 78%가 NVMe 장치에 도달 해 SSD 수명에 영향을\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38987,
+   "title": "호스팅 업체를 옮길 때는 SPF 레코드를 꼭 정리하세요",
+   "url": "https://news.hada.io/topic?id=38987",
+   "publishedAt": "2026-12-14T23:31:15+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 실제 조직을 사칭한 피싱 메일이 SPF 검사를 통과 한 사례가 발생함\n- 해당 조직은 호스팅 플랫폼에서 자체 도메인으로 이메일을 보낼 수 있도록 SPF 레코드 를 설정했음\n- 호스팅 업체를 옮긴 뒤에도 SPF 레코드에 이전 업체의 include 항목 이 남아 있었음\n- 피싱 공격자는 이 설정을 발견하고 이전 호스팅 플랫폼에 계정을 개설 해 해당 조직의 도메인을 사칭한 메일을 발송함\n- 특히 호스팅 업체의 이메일 발송 기능 을 사용했다면 업체를 옮길 때 SPF 레코드에서 기존 업체의 발송 허용 항목 을 삭제해야 함\n 이전 호스팅 업체의 SPF 설정을 악용한\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38988,
+   "title": "Show GN: 신중 - 커뮤니티 핫딜 모음과 중고 통합검색",
+   "url": "https://news.hada.io/topic?id=38988",
+   "publishedAt": "2026-12-14T23:31:36+09:00",
+   "author": "yong3825",
+   "originalUrl": null,
+   "content": "물건 하나 살 때마다 핫딜 게시판 몇 곳을 돌고, 중고 앱에서 같은 모델명을 다시 검색하는 게 번거로워서 만든 서비스입니다.\n 혼자 운영하고 있고, https://sinjoong.kr 에서 가입 없이 쓸 수 있습니다. 상단 '중고'에서 '아이폰 16 프로'를 검색하면 당근, 번개장터, 중고나라, N플리마켓, 헬로마켓 매물이 같이 나옵니다.(당근은 내 동네 기준이 아니라 일부만 나옵니다).\n 핫딜은 커뮤니티 8곳의 글을 모읍니다. 중고 시세는 인기 모델 190개의 판매 희망가 중간값을 12시간 주기로 쌓고, 최근 30일 흐름을 보여 줍니다. 핫딜 기록이 있는 모델은 새 제품 최저가도 같은 화면에 나오는데, 새 제품이 중고보다 싼 경우도 있습니다. 12월 14일 기준 에어팟 프로 3는 중고 중간값이 230,000원, 11월부터 모은 핫딜 최저가가 205,620원이었습니다.\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38990,
+   "title": "HashiCorp HCP Terraform, 주말이 지나도 여전히 서비스 중단 상태",
+   "url": "https://news.hada.io/topic?id=38990",
+   "publishedAt": "2026-12-15T00:31:29+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- HashiCorp가 HCP Terraform 환경에서 무단 접근 을 확인한 뒤, 서비스를 중단한 상태로 복구를 위한 보안 강화 작업 을 진행 중임\n- 무단 접근의 영향을 받은 고객은 전체 고객 중 극소수 이며, HashiCorp는 해당 고객에게 개별 통지를 마침\n- 보안 사고 조사가 4일째 진행 중 이며, HCP Waypoint도 영향 범위에 포함됨\n- HCP Infragraph 에서는 기존 데이터를 조회할 수 있지만 일부 스냅샷은 추가 생성을 예약할 수 없음\n- HCP Vault Dedicated 의 기존 클러스터는 정상 작동하지만 백업 복원, 신규 클러스터 생성, 확장, 업그레이드 등의 기능을 사용\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38991,
+   "title": "Ask HN: AI로 인한 불안에 어떻게 대처하시나요?",
+   "url": "https://news.hada.io/topic?id=38991",
+   "publishedAt": "2026-12-15T01:36:04+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 지난 몇 년간 AI 열풍 이 상당 부분 인위적으로 부풀려졌다고 스스로를 설득하려 하면서도, 곧 일자리가 대거 사라질 것 같은 불안에 시달리며 지쳐 버림\n- 실패를 감당하기엔 AI 투자 규모 가 너무 크고, 온라인에서 AI 이야기로 사람들의 반응을 끌어낼 유인도 크다는 점이 열풍을 의심하는 이유임\n- 모델 성능이 갈수록 좋아지면서 사무직 이 사라지고, 안전하다고 여겼던 육체노동 직종 등에도 곧 사람이 몰려 결국 자동화될까 봐 두려움\n- 아무것도 할 수 없다는 무력감 이 크고, 이성적으로 따져 볼 때마다 비관적인 전망으로 돌아가게 돼 정\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 38992,
+   "title": "Serial Diners 공식 규칙 - 토론토 전화번호부에 실린 식당을 알파벳순으로 방문하는 모임",
+   "url": "https://news.hada.io/topic?id=38992",
+   "publishedAt": "2026-12-15T02:31:55+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 1989년 창립된 Serial Diners 는 토론토 업종별 전화번호부인 Yellow Pages에 실린 모든 식당을 알파벳순으로 매주 한 곳씩 방문하는 모임\n- 매주 금요일 오후 6시 에 지정된 식당에서 만나며, 누구나 참여할 수 있고 보통 10~20명이 참석함\n- 폐업이나 좌석 부족 등으로 식사가 어려우면 다른 식당으로 이동하며, 한 번 놓친 식당은 다시 방문 일정에 넣지 않음 \n- 원칙적으로 모든 등재 식당을 방문하되, 체인점은 한 곳만 방문하고 일부 지역에서는 대중교통 접근성이 떨어지는 식당을 건너뜀\n- 매년 7월 1일 새 전화번호부로 바꿔 이전에 멈춘 순\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-14T22:55:25+09:00",
+ "updatedAt": "2026-12-15T03:57:42+09:00",
  "counts": {
-  "items": 28,
-  "candidates": 28,
-  "aiGuess": 15
+  "items": 38,
+  "candidates": 38,
+  "aiGuess": 19
  },
  "status": "ok",
  "gaps": [
