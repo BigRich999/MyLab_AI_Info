@@ -20,6 +20,15 @@
    "rssOldest": "2026-12-15T11:06:25+09:00",
    "rssNewest": "2026-12-15T21:32:24+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-16T03:58:00+09:00",
+   "rssUpdated": "2026-12-16T02:35:50+09:00",
+   "entries": 10,
+   "added": 10,
+   "rssOldest": "2026-12-15T15:35:56+09:00",
+   "rssNewest": "2026-12-16T02:35:50+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -298,13 +307,133 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 39052,
+   "title": "Show GN: QALT – 24GB 노트북 GPU 한 대로 223GB DeepSeek-V4.1-Flash-1214를 돌리는 로컬 CUDA/Rust 추론 엔진",
+   "url": "https://news.hada.io/topic?id=39052",
+   "publishedAt": "2026-12-15T22:30:34+09:00",
+   "author": "kea9997",
+   "originalUrl": null,
+   "content": "안녕하세요. 개인 노트북 한 대로 200GB가 넘는 초대형 MoE 모델을 로컬 코딩 에이전트로 실사용하려고 직접 만든 독립 추론 엔진 QALT (MIT)를 공개합니다.\n- GitHub: https://github.com/kea9997/QALT (영문 메인 / 한글 README_KO.md 제공)\n 테스트 환경 (단일 노트북)\n- ROG Zephyrus G16 (Windows x64)\n- RTX 5090 Laptop 24 GB VRAM ( sm_120 ) · 64 GB DDR5 · Core Ultra 9 285H · Dual NVMe SSD \n DeepSeek-V4.1-Flash-1214 실측 ( IQ2_XXS-Engram-Q3_K , 222.88 GB · 64K 컨텍스트)\n 직접 학습한 전용 3-tap MTP 드래프트 헤드( eagle_1214.bin ,\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39053,
+   "title": "AI 에이전트를 위한 루프 엔지니어링의 9가지 원칙",
+   "url": "https://news.hada.io/topic?id=39053",
+   "publishedAt": "2026-12-15T23:44:14+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 루프 엔지니어링(Loop Engineering) 은 AI가 자율적으로 작업하고 결과를 평가해 수정하는 과정을 반복하도록 설계하는 것으로, 측정 가능한 목표와 허용 가능한 성능 저하 범위를 먼저 정해야 함\n- Pyn 공동 창업자는 PR 리뷰와 자동 병합 절차를 개선해 직접 리뷰하는 양을 줄이면서도 하루 PR 병합 건수를 100개에서 200개로 확대 \n- 각 루프에는 하나의 측정 가능한 목적과 명확한 책임 범위를 부여하고, 리뷰 대기열이 가득 차면 새로운 PR 생성을 중단해야 함\n- 배포 이후 실제 사용자 행동과 버그까지 추적하고, 에이전트의 지침과 도구를\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39054,
+   "title": "Alpöge–Anonymous–Claude의 Lean 증명 검증",
+   "url": "https://news.hada.io/topic?id=39054",
+   "publishedAt": "2026-12-15T23:47:13+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 15개 Lean 프로젝트를 독립적으로 검증한 결과, Lean 커널이 abc 부등식과 확장 리만 가설 등을 포함해 사전에 공개한 41개 명제 모두 의 증명을 승인함\n- 검증 대상은 Mathlib을 제외하고 100,327개 모듈, 14,577,554줄 의 Lean 코드로 구성됨\n- 각 프로젝트를 샌드박스에서 빌드해 정리를 공개 명제와 대조했으며, 모든 증명이 Lean의 표준 공리 3개 에만 의존함을 확인함\n- 여러 독립 증명 검사기로 재검증한 결과, 일부 검사기가 연산 횟수나 재귀 깊이 등의 한도에 도달했지만 증명을 거부한 사례는 없음 \n- 이번 검증으로 Lean이 공개된 명제의\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39055,
+   "title": "x2c - C와 Lisp 사이에서 슈퍼 베이비가 태어난다면?",
+   "url": "https://news.hada.io/topic?id=39055",
+   "publishedAt": "2026-12-15T23:50:13+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- x2c 는 C의 타입, 메모리 레이아웃, 헤더, 라이브러리, ABI, 개발 도구를 그대로 활용하면서 반복 코드를 줄이는 C의 상위 집합 으로, C 코드로 컴파일됨\n- 정적/동적 타입, 가변/불변 데이터, 컴파일 타임/런타임 실행, 관리형/비관리형 메모리를 선택할 수 있어 언어를 바꾸지 않고 프로그래밍 패러다임을 전환 할 수 있음\n- 8바이트짜리 동적 타입 Var , 불변 컬렉션, 패턴 매칭, 지연 이터레이터, 스코프 기반 메모리 관리 등을 지원함\n- 내장 Lisp 인터프리터 가 컴파일된 x2c 코드와 같은 데이터 모델을 공유하며, 매크로와 메타 함수로 컴파일\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39057,
+   "title": "NIST P-256 키를 겨냥한 세제곱근 공격",
+   "url": "https://news.hada.io/topic?id=39057",
+   "publishedAt": "2026-12-16T00:01:43+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI가 타원곡선 연산 2⁸⁶회 로 임의의 NIST P-256 키를 깨는 장비의 설계법을 찾아냈다는 소문이 퍼졌지만, 키당 연산 횟수가 같은 장비의 설계법은 이미 2012년 논문에 나옴\n- 2012년 설계는 장비 구축에 2¹⁷⁰회의 연산 이 필요하고, 저장 공간과 공격 소요 시간도 감당할 수 없는 수준이라 실제 공격에 쓸 수 없음\n- 키 하나당 연산 횟수 만으로는 공격의 실효성을 판단할 수 없음. 기존 공격 장비는 하드웨어가 더 적게 들고 구축 시간과 공격 지연 시간도 더 짧음\n- NSA의 모호한 정보 공개 로 추측에 따른 공포와 피로감이 뒤섞였으며, 실제\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39059,
+   "title": "고엽제 Agent Orange 노출, 베트남전 참전 군인의 골수형성이상증후군 발병 가능성 증가와 연관",
+   "url": "https://news.hada.io/topic?id=39059",
+   "publishedAt": "2026-12-16T00:38:12+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 베트남전 참전 군인 30만 명 이상을 대상으로 한 연구에서 Agent Orange 노출을 보고한 군인은 그렇지 않은 군인보다 골수형성이상증후군(MDS) 발병 오즈(odds)가 약 30% 높았음 \n- 미국 보훈부의 Million Veteran Program 데이터를 활용해 MDS 발병자 353명과 대조군 1,343명을 비교한 결과, 나이, 성별, 인종, 민족, 흡연 이력을 보정한 뒤에도 연관성이 유지됨\n- MDS 는 골수의 비정상적인 조혈세포가 건강한 혈액세포 생산을 방해하는 혈액암으로, 일부는 급성 골수성 백혈병으로 진행될 수 있음\n- 해병대 출신 참전 군인은 육군 출신보다 MD \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39060,
+   "title": "WebAssembly 활용 방식 다시 따져보기",
+   "url": "https://news.hada.io/topic?id=39060",
+   "publishedAt": "2026-12-16T00:41:12+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI가 WebAssembly 개발에 필요한 툴체인 설정과 외부 함수 인터페이스(FFI) 바인딩 작업 의 부담을 크게 줄이는 동시에, 빠르고 이식성 높은 샌드박스에 대한 수요를 키움\n- 브라우저 성능 최적화 외에도 이식성 이 큰 강점으로, Google은 Sheets 계산 엔진부터 내부 멀티플랫폼 프레임워크까지 WebAssembly를 적용함\n- 서버리스 콜드 스타트 를 1밀리초 미만으로 줄일 수 있어, 컨테이너를 미리 실행해 두는 대신 요청마다 새 모듈 인스턴스를 생성할 수 있음\n- Wasm 3.0과 WASI 0.3 출시로 가비지 컬렉션, 64비트 메모리, 예외 처리, 네이티브 비\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39061,
+   "title": "“NDA 시대는 끝났다” 압박에 한발 물러선 기술 기업들",
+   "url": "https://news.hada.io/topic?id=39061",
+   "publishedAt": "2026-12-16T00:44:12+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 미국 대형 기술 기업들이 주정부와 연방정부의 압박으로 데이터센터 개발 과정에서 정부 관계자와 맺던 비밀유지계약 (NDA)을 잇달아 폐지하고 있음\n- 데이터센터 개발에 대한 반발 여론이 커지면서 미국 여러 주가 공무원의 NDA 체결을 금지 하고 있음\n- Microsoft 는 지난 3월 업계에서 가장 먼저 정부 관계자와 맺은 기존 NDA를 모두 해지하고 향후에도 체결하지 않기로 함\n- 10월에는 Amazon과 Google 이 중간선거를 앞두고 정부와의 NDA 체결 중단을 약속했으며, 12월에는 Meta 도 동참함\n- 미국 최대 데이터센터 개발사인 AWS 는 과거 NDA를 사용\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39062,
+   "title": "보안 연구자, Apple이 응답하지 않자 iOS 제로데이 취약점 공개",
+   "url": "https://news.hada.io/topic?id=39062",
+   "publishedAt": "2026-12-16T01:31:24+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Hotd0g 은 iOS 15.0부터 27.3(RC)까지 영향을 미치는 샌드박스 탈출 취약점으로, 공개 시점까지 패치되지 않음\n- 단축어 앱의 실행과 동기화를 담당하는 siriactionsd 서비스에서 파일 북마크 접근 권한과 무결성 검증이 누락된 문제를 발견함\n- PhotosFileProvider 의 경로 순회 취약점 과 결합하면 iCloud 컨테이너를 넘어 다른 앱의 실제 데이터까지 읽고 쓸 수 있음\n- 앱 컨테이너, 미디어, 라이브러리 영역의 mobile 사용자 소유 파일에 접근할 수 있지만 Keychain, TCC, 실시간 건강 데이터 는 제외됨\n- 연구자는 Apple에 신고한 뒤 5개월간 진\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39063,
+   "title": "Ask HN: 점점 멍청해지는 걸 어떻게 막을 수 있을까요?",
+   "url": "https://news.hada.io/topic?id=39063",
+   "publishedAt": "2026-12-16T02:35:50+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 주니어 개발자로서 최근 AI 기술의 발전으로 생산성 이 크게 높아졌지만, 이 정도 성장은 당연히 기대되는 수준이기도 함\n- AI 로그 를 대충 훑고 넘어가고, 새로 접한 정보가 머리에 거의 남지 않음\n- AI 에이전트 의 단순한 중계자 역할에 그치지 않으려면 어떻게 해야 할지 고민임\n- 개발자로 계속 일하는 데 필요한 역량 을 제대로 익히고 키울 방법을 찾고 있음\n- 개발 역량을 넘어 전반적으로 더 똑똑해질 방법도 궁금함\n AI 활용과 개발자로서의 성장\n- 최근 AI 기술의 발전으로 생산성은 크게 높아졌지만 , AI 로그를 건성으로 읽고 넘어가며 새로\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-15T22:52:10+09:00",
+ "updatedAt": "2026-12-16T03:58:00+09:00",
  "counts": {
-  "items": 23,
-  "candidates": 23,
-  "aiGuess": 10
+  "items": 33,
+  "candidates": 33,
+  "aiGuess": 19
  },
  "status": "ok",
  "gaps": [
