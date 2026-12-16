@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-18",
+ "window": "2026-12-17 03:00 ~ 2026-12-18 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-17T05:59:55+09:00",
+   "rssUpdated": "2026-12-17T04:54:56+09:00",
+   "entries": 6,
+   "added": 6,
+   "rssOldest": "2026-12-16T18:27:57+09:00",
+   "rssNewest": "2026-12-17T04:54:56+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 39128,
+   "title": "Opensky - OpenAI Skydive의 오픈소스 대안",
+   "url": "https://news.hada.io/topic?id=39128",
+   "publishedAt": "2026-12-17T03:35:23+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- macOS, Windows, Linux에서 음성이나 텍스트로 데스크톱을 제어 하는 무료 AI 에이전트로, 여러 창을 오가며 앱 실행, 버튼 찾기, 클릭, 스크롤, 텍스트 입력이 가능함\n- ChatGPT, Gemini Live 등 클라우드 모델을 연결하거나 Ollama와 Whisper 를 조합해 화면 분석과 음성 제어를 완전히 오프라인으로 실행할 수 있음\n- 기본 명령은 계정이나 API 키 없이 로컬에서 처리하며, 활성 창에서 원하는 버튼을 찾으면 새 스크린샷을 모델에 보내지 않고도 위치를 표시할 수 있음\n- M3 Max에서 로컬 Whisper로 음성 스크롤을 실행한 자체 테스트 결과 2 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39129,
+   "title": "Allstate, AI 도구를 이용한 공격을 거의 끊임없이 받아",
+   "url": "https://news.hada.io/topic?id=39129",
+   "publishedAt": "2026-12-17T03:38:23+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Allstate는 지난 수 주간 시스템에 침입하거나 시스템을 마비시키도록 설계된 AI 도구 의 공격을 거의 끊임없이 받음\n- 사이버 방어를 강화하는 과정에서 고객 서비스 지원 시스템을 포함한 업무 시스템을 순차적으로 중단 해야 했음\n- 고객에게 미치는 영향을 최소화하기 위해 보험금 청구와 고객 서비스 업무에 비상 운영 계획 을 가동함\n- 서비스 중단과의 관련 여부를 불문하고 연체료를 취소하고 만료된 보험 계약을 복원 했으며, 공격으로 인한 추가 손실도 보상할 예정\n- 공격자가 고객의 민감 정보에 접근했는지 는 밝히지 않았으며, 접근 사실\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39130,
+   "title": "히브리어 위키백과의 팔레스타인인 지우기",
+   "url": "https://news.hada.io/topic?id=39130",
+   "publishedAt": "2026-12-17T04:45:55+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 히브리어 위키백과의 20여 년간 편집 기록 을 분석한 연구에서 팔레스타인인의 역사를 지우고 이스라엘의 국제법 위반을 축소하는 편집이 반복적으로 확인됨\n- ‘팔레스타인인’을 ‘아랍인’으로 바꾸고 , 이스라엘 마을의 역사를 다룬 문서 144개에서 과거 그 땅에 존재했던 팔레스타인 마을의 기록을 삭제함\n- 서안지구 정착촌 문서 175개 중 96%가 소속 국가를 이스라엘로 표기 하며, 정착촌이 불법이라는 국제법적 합의는 논쟁 중인 사안으로 취급함\n- Google AI 검색 실험에서 점령과 국제법에 관한 히브리어 질의에는 예외 없이 논쟁 중인 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39131,
+   "title": "유닉스 동적 링커를 C 라이브러리에서 분리하기",
+   "url": "https://news.hada.io/topic?id=39131",
+   "publishedAt": "2026-12-17T04:48:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 애플리케이션이 자체 로더를 사용하면서도 시스템의 C 라이브러리(libc)를 그대로 쓸 수 있도록 16개 공통 함수로 구성된 공개 인터페이스 를 설계함\n- 로더가 라이브러리 로딩, 심볼 해석, 스레드 로컬 저장소(TLS) 관리 를 맡고, libc가 나머지를 담당해 코드 중복과 내부 자료구조 공유를 줄임\n- glibc, musl, FreeBSD libc 를 기존 ABI 변경 없이 재구성했으며, 각 libc의 자체 테스트 결과는 FreeBSD에서 의도적으로 제거한 기능을 검사하는 한 건을 제외하면 기존과 동일함\n- Rust로 처음부터 개발한 로더 lode 로 재구성한 세 libc를 구동하\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39132,
+   "title": "AI는 효과적인 문제 해결에 관한 수십 년간의 연구 결과를 거스른다",
+   "url": "https://news.hada.io/topic?id=39132",
+   "publishedAt": "2026-12-17T04:51:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 50년 넘게 이어진 연구에 따르면 대부분의 문제에서 가장 어려운 단계는 풀어야 할 문제를 찾고 정의하는 일 이지만, 현재 AI 모델은 이미 명확히 정의된 문제를 풀도록 훈련됨\n- 미술과 분자생물학 연구에서는 주어진 문제를 곧바로 풀기보다 문제를 새롭게 구성하거나 가설 자체를 탐색 한 참가자들이 더 나은 결과를 얻음\n- 복잡한 과제에서는 문제 공간과 해법 공간이 함께 진화 하며, 처음 설정한 목표에만 맞춰 최적화하면 정작 필요한 해법이 탐색 범위에서 벗어날 수 있음\n- 의도를 미리 명시할 수 있는 작업에는 자동화 에이전트 가 유용하\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39133,
+   "title": "MacKenzie Scott, Feeding America에 10억 달러 기부",
+   "url": "https://news.hada.io/topic?id=39133",
+   "publishedAt": "2026-12-17T04:54:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- MacKenzie Scott이 미국의 기아 문제 해결을 위해 기부한 총 10억 7,500만 달러 는 Feeding America 설립 이래 최대 규모임\n- 네트워크 소속 푸드뱅크 중 자격 요건을 충족하는 곳에 용도 제한 없이 10억 달러 를 지원하고, 전국 조직에 별도로 7,500만 달러 를 기부함\n- 기부금은 지역 푸드뱅크가 주민을 지원하고 Feeding America가 장기적으로 기아 종식 활동 을 이어가는 데 쓰일 예정임\n- Feeding America는 250곳이 넘는 푸드뱅크 와 지역 협력 기관 6만 곳 을 통해 미국 전역에서 수천만 명을 지원하고 있음\n- 식량 지원 수요가 여전히 높은 가운\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-17T05:59:55+09:00",
+ "counts": {
+  "items": 6,
+  "candidates": 6,
+  "aiGuess": 4
+ },
+ "status": "ok"
+}
