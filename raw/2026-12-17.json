@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-17",
+ "window": "2026-12-16 03:00 ~ 2026-12-17 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-16T17:29:13+09:00",
+   "rssUpdated": "2026-12-16T16:29:31+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-12-16T08:20:34+09:00",
+   "rssNewest": "2026-12-16T14:32:41+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 39073,
+   "title": "ChatGPT, Chat과 Work를 통합하고 Codex와 사용량 한도 공유",
+   "url": "https://news.hada.io/topic?id=39073",
+   "publishedAt": "2026-12-16T08:20:34+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 2026년 12월 14일, Chat과 Work의 탭 구분을 없애 간단한 질문부터 복잡한 프로젝트까지 하나의 대화에서 처리할 수 있게 됨\n- ChatGPT와 Codex가 하나의 사용량 한도 를 공유하며, 한도를 모두 소진해도 Instant 텍스트 채팅은 무제한 으로 이용 가능함\n- 복잡한 작업에서는 ChatGPT가 Instant 에서 더 높은 추론 수준으로 자동 전환 할 수 있으며, 사용자가 직접 조절할 수도 있음\n- 추론 수준이 Medium 이상 이면 모든 모델에서 클라우드 파일 생성과 편집, 내장 브라우저를 이용한 웹 작업을 지원함\n- Plus, Pro, Business 사용자에게 모바일, 웹,\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39074,
+   "title": "CVS가 사용을 의무화한 처방전 앱, 이용자 건강 정보로 AI를 학습시키고 광고 판매",
+   "url": "https://news.hada.io/topic?id=39074",
+   "publishedAt": "2026-12-16T08:23:35+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Health100의 개인건강기록(PHR) 서비스는 이용자가 직접 입력하거나 연동한 의료 기록을 관리하며, CVS Pharmacy와 MinuteClinic의 의료 서비스에는 별도 개인정보 처리방침이 적용됨\n- 이용자와 소통하는 AI 서비스와 챗봇 은 외부 업체가 제공할 수 있으며, 이용자가 입력한 데이터를 학습에 사용할 수 있음\n- 이용자가 동의하면 민감한 건강 정보를 포함한 모든 범주의 개인정보 를 타깃 광고와 맞춤형 마케팅에 활용할 수 있으며, 동의 없이 개인정보를 판매하거나 광고 목적으로 공유하지 않음\n- 의료기관에서 가져온 기록도 PHR 서비스에 저\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39075,
+   "title": "Ask HN: Hacker News가 점점 느려지고 있나요?",
+   "url": "https://news.hada.io/topic?id=39075",
+   "publishedAt": "2026-12-16T08:35:04+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 최근 며칠간 Hacker News에서 페이지를 이동할 때 눈에 띄는 지연이 느껴짐\n- 빠른 페이지 전환 은 Hacker News에서 가장 좋아하는 점 중 하나로, 수년간 인터넷 연결 상태를 확인하는 데도 이용해 왔음\n- 원인이 내 네트워크나 사용자 프로필 에 있는지, Hacker News 자체에 있는지는 확실하지 않음\n- AI 시대에 정보 수집 도구와 스크레이퍼를 폭넓게 허용하는 Hacker News의 방침 을 우리가 악용하고 있는 건 아닌지 우려됨\n- 나만 느끼는 현상인지, 다른 이용자들도 속도 저하 를 체감했는지 궁금함\n 최근 체감한 속도 저하\n- 평소 Hacker News는 페\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39076,
+   "title": "Fibmalloc, 새롭게 등장한 가장 빠른 범용 메모리 할당기",
+   "url": "https://news.hada.io/topic?id=39076",
+   "publishedAt": "2026-12-16T08:38:05+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Fibmalloc 은 메모리 수요를 예측할 수 있는 게임 엔진, 서버, 연산 워커를 위한 저지연 메모리 할당기로, C++23 헤더만으로 사용할 수 있음\n- 4KiB 미만의 작은 객체는 워커별 크기 등급 캐시에서 재사용하고, 페이지 단위 할당에는 피보나치 버디 할당기 를 적용함\n- 워커 시작 시 예상 메모리 수요에 맞춰 페이지를 미리 확보하는 사전 프로비저닝 으로 실행 중 페이지 폴트 부담을 줄일 수 있음\n- 자체 벤치마크의 18개 조건 중 기본 설정의 Fibmalloc이 jemalloc보다 빠른 경우는 17개, mimalloc보다 빠른 경우는 16개였지만, TCMalloc이 Fib \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39077,
+   "title": "Oracle VirtualBox, 막을 내릴 조짐",
+   "url": "https://news.hada.io/topic?id=39077",
+   "publishedAt": "2026-12-16T09:05:23+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Oracle의 오픈소스 가상화 소프트웨어 VirtualBox 에서 핵심 개발자들이 잇따라 퇴사하고 개발 활동이 급감함\n- 9월 말 부터 커밋이 급격히 줄었으며, 이후에는 주로 한 명이 번들 라이브러리 업데이트 등 기본 유지보수 작업을 맡고 있음\n- VirtualBox 개발자 Klaus Espenlaub 은 Flathub 풀 리퀘스트에서 태그된 개발자 중 누구도 더 이상 공식 저장소를 업데이트할 수 없다고 밝힘\n- 2002년부터 24년간 VirtualBox를 이끌어 온 설계 책임자 Knut St. Osmundsen 도 10월에 Oracle을 떠남\n- Oracle의 공식 종료 발표는 아직 없으며 , 프로젝트를 완전\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39078,
+   "title": "MNT Research의 AI 정책",
+   "url": "https://news.hada.io/topic?id=39078",
+   "publishedAt": "2026-12-16T09:08:23+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- MNT Research는 오픈소스 소프트웨어와 하드웨어 기여물에 생성형 AI나 대규모 언어 모델 (LLM)이 만든 내용을 일부라도 넣지 말 것을 요청함\n- 무리하게 생산성을 높이기보다 커뮤니티와 함께 기술의 작동 원리를 이해하는 일 과 사람 간의 신뢰 를 더 중요하게 여김\n- 배포하는 소프트웨어에는 이미 LLM이 생성한 코드와 주석이 들어 있지만, MNT 저장소 에서는 LLM으로 생성한 것으로 의심되는 코드를 거부함\n- MNT 웹사이트와 MNT Community에서는 글이나 이미지로 소통할 때 생성형 AI 사용을 금지 하며, 위반 게시물은 삭제하고 반복 위반자는\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39079,
+   "title": "Clipy - 버그를 화면 녹화로 보여주면 AI 코딩 에이전트가 이해하는 도구",
+   "url": "https://news.hada.io/topic?id=39079",
+   "publishedAt": "2026-12-16T09:30:02+09:00",
+   "author": "xguru",
+   "originalUrl": "https://github.com/clipy-recorder/clipy-mcp",
+   "content": "- 화면을 녹화하면서 문제를 말로 설명하면 AI 에이전트가 분석할 수 있는 형태로 자동 변환 하는 오픈소스 화면 녹화 도구\n- 음성을 텍스트로 변환하고 마우스 클릭, 화면 강조, 그림 등을 바탕으로 주요 장면과 스크린샷 추출\n- 녹화 링크나 파일을 Claude Code, Codex, Cursor 등에 전달해 버그 분석이나 UI 수정 요청 가능\n- 음성 전사와 주요 장면 추출을 로컬에서 처리하며 Apple 음성 인식, Parakeet, Whisper 활용\n- 회원가입 없이 시청할 수 있는 공유 링크와 대화 내용, 요약, 주요 장면 제공\n- MCP 서버 를 통해 다양한 AI 클라이언트와 연동\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39081,
+   "title": "ACE Music V1 Flash - 노트북에서 최대 10분짜리 노래를 생성하는 AI 모델",
+   "url": "https://news.hada.io/topic?id=39081",
+   "publishedAt": "2026-12-16T09:40:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 개인용 컴퓨터에서 실행할 수 있도록 최적화한 음악 생성 모델로, 텍스트 설명과 가사만으로 완성된 노래를 제작 \n- 한국어를 포함한 30개 언어의 보컬과 연주곡을 지원하며 최대 10분 길이의 48kHz 스테레오 음악 생성\n- 곡 전체가 완성될 때까지 기다릴 필요 없이 생성되는 음악을 실시간으로 청취 가능\n- 개발팀 측정 기준 첫 소리가 나오기까지 RTX 5090에서 4.4초, M5 Max에서 10.7초 소요\n- 멜로디와 코드를 텍스트 기반 악보 형식인 ABC 표기법으로 먼저 생성하고, 사용자가 수정한 악보에 맞춰 음악 제작 가능\n- 기존 곡을 입력해 커버곡을 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39082,
+   "title": "메이커의 시간표, 에이전트의 시간표 - AI로 코딩은 빨라졌는데 왜 더 바빠졌을까?",
+   "url": "https://news.hada.io/topic?id=39082",
+   "publishedAt": "2026-12-16T09:41:01+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 폴 그레이엄이 구분했던 메이커와 관리자의 시간표에 이어, 어느 AI 에이전트가 먼저 사람의 개입을 필요로 하느냐에 따라 하루가 잘게 쪼개지는 ‘에이전트의 시간표’ 가 등장함\n- 같은 코드베이스에서 엔지니어 수백 명의 PR 수천 개를 전년과 비교한 결과, 이미 7개 이상의 PR을 열어둔 상태에서 새로 생성한 PR의 비중이 1.5%에서 30%로 급증 함\n- 한 엔지니어가 최대 30개의 PR을 동시에 진행하기도 했으며, 개별 사례에서 PR이 가장 많은 시간을 보낸 단계는 작성자의 후속 작업을 기다리는 초안 상태 였음\n- 병합된 PR 수와 코드 줄 수는\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39083,
+   "title": "AI 시대의 보안 전략 - 취약점을 하나씩 고치는 것보다 유형 자체를 없애는 게 더 쉬워졌다",
+   "url": "https://news.hada.io/topic?id=39083",
+   "publishedAt": "2026-12-16T09:50:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 《Staff Engineer》의 저자이자 Imprint CTO인 Will Larson은 AI의 발전으로 개별 취약점을 모두 수정하는 것보다 특정 유형의 취약점 자체를 설계로 없애는 게 더 쉬워졌다 고 봄\n- AI로 공격 비용이 낮아지고 공격 대상도 확대되고 있지만, 방어자 역시 같은 기술을 활용할 수 있고 자사 시스템 전반의 코드와 인프라 구성에 접근할 수 있다는 이점이 있음\n- Imprint는 취약점 탐지부터 분류, 티켓 생성, 초기 수정안 작성까지 자동화하고, 매주 관련 문제들을 유형별로 묶어 숙련된 엔지니어가 근본적인 해결책을 설계 하도록 함\n- AI 코드 리\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39085,
+   "title": "CI 속도를 3배 높인 방법",
+   "url": "https://news.hada.io/topic?id=39085",
+   "publishedAt": "2026-12-16T10:00:04+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Glass 개발팀은 두 달 만에 전체 CI 빌드 시간을 6분에서 1분 50초로 단축 했으며, 프론트엔드만 변경하면 약 50초 만에 모든 검사 결과를 받음\n- 한 달치 실행 기록을 분석해 오래 걸리는 테스트 파일을 쪼개고, 테스트를 여러 머신에 분산하고, 독립적인 작업을 병렬화하는 것만으로 빌드 시간을 절반으로 단축 \n- JavaScript 검사 도구 4개를 Bun으로 통합 하고, 프로파일링을 통해 발견한 jsdom의 스타일 계산과 Python의 반복적인 앱 초기화 비용을 줄임\n- PR에서는 변경의 영향을 받는 테스트만 실행하되 병합 전에는 전체 테스트를 실행하며\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39088,
+   "title": "AI 에이전트 시대, 버티컬 AI의 진짜 해자는 무엇인가?",
+   "url": "https://news.hada.io/topic?id=39088",
+   "publishedAt": "2026-12-16T10:30:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI 에이전트가 제품 개발과 데이터 이전에 드는 시간을 크게 줄이면서, 기능 선점과 플랫폼 종속 처럼 한 번 구축해 두면 오래 유지되던 경쟁 우위가 약해지고 있음\n- Podium은 경쟁사 ServiceTitan에서 고객을 이전하는 데 걸리는 시간을 에이전트 도입으로 3~4개월에서 평균 1개월 로 단축했으며, 대형 고객 한 곳은 3일 만에 이전을 완료함\n- 업종 특화 AI(Vertical AI)에서 더욱 강력해진 해자는 제품을 사용할수록 축적되는 지식과 고객의 신뢰 임\n- AI가 수행한 업무와 실제 결과를 연결해 다음 판단을 개선하고, 여러 고객사에서 얻은 지식\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39090,
+   "title": "네이버 AI 에이전트 서비스, 버드 출시",
+   "url": "https://news.hada.io/topic?id=39090",
+   "publishedAt": "2026-12-16T10:34:28+09:00",
+   "author": "dhy0613",
+   "originalUrl": null,
+   "content": "네이버가 개발하여 오픈한 AI 에이전트, 버드 공개\n- 대기열에 등록해두거나 초대장을 통해 회원가입\n- 순차적으로 서비스 이용이 가능하도록 열림\n 이외 서비스 관련 URL\n- https://bird.naver.com/\n- https://help.naver.com/service/30057/category/bookmark?lang=ko",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39091,
+   "title": "Gemini Decision 2 - 멀티모달 입력과 긴 문맥을 더 빠르고 정확하게 평가하는 의사결정 모델",
+   "url": "https://news.hada.io/topic?id=39091",
+   "publishedAt": "2026-12-16T10:38:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Google이 텍스트, 이미지, 오디오, 동영상, PDF를 직접 처리하는 의사결정 모델 Gemini Decision 2 를 출시하고 Google AI Studio와 Gemini for business에서 공개함\n- 생성형 모델처럼 텍스트를 순차적으로 생성하지 않고, 하나의 입력에 대해 수백 개의 질문을 한 번에 평가해 선택지별 확률 점수 를 반환함\n- Artificial Analysis Decision Index 에서 이전 모델보다 13점 오른 79점으로 공동 1위를 기록했으며, API 전체 지연 시간은 120~170ms 로 단축됨\n- 최대 256K 토큰 분량의 문서 검토, 이미지와 동영상 판별, 에이전트의 도구 선택, 검색\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39092,
+   "title": "미국 의회에 보내는 공개서한과 공개 청원: 오픈소스와 오픈웨이트 AI 보호 촉구",
+   "url": "https://news.hada.io/topic?id=39092",
+   "publishedAt": "2026-12-16T10:41:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 연구자, 엔지니어, 기업가, 교육자 등이 미국 의회에 오픈소스와 오픈웨이트 AI 보호 를 촉구하고 현재 발의된 TRACE Act에 반대함\n- 초당적으로 발의된 TRACE Act (H.R. 11301)는 온라인 플랫폼이 지정된 외국산 AI 모델과 그 파생 모델의 업로드 및 다운로드 기록에 이용자 신원을 연결해 보관하도록 요구함\n- 소스 코드와 익명 표현을 보호한 판례에 비춰 신원 등록 의무가 미국 수정헌법 제1조 에 위배될 소지가 있으나, AI 모델 가중치의 헌법적 지위는 아직 확정되지 않음\n- 개방형 AI는 독립적인 연구, 저렴한 비용으로 첨단 기술 이용, 개\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39093,
+   "title": "Show GN: 러스트로 크로미움을 변환하는 프로젝트",
+   "url": "https://news.hada.io/topic?id=39093",
+   "publishedAt": "2026-12-16T11:02:18+09:00",
+   "author": "hunic1",
+   "originalUrl": null,
+   "content": "기존 브라우저들의 과도한 메모리 점유율과 불필요한 백그라운드 AI/추적 기능을 덜어내기 위해 만든 크로미움 포크를 공개합니다.\n 주요 변경점:\n • 메모리 & 리소스 다이어트: V8 semi-space 축소(32MB → 16MB), bfcache 페이지 제한(6 → 2), Warm spare renderer 및 온디바이스 AI 모델 비활성화\n • Chromium 내장 Rust 기능 활성화: RustyJpegFeature, HttpChunkedDecoderInRust, RustBrotliInNet, PdfEnableFontations 등 메모리 안전한 Rust 구현체 기본 활성화\n • Blink DOM 최적화: textContent 및 compareDocumentPosition\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39094,
+   "title": "RTINGS, TV 펌웨어에서 자사 이름을 명시하고 테스트 때만 성능을 높이는 코드 발견 [영상]",
+   "url": "https://news.hada.io/topic?id=39094",
+   "publishedAt": "2026-12-16T11:32:46+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- RTINGS가 LG, Samsung, TCL, Hisense 의 TV 펌웨어에서 자사 테스트를 참조하는 코드를 발견했으며, 실제 영상에서도 성능이 개선되는지는 제조사마다 달랐음\n- LG G6 는 RTINGS의 저더(judder) 테스트 패턴을 인식해 프레임 표시 간격을 고르게 조정했지만, 검은 배경을 아주 어두운 회색으로만 바꿔도 개선 효과가 사라짐\n- 반면 Samsung 은 실제 25fps 영상에서도 같은 저더 문제를 해결해, 테스트에 맞춘 펌웨어 수정이 실질적인 제품 개선으로 이어짐\n- HDR 밝기와 화이트 밸런스 측정에서도 테스트 창의 크기를 업계 표준인 화면 면적의 10% \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39095,
+   "title": "브라질 Nubank, AI 에이전트용 MCP 서버 제공 예정",
+   "url": "https://news.hada.io/topic?id=39095",
+   "publishedAt": "2026-12-16T12:32:52+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Nubank 계좌를 AI에 연결하면 대화로 계좌와 카드 정보를 조회 하고 온라인 쇼핑몰에서 Pix 결제를 요청 할 수 있게 됨\n- 개방형 표준 MCP 를 지원하는 ChatGPT, Claude, Grok Bot 등과 연결할 수 있으며, 요금제와 플랫폼 등에 따라 이용 가능 여부가 달라짐\n- AI는 결제 요청만 준비하며, 사용자가 설정한 건별/일일 한도 이내라도 모든 결제를 Nubank 앱에서 직접 승인 해야 함\n- 초기에는 온라인 쇼핑몰의 Pix 결제 만 지원하며, 개인 간 송금, 카드 결제, 대출 신청은 불가능함\n- 브라질 내 Nubank 개인 고객 을 대상으로 출시 예정이며, AI 연결은\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39096,
+   "title": "AI 없이는 일할 수 없게 되기 전까지 AI는 저렴했다",
+   "url": "https://news.hada.io/topic?id=39096",
+   "publishedAt": "2026-12-16T13:36:16+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI 서비스가 여러 기능의 사용 한도를 통합하고 연산량에 따라 사용량을 차감 하면서, 월 구독료가 그대로여도 같은 업무를 처리하는 비용은 달라질 수 있음\n- OpenAI의 컴퓨터 조작 에이전트 Skydive 는 기본 제공량을 소진한 뒤 최고 속도로 사용하면 미국 App Store 크레딧 가격 기준 분당 18~20달러 가 들 수 있음\n- Anthropic의 무작위 대조 실험에서 Claude Max를 두 달간 무료로 이용한 연구자의 31%가 이후 유료 구독 했으며, 대조군의 구독률은 14%였음\n- ChatGPT, Claude, Gemini, Grok 모두 고급 기능에 쓸 수 있는 주간 토큰 총량을 고\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39100,
+   "title": "Show HN: AMDA - ROCm 없이 AMD GPU에서 CUDA 바이너리를 실행하는 10MB 순수 Rust 런타임",
+   "url": "https://news.hada.io/topic?id=39100",
+   "publishedAt": "2026-12-16T14:32:41+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AMDA는 Linux의 /dev/kfd 에 직접 접근 해 기존 10~25GB 규모의 ROCm 스택을 대체하며, Rust 표준 라이브러리만으로 구현한 코어 런타임의 크기는 10.04MiB 임\n- CUDA 12/13.5, cuBLAS, cuBLASLt, NCCL, NVML 호환 라이브러리를 통해 기존 CUDA 바이너리를 수정하지 않고 AMD의 CDNA 및 RDNA2~4 GPU에서 실행할 수 있음\n- 자체 llama.cpp 벤치마크에서 동일한 MI300X GPU로 Qwen2.5 모델을 실행한 결과, 기본 ROCm 대비 1.12~1.28배 의 처리 성능을 기록함\n- MI325X의 행렬 곱셈 벤치마크에서는 BF16 834.1TFLOP/s, FP8 1,488.5TFLOP/s로 ROCm의 hi \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  }
+ ],
+ "gaps": [
+  {
+   "between": [
+    "2026-12-16T02:35:50+09:00",
+    "2026-12-16T08:20:34+09:00"
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-16T17:29:13+09:00",
+ "counts": {
+  "items": 20,
+  "candidates": 20,
+  "aiGuess": 16
+ },
+ "status": "ok"
+}
