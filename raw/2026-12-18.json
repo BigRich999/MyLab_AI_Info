@@ -29,6 +29,15 @@
    "rssOldest": "2026-12-17T05:54:03+09:00",
    "rssNewest": "2026-12-17T18:32:04+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-18T03:57:39+09:00",
+   "rssUpdated": "2026-12-18T02:38:55+09:00",
+   "entries": 17,
+   "added": 17,
+   "rssOldest": "2026-12-17T17:03:37+09:00",
+   "rssNewest": "2026-12-18T02:38:55+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -379,13 +388,217 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 39169,
+   "title": "인터넷 친구들 - xkcd가 그린 온라인 우정과 신뢰의 변화",
+   "url": "https://news.hada.io/topic?id=39169",
+   "publishedAt": "2026-12-17T22:39:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 전화선 모뎀부터 생성형 AI까지 인터넷의 역사를 따라가는 xkcd 장편 만화로, 인터넷의 가치는 정보의 양보다 화면 너머의 사람과 관계를 맺는 데 있었음을 보여줌\n- 낯선 사람과 공통 관심사를 나누며 친구가 되던 작은 커뮤니티들이 대형 플랫폼 에 흡수되고, 사람들은 저마다 다른 개인화 피드 를 보게 됨\n- 생성형 AI 가 글과 계정을 대량으로 만들어내면서 상대가 실제 사람인지, 글에 담긴 생각이 정말 발신자의 것인지 확신하기 어려워짐\n- AI는 과거 활동 기록을 바탕으로 취향과 관심사를 정확히 파악하지만, 친구와 함께 쌓은 추억과 관 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39170,
+   "title": "구형 CPU도 빠르다. 암호 연산 비용이 크다고 단정하지 말자",
+   "url": "https://news.hada.io/topic?id=39170",
+   "publishedAt": "2026-12-17T22:42:57+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 2017년 출시된 Intel Xeon Gold 6134 두 개를 탑재한 워크스테이션에서 AES-256-GCM 처리량이 단일 코어 3.7GB/s, 전체 32개 스레드에서 56.3GB/s 에 달함\n- 암호 강도가 높아져도 연산이 반드시 느려지지는 않으며, 이 환경에서는 P-521 의 ECDH 공유 비밀 도출 속도가 P-384보다 13.8% 빨랐음\n- 양자내성 암호인 ML-KEM-1024 의 키 생성, 캡슐화, 역캡슐화에 든 CPU 시간은 합계 212µs로, P-384의 ECDH 연산 한 번보다 짧았음\n- ML-KEM의 비용은 CPU 연산보다 데이터 전송량 에서 더 두드러지며, X25519 공개키는 32바이트지만 ML-KEM-768 공개키\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39171,
+   "title": "Windscribe, 캐나다를 떠난다",
+   "url": "https://news.hada.io/topic?id=39171",
+   "publishedAt": "2026-12-17T22:44:25+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- VPN 제공업체 Windscribe가 캐나다의 합법적 접근법(C-22) 제정에 따라 기존 무로그 정책 을 유지하기 위해 본사를 해외로 이전하기로 결정함\n- C-22는 정부가 사업자에게 사용자 메타데이터를 최대 6개월간 보관 하도록 강제하면서 그 사실을 공개하지 못하게 할 수 있는 권한을 부여함\n- 관련 조항은 아직 시행되지 않았으며, 시행 후에도 Windscribe가 정부 명령 을 받거나 새 규정의 적용 대상이 되어야 메타데이터 수집 의무가 생김\n- Windscribe는 약 11년간 사용자 1억 1,500만 명 의 로그를 남기지 않아 2018년 이후 수사기관의 데이터 요청\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39172,
+   "title": "RSS 리더는 왜 읽고 싶은 글을 숙제로 만들까?",
+   "url": "https://news.hada.io/topic?id=39172",
+   "publishedAt": "2026-12-17T22:45:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 정말 읽고 싶은 글은 바로 읽고, ‘언젠가 읽어야지’ 하며 미룬 글만 RSS 리더에 쌓이다가 결국 ‘모두 읽음’ 을 누르게 됨\n- 읽지 않은 글 수 는 부담을 키우고, 모든 새 글을 최신순으로 나열하면 글을 자주 올리는 블로그가 첫 화면을 독차지함\n- Dynomight가 몇 달간 써 본 대안은 블로그마다 최근 글 몇 편만 묶어 보여주고 , 읽은 글도 색만 살짝 바꿔 원래 자리에 남겨 두는 방식\n- 그래도 공지가 잦은 블로그는 계속 맨 위로 올라와, 구독을 끊지 않고도 새 글을 가끔 모아 보거나 특정 유형의 글만 거를 수 있는 설정을 제안함\n- 설계의\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39173,
+   "title": "Linux v4.20부터 모든 커널에서 권한 상승 취약점 발견",
+   "url": "https://news.hada.io/topic?id=39173",
+   "publishedAt": "2026-12-17T22:47:25+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Linux TLS 모듈인 kTLS의 Dirty Wrap(CVE-2026-145930) 취약점으로 일반 사용자가 읽기 권한만 있는 파일의 페이지 캐시를 덮어써 root 권한을 획득 할 수 있음\n- kTLS가 데이터 전송 과정에서 메모리 버퍼 내 위치를 추적하는 커서를 검증하지 않아 파일의 페이지 캐시까지 쓰기 대상이 됨\n- 주요 Linux 배포판 6종 에서 기본 설정 그대로 권한 상승에 성공했으며, 취약한 코드를 백포트한 구버전 커널도 영향을 받음\n- 일부 Ubuntu와 SLES 환경에서는 컨테이너 간 수평 이동 이 가능하며, 호스트의 root 권한까지 획득할 수 있음\n- 지원 중인 모든\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39174,
+   "title": "Show HN: 여든 살에 AI로 ‘지혜 놀이터’를 만들었습니다",
+   "url": "https://news.hada.io/topic?id=39174",
+   "publishedAt": "2026-12-17T22:50:25+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- The Wisdom Table 은 역사 속 현자들을 한자리에 불러 삶의 큰 질문을 탐구할 수 있는 AI 기반 놀이터임\n- 슬픔, 사랑, 삶의 목적, 걱정, 용서, 나이 듦, 일, 기쁨 등 8가지 주제 중 하나를 골라 시작할 수 있음\n- 철학자, 종교 지도자, 과학자뿐 아니라 바텐더, 농부, 다섯 살 아이 등 일상 속 인물 도 대화 상대로 선택할 수 있음\n- 원하는 인물을 직접 조합하거나 스토아학파, 신비주의자, 과학자 등으로 구성된 6가지 추천 모임 을 이용할 수 있음\n- 누구나 무료로 이용 할 수 있으며 홈 화면에 추가하는 기능도 지원함\n 삶의 질문과 대화 상대 선\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39175,
+   "title": "PHP, 치명적 취약점을 수정하는 보안 업데이트 예고",
+   "url": "https://news.hada.io/topic?id=39175",
+   "publishedAt": "2026-12-17T22:53:25+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- PHP 보안팀이 2026년 12월 17일 목요일 14:00~14:30 UTC 에 보안 업데이트를 배포할 예정임\n- 이번 업데이트는 정규 4주 릴리스 주기 의 일부로, 현재 지원하는 모든 PHP 버전 에 영향을 미치는 보안 취약점을 수정함\n- 최고 심각도는 치명적(CRITICAL) 등급 이며, 해당 등급의 취약점은 기본값과 다른 설정이나 흔치 않은 실행 환경에서만 발생함\n- 취약점의 기술적 세부 사항과 수정 버전 번호 는 업데이트 배포와 함께 공개될 예정임\n- PHP 보안팀은 업데이트가 나오면 신속하게 업그레이드 할 수 있도록 미리 준비할 것을 강력히 권고함\n 보안 업데이\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39176,
+   "title": "Muse Ember 1.1 - 대량의 하위 작업을 병렬 처리하는 경량 멀티모달 모델",
+   "url": "https://news.hada.io/topic?id=39176",
+   "publishedAt": "2026-12-17T23:26:42+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- Meta가 코드 수정, 도구 호출, 문서 요약·정보 추출을 병렬로 처리하는 Muse Ember 1.1 을 공개함\n- Meta의 멀티모달 모델 중 가장 작고 비용 효율이 높은 모델로, 텍스트·이미지·오디오·동영상 을 직접 처리함\n- Muse Wonder나 Muse Spark가 계획을 세우고 작업을 나누면, 여러 Ember 에이전트가 동시에 코드를 다른 언어로 이식하거나 수천 장의 사진에 설명을 붙이고 분류할 수 있음\n- Meta가 공개한 13개 벤치마크 중 12개 에서 Claude Haiku 5.5와 GPT-6 Luna를 모두 앞섰으며, FrontierCode에서는 Haiku 5.5가 더 높은 점수를 기록함\n- 100만 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39177,
+   "title": "화웨이 가속기로 로컬 AI를 돌리는 법을 묻자 Claude Opus 5.5가 Opus 5로 전환",
+   "url": "https://news.hada.io/topic?id=39177",
+   "publishedAt": "2026-12-17T23:41:32+09:00",
+   "author": "neo",
+   "originalUrl": "https://news.ycombinator.com/item?id=50933107",
+   "content": "- 한 Hacker News 사용자가 화웨이 Atlas 300i 두 장 으로 로컬 AI 모델을 실행하는 방법을 묻자, Claude가 요청을 ‘Frontier AI’ 항목으로 분류하고 Opus 5.5에서 Opus 5로 전환했다고 전함\n- 사용자가 물은 내용은 리눅스용 드라이버, 필요한 하드웨어, 예상 실행 속도 였으며, 새 모델을 학습시키겠다는 내용은 없었음\n- 같은 질문을 그대로 입력한 다른 사용자들 사이에서도 모델이 전환됐다는 보고와 정상적으로 답변을 받았다는 보고 가 모두 나옴\n 어떤 질문에 안전장치가 작동했나\n- 원글 작성자 는 Atlas 300i 두 장으로 192GB의 비디오 메 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39178,
+   "title": "Alpöge와 Anthropic의 반과학적 행태를 규탄하라",
+   "url": "https://news.hada.io/topic?id=39178",
+   "publishedAt": "2026-12-17T23:44:32+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 수학계에 보낸 공개서한은 Levent Alpöge가 Claude로 주요 수학 난제를 풀었다고 발표하면서 사람이 이해하기 어려운 형태로 증명을 공개한 점 을 반과학적이라고 비판함\n- ABC 추측, Vojta 추측, ERH 등의 증명으로 공개한 1,450만 줄의 Lean 코드 에서 폴더, 파일, 정리 이름을 무작위 문자열로 바꿔 의도적으로 난독화했다고 비판함\n- 앞서 리만 가설의 증명이라고 공개한 1,700만 줄의 Lean 코드 에도 핵심 아이디어에 대한 설명이 없었으며, 다른 연구자들이 며칠 만에 약 7만 줄로 줄임\n- Anthropic과 OpenAI의 연구 우선권 경쟁 속에서 미공\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39179,
+   "title": "iOS의 ‘시스템 데이터’에서 뭐가 이렇게 많은 용량을 차지할까?",
+   "url": "https://news.hada.io/topic?id=39179",
+   "publishedAt": "2026-12-17T23:47:32+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Apple의 디스크 공간 진단 프로파일 을 설치하면 시스템 데이터에 포함된 파일까지 iPhone의 저장 공간 사용량을 파일별, 폴더별로 확인할 수 있음\n- iOS 18을 사용 중인 iPhone 14 Pro에서 약 4개월마다 시스템 데이터가 10GB에서 50GB로 증가 하는 현상이 반복됨\n- 파일 시스템 메타데이터를 분석한 결과, 삭제됐어야 할 Google Photos 캐시 사본 435개 가 약 34GB를 차지하고 있었음\n- Google Photos가 캐시 파일에 설정한 변경 불가 또는 추가 전용 플래그 때문에 커널이 파일 삭제를 거부한 것으로 보임\n- 캐시 삭제 버그는 iOS 18.4에서 처음 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39180,
+   "title": "PgBouncer 1.26.2, 비밀번호 'md5'로 로그인할 수 있는 취약점 등 CVE 10건 수정",
+   "url": "https://news.hada.io/topic?id=39180",
+   "publishedAt": "2026-12-17T23:50:32+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- PgBouncer 1.6.0부터 1.26.1까지 auth_query 가 비밀번호로 NULL 을 반환하면 문자열 md5 를 실제 비밀번호로 저장하고 인증을 허용 하는 취약점이 있었음\n- 비밀번호가 만료됐거나 설정되지 않은 계정이 영향을 받았으며, SCRAM-SHA-256 인증을 사용해도 취약했고 기존 비밀번호 만료 관련 보안 패치도 무력화됨\n- LDAP 인증 규칙을 잘못 적용 하거나 SCRAM 인증에서 빈 비밀번호로 로그인을 허용하는 별도의 인증 우회 취약점도 수정함\n- 트랜잭션 및 구문 단위 풀링 에서는 유효한 계정 하나만으로 다른 데이터베이스에서 다른 사용자의 권한으로 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39181,
+   "title": "캐나다 C-22 법안 통과는 한 세대에 걸쳐 대가를 치를 실수다",
+   "url": "https://news.hada.io/topic?id=39181",
+   "publishedAt": "2026-12-18T00:33:43+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 캐나다 하원이 상원이 추가한 주요 개인정보 보호 장치를 거부하고 합법적 접근법(Lawful Access Act) C-22 를 통과시켰으며, 하원안이 최종안이 될 가능성이 높음\n- 공공안전부 장관은 디지털 서비스 사업자에게 감시 기능 구축 을 요구하는 비밀 명령을 내리고 갱신할 수 있으며, 사업자는 명령 사실을 이용자에게 알릴 수 없음\n- 정부는 범죄 혐의 여부와 관계없이 사업자에게 모든 이용자의 위치와 통신 내역 등 메타데이터를 최대 6개월간 보관 하도록 강제할 수 있음\n- 사업자가 서비스 보안을 위협하는 명령에 이의를 제기하기는 쉬워졌으나\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39183,
+   "title": "Ask HN: Google이 저희 회사의 청구서 수신용 이메일 계정을 갑자기 비활성화했습니다",
+   "url": "https://news.hada.io/topic?id=39183",
+   "publishedAt": "2026-12-18T01:37:13+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 회사의 모든 구독 관련 메일과 청구서를 받던 이메일 계정 이 갑자기 비활성화돼 해결 방법을 찾고 있음\n- SMS 인증 이 무한 반복돼 로그인할 수 없고, 계정 비활성화에 대한 이의 신청도 불가능함\n- Google One에 전화로 문의하고 BBB에 민원 도 제기했지만, 계정 복구 도구를 사용하라는 똑같은 답변만 받음\n- OAuth 로 로그인하던 여러 서비스에 접근할 수 없어 고가의 구독을 해지하지 못한 채 계속 요금이 청구되고 있음\n- Google이 이런 사태를 막기 위해 어떤 조치를 취하고 있는지, 왜 Gemini 구독 계정 과 이런 문제가 연관되는지 궁금함\n 계정\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39184,
+   "title": "OpenCode, Electron에서 Rust 네이티브 앱으로 전환해 최대 100배 빨라지고 RAM 사용량은 최저 40MB",
+   "url": "https://news.hada.io/topic?id=39184",
+   "publishedAt": "2026-12-18T01:40:13+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- OpenCode v2.6.0은 데스크톱 앱과 내장 웹 UI를 Electron과 SolidJS에서 Rust 기반 Rune 으로 전환해 브라우저에서도 같은 앱을 사용할 수 있음\n- OpenCode 측 측정 결과 속도는 최대 100배 빨라졌으며, Windows 작업 관리자에 표시된 메모리 사용량은 CPU 측 최저 40MB, GPU 측 최저 90MB임\n- 앱 시작 시 Chromium을 실행하지 않으며 설치 파일은 최대 40% 작아졌지만, 내장 브라우저를 활성화하면 약 134~186MB의 브라우저 엔진을 별도로 다운로드함\n- GUI 플러그인 런타임이 Psychoscript 로 바뀌어 별도 빌드 없이 JavaScript로 개발할 수 있\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39185,
+   "title": "xkcd의 ‘Internet Friends’를 읽고 든 생각",
+   "url": "https://news.hada.io/topic?id=39185",
+   "publishedAt": "2026-12-18T02:35:55+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 대형 소셜 미디어가 일상인 시대에 자랐지만, 직접 경험하지 못한 옛 인터넷 이 지금보다 더 개방적이고 인간적으로 느껴져 그리워짐\n- 무언가를 보려면 또 계정을 만들고, 프로젝트 공지를 확인하려면 또 다른 Discord 서버 에 가입해야 하는 일에 지친 탓이 큰 듯함\n- 주제별 포럼과 IRC 채널 은 대체로 로그인 없이도 내용을 볼 수 있었고, 소셜 미디어 피드를 직접 가꾸는 것보다 관심사가 같은 사람을 찾기 쉬웠음\n- 검색엔진이 포럼 게시물 을 색인할 수 있어 포럼이 남아 있다면 10년이나 15년 뒤 같은 문제를 겪는 사람에게도 도움이 됨\n- 지\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39186,
+   "title": "Xorg-Server 26.1.0 - 5년 만의 메이저 릴리스, XQuartz에 X11 창 접근성 지원 추가",
+   "url": "https://news.hada.io/topic?id=39186",
+   "publishedAt": "2026-12-18T02:38:55+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- X.Org X 서버 26.1.0 이 출시됐으며, Xorg, Xephyr, Xnest, Xvfb, Xwin, XQuartz가 포함되고 Xwayland는 제외됨\n- macOS용 XQuartz 에서 접근성 클라이언트가 X11 창을 인식하고 조작하거나 위치와 크기를 변경할 수 있게 됨\n- Rootless 모드 의 프레임 그리기와 크기 조정 처리를 개선하고, 디스플레이 구성이 바뀌어도 창의 쌓임 순서를 유지하도록 수정함\n- 보안 정책 을 변경해 단순 서버 충돌, 서비스 거부(DoS) 버그, 규격을 준수하지 않는 하드웨어 관련 문제를 보안 문제로 분류하지 않음\n- Xorg 서버의 일부 버그 수정에 새 API가 필요해 li \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-17T21:52:39+09:00",
+ "updatedAt": "2026-12-18T03:57:39+09:00",
  "counts": {
-  "items": 29,
-  "candidates": 29,
-  "aiGuess": 22
+  "items": 46,
+  "candidates": 46,
+  "aiGuess": 30
  },
  "status": "ok"
 }
