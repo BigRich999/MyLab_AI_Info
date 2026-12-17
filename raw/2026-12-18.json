@@ -20,6 +20,15 @@
    "rssOldest": "2026-12-17T04:54:56+09:00",
    "rssNewest": "2026-12-17T13:48:34+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-17T21:52:39+09:00",
+   "rssUpdated": "2026-12-17T19:15:52+09:00",
+   "entries": 4,
+   "added": 4,
+   "rssOldest": "2026-12-17T05:54:03+09:00",
+   "rssNewest": "2026-12-17T18:32:04+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -322,13 +331,61 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 39157,
+   "title": "가장 쓰라린 교훈 (The Bitterest Lesson)",
+   "url": "https://news.hada.io/topic?id=39157",
+   "publishedAt": "2026-12-17T15:17:23+09:00",
+   "author": "geesecross",
+   "originalUrl": null,
+   "content": "- 리치 서튼의 ‘쓰라린 교훈’은 인간이 설계한 정교한 알고리즘보다 더 많은 연산량을 활용하는 범용적 접근법이 결국 승리한다는 것\n- 저자는 이를 확장하여 머신러닝의 중요도를 올바른 과제 선택 > 데이터 > 연산량 > 알고리즘 순으로 제시하며, 과제가 잘못 설정되면 아무리 성공적으로 학습하더라도 모델은 쓸모없을 수 있다고 주장\n- InstructGPT 개발 과정에서 GPT-3보다 100배 이상 작은 모델도 올바른 과제와 데이터, 단순한 알고리즘, 적은 연산량만으로 GPT-3의 지시 수행 성능을 압도했음\n- 올바른 과제를 선택하려면 머신러닝의 영\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39159,
+   "title": "Show GN: AI를 활용해 1인 개발로 만든 iOS 게임 '워딩'을 소개합니다. 지난 12월 15일 출시했습니다.",
+   "url": "https://news.hada.io/topic?id=39159",
+   "publishedAt": "2026-12-17T17:03:37+09:00",
+   "author": "endlessloop9910",
+   "originalUrl": null,
+   "content": "규칙은 한 줄입니다. 보드에 놓인 상대 단어를 향해 뜻이 가까운 단어를 입력해 쏘면, 그 단어를 내 것으로 뺏어옵니다.\n 예를 들어 상대의 '얼음' 옆에 '빙하'를 치면 얼음과 눈까지 한 번에 넘어오는 식이라,\n 9대5로 지고 있다가 마지막 한 수로 판이 뒤집히기도 합니다.\n 꼬맨틀처럼 임베딩으로 의미 유사도를 재는 방식을 1대1 대전으로 만들면 어떨까 해서 시작했습니다.\n 만들면서 제일 오래 걸린 건 판정의 납득 가능성이었습니다. 임베딩 계산으로는 가까운데 사람 직관으로는 먼 단어가 있고,\n '눈'처럼 뜻이 여러 개인 단어는 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39160,
+   "title": "Show GN: A Tiny Cup - 로그인 없는 초대장으로 친구를 불러 드립 커피를 내려 주는 펠트 가상 카페",
+   "url": "https://news.hada.io/topic?id=39160",
+   "publishedAt": "2026-12-17T17:29:01+09:00",
+   "author": "andtomorrow",
+   "originalUrl": null,
+   "content": "A Tiny Cup은 펠트로 만든 가상 카페에서 드립 커피를 내리고 주고받는 웹 서비스입니다. https://atinycup.app 에 접속해 테이블을 열면 바리스타가 되고, 열린 테이블에 앉으면 손님이 됩니다. 로그인이나 설치는 필요 없습니다.\n 손님이 메뉴판에서 원두를 고르면, 바리스타가 필터를 놓고 원두를 담고 물을 부어 커피를 내립니다. 내린 커피는 잔에 나누어 손님에게 건넵니다. 테이블을 열고 공유하기 버튼으로 초대장을 보내면, 받는 사람은 설치나 가입 없이 바로 참여할 수 있습니다. 테이블 하나에는 바리스타 한 명과 손님 두 명까지 앉을 수 있고, 초대한 손님만 들어오는 비공개 테이블도 열 수 있습니다.\n 만든 이유\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39163,
+   "title": "Show GN: 갈비스 - 결제 버튼 앞에서 멈추는 AI 에이전트",
+   "url": "https://news.hada.io/topic?id=39163",
+   "publishedAt": "2026-12-17T18:32:04+09:00",
+   "author": "galla",
+   "originalUrl": null,
+   "content": "AI 에이전트 실사용 후기에서 제일 많이 보이는 불만이 「시키지 않은 걸 했다」였습니다.\n 그래서 갈비스는 「어디서 멈추나」부터 정하고 만들었습니다.\n [멈추는 선]\n- 결제·예매·전송처럼 되돌리기 어려운 건 무조건 묻고, 금액이 바뀌면 다시 묻습니다\n- 그 직전까지는 끝까지 갑니다. 최저가는 쿠폰·배송비 넣은 실결제가 비교 → 장바구니까지, 기차표·숙소는 결제 화면 직전까지\n [그런데 이것만으론 아무도 매일 안 열더라고요]\n 그래서 매일 열 이유를 붙였습니다.\n- 요즘 뜨는 거·이번 주말 뭐 하지를 먼저 물어다 줌\n- 친구를 맺으면 내\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-17T14:41:41+09:00",
+ "updatedAt": "2026-12-17T21:52:39+09:00",
  "counts": {
-  "items": 25,
-  "candidates": 25,
-  "aiGuess": 19
+  "items": 29,
+  "candidates": 29,
+  "aiGuess": 22
  },
  "status": "ok"
 }
