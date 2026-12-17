@@ -11,6 +11,15 @@
    "rssOldest": "2026-12-16T18:27:57+09:00",
    "rssNewest": "2026-12-17T04:54:56+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-17T14:41:41+09:00",
+   "rssUpdated": "2026-12-17T13:48:34+09:00",
+   "entries": 19,
+   "added": 19,
+   "rssOldest": "2026-12-17T04:54:56+09:00",
+   "rssNewest": "2026-12-17T13:48:34+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -85,13 +94,241 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 39134,
+   "title": "Anna's Archive의 끝",
+   "url": "https://news.hada.io/topic?id=39134",
+   "publishedAt": "2026-12-17T05:45:03+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anna's Archive 운영팀이 서버와 데이터에 접근할 수 없게 돼 서비스가 종료될 가능성이 큼\n- 자원봉사자와 소수 기업이 데이터 대부분을 백업 해 뒀으며, 운영팀은 장기 보존 방안을 모색할 예정임\n- 기부금 대부분에도 접근할 수 없어 기부금 환불은 불가능 하며, 남은 소액의 자금은 데이터 장기 보존에 투입할 계획임\n- 향후 공식 메시지의 진위를 확인할 수 있도록 Anna의 PGP 공개키 와 역대 공식 도메인 간의 인증 기록을 공개함\n- 소스 코드의 마지막 전체 Git 트리 를 공개했으며, 코드나 데이터를 호스팅하더라도 Anna's Archive라는 이름은\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39135,
+   "title": "DeepSeek V4.1 Flash 1214, Requesty 코딩 벤치마크에서 Sonnet 5.5 및 GPT-6 Astra와 공동 4위",
+   "url": "https://news.hada.io/topic?id=39135",
+   "publishedAt": "2026-12-17T05:48:03+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Requesty가 자사 Go 백엔드 작업 129건으로 36개 모델을 평가한 결과, DeepSeek V4.1 Flash 1214 는 113건(87.6%)을 해결해 Claude Sonnet 5.5, GPT-6 Astra와 동률을 기록함\n- 해결한 작업당 비용 은 0.13달러로, Sonnet 5.5의 0.59달러와 GPT-6 Astra의 2.40달러보다 낮고 상위 10개 모델 중 가장 저렴함\n- 이전 버전 1017보다 해결률이 약 15%p 올랐으며, 난도가 가장 높은 두 등급에서 해결한 작업이 19건에서 35건으로 증가함\n- 입력 토큰의 96.6%에 프롬프트 캐싱이 적용돼 전체 실행 비용은 14.86달러였으며, 캐싱 없이 같은 토큰을 사용했\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39136,
+   "title": "RTX 4090 두 장으로 AI를 돌리고 샤워할 물을 데우는 월 799달러짜리 온수기",
+   "url": "https://news.hada.io/topic?id=39136",
+   "publishedAt": "2026-12-17T05:51:03+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Superheat가 RTX 4090 두 장 이 AI 연산 중 내뿜는 열로 물을 데우는 가정용 온수기 I2C 시제품을 공개함\n- 자체 AI 모델을 로컬에서 실행하거나 Superheat 마켓플레이스에서 다른 사람에게 GPU를 빌려주고 수익을 얻을 수 있음\n- 50갤런(약 189L) 탱크의 물을 최대 60°C 까지 데울 수 있으며, 인터넷이 끊기거나 AI 일감이 없어도 보조 히터로 온수를 공급함\n- 월 임대료는 799달러 로, 회사가 추산한 GPU 임대 수익 월 최대 600달러를 모두 얻으면 실질 부담은 월 199달러로 줄어듦\n- 수익은 보장되지 않으며 매달 최대 수익을 올려도 연간 2,388달 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39137,
+   "title": "설레지 않는 가중치는 버리세요 - LLM을 미세 조정하는 삭제 튜닝",
+   "url": "https://news.hada.io/topic?id=39137",
+   "publishedAt": "2026-12-17T05:54:03+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 삭제 튜닝(Deletion Tuning) 은 LLM의 게이트 가중치 중 일부만 0으로 만들고 나머지는 그대로 두는 미세 조정 기법으로, 어떤 가중치를 지울지 를 학습함\n- Jack Lu 연구팀은 전체 가중치의 0.05% 미만 을 0으로 만들어 전체 미세 조정에 맞먹는 성능을 냈고, 강화학습 실험에서는 전체 미세 조정이나 LoRA보다 기존 능력을 더 잘 보존함\n- Ian Barber가 LFM3-1.7B에 단어 맞히기 게임 Wordle을 학습시킨 결과, 학습 데이터에 등장한 단어의 정답률은 삭제 튜닝 81% , 전체 미세 조정 69%, LoRA 68%였음\n- Wordle 실험에서는 권장 학습률을 쓰면 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39138,
+   "title": "절대반지의 유혹 - 직접 고쳐 쓸 수 없다면 자유 소프트웨어일까?",
+   "url": "https://news.hada.io/topic?id=39138",
+   "publishedAt": "2026-12-17T06:02:19+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Joey Hess는 코드가 명세대로 동작한다는 증명까지 갖춘 TLS 구현 이 오히려 자유 소프트웨어의 미래를 위협할 수 있다고 봄\n- 어셈블리 코드와 증명을 모두 기계가 만든다면, 사람이 직접 읽고 고치는 명세 가 사실상 소스 코드가 됨\n- 명세를 바꿀 때마다 새 코드와 증명을 만들 자원이 있는 극소수 에게 부탁해야 한다면, 누구나 수정할 수 있다는 자유가 무슨 의미가 있느냐는 질문\n- Hess는 지금 쓰는 TLS 라이브러리에 다른 프로젝트의 코드를 LLM으로 변형해 가져온 사실이 드러나자 대안을 찾고 있음\n- 그에게 가장 두려운 건 자신도 정확성 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39139,
+   "title": "Own Your Phone - 스마트폰 부트로더 잠금 해제와 운영체제 선택권을 요구하는 시민운동",
+   "url": "https://news.hada.io/topic?id=39139",
+   "publishedAt": "2026-12-17T06:36:38+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Own Your Phone 은 모든 소비자 기기에서 부트로더 잠금 해제와 소프트웨어 선택의 자유를 법으로 보장받기 위해 유럽시민발의(ECI) 를 준비 중임\n- 제조사 허가 없이도 제품 보증을 유지한 채 부트로더 잠금을 해제 하고 사용자 지정 키로 다시 잠글 수 있어야 한다고 요구함\n- 은행, 공공 서비스, 신원 확인 앱이 제조사 기본 운영체제 외의 환경을 배제하는 가운데, Google Play Integrity 처럼 대체 운영체제를 차단하는 폐쇄형 하드웨어 증명 방식의 금지를 추진함\n- 제조사가 업데이트를 중단한 뒤에도 대체 운영체제 를 설치하면 기기를 안전\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39140,
+   "title": "iOS에서 ‘허용 안 함’을 눌러도 앱의 카메라 접근을 막지 못했던 버그",
+   "url": "https://news.hada.io/topic?id=39140",
+   "publishedAt": "2026-12-17T06:39:39+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- CVE-2026-86990 취약점으로 카메라 접근 권한이 거부된 앱이 Apple의 측정(Measure) 앱 권한을 이용해 실시간 카메라 영상을 수신할 수 있었음\n- 카메라 데몬이 모든 앱의 카메라 소스를 하나의 목록에서 조회하면서 요청한 앱과 소유 앱이 일치하는지 확인하지 않았음 \n- 개념 증명(PoC) 앱은 특수 권한 없이 샌드박스에서 실행됐으며, 영상을 수신하는 동안에도 자체 카메라 권한은 거부 상태 로 유지됨\n- 테스트한 iPad에서는 실시간 영상이 계속 들어오는데도 녹색 카메라 사용 표시등 이 꺼졌고 제어 센터에도 카메라 사용 기록이 나타나지 않\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39141,
+   "title": "Redis, 침해 사고 확인…고객 데이터베이스 26개의 백업 데이터 8.4MB 탈취돼",
+   "url": "https://news.hada.io/topic?id=39141",
+   "publishedAt": "2026-12-17T07:44:04+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 공격자가 탈취한 GitHub 토큰 으로 Redis의 공개 및 내부 저장소에 악성 워크플로를 추가하고 빌드 및 테스트 시스템에서 무단으로 코드를 실행해 일부 인증 정보가 노출됨\n- 백업 데이터 유출은 서드파티 서비스를 통해 구매한 입문형 요금제 데이터베이스 26개 에 한정되며, Redis는 해당 데이터베이스 소유자 모두에게 직접 통지함\n- Redis는 탈취된 토큰을 폐기하고 개발 및 테스트 시스템을 격리했으며, 저장소 208개 에서 GitHub Actions를 비활성화함\n- 지금까지 검토한 배포 로그와 Docker Hub 활동 기록에서는 패키지나 컨테이너 이미지 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39142,
+   "title": "Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성 에이전트용 모델과 전이중 영상 대화 모델",
+   "url": "https://news.hada.io/topic?id=39142",
+   "publishedAt": "2026-12-17T07:47:04+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Google이 실시간 음성 및 영상 대화 모델로 70개 이상 언어를 지원하는 Gemini Live 1 과 주로 영어에 최적화한 Gemini Live Duplex 1 을 공개함\n- Gemini Live Duplex 1은 전이중(full-duplex) 방식 으로 말하는 동안에도 사용자 음성과 영상을 계속 처리해, 대화 흐름을 끊지 않고 맞장구를 치거나 중간에 끼어들 수 있음\n- Artificial Analysis Speech-to-Speech Index에서 Gemini Live Duplex 1은 종합 1위 , Gemini Live 1은 3위를 기록함\n- Gemini Live 1은 여러 단계에 걸쳐 도구를 호출하는 동안에도 자연스럽게 대화를 이어가며, 다국어 음\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39145,
+   "title": "Sculta - AI 에이전트를 위한 1.7MB짜리 3D 모델링 엔진",
+   "url": "https://news.hada.io/topic?id=39145",
+   "publishedAt": "2026-12-17T09:30:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- AI 에이전트가 3D 모델을 생성하고, 검증하고, 수정하는 과정 을 자동화할 수 있도록 처음부터 Rust로 구현한 오픈소스 엔진\n- 기존에는 Blender를 설치하고 Python API( bpy )로 수십 줄의 코드를 작성해야 했던 작업을 간결한 선언형 언어 Sculta-Pipe 로 처리 \n- box(4, 2, 0.4) | cut(cyl(0.5, 1)) | bevel(vertical, 0.12) 한 줄로 직사각형 판을 만들고, 중앙에 구멍을 뚫고, 수직 모서리를 깎을 수 있음\n- 도형을 수정할 때마다 달라지는 정점 번호 대신 vertical , top_rim , outer_rim 등 의미 기반 선택자를 사용\n- 매 작업 후 부피, 치수, 형\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39146,
+   "title": "Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩 에이전트",
+   "url": "https://news.hada.io/topic?id=39146",
+   "publishedAt": "2026-12-17T09:34:59+09:00",
+   "author": "ivere27",
+   "originalUrl": null,
+   "content": "안녕하세요. 평소 메인 코딩은 codex나 antigravity cli로 하는데, 리뷰나 웹 리서치할 때 사이드킥으로 사용 가능한 AI 코딩 에이전트입니다. 또는 메인 모델 토큰이 바닥났을 때, gemini 웹 브라우저 복붙할 필요 없이 TUI에\n 서 가능합니다. 물론 deepseek이나 strata(qwen) 같은 OpenAI-compatible API도 지원합니다.\n- rust로 만들어서 가볍고 빠릅니다.\n- 직접 AI와 사용할 TOOL을 설계하고, 테스트해 볼 수 있습니다.\n- multiple subagent(+브라우저 제어) 가능합니다.\n- 서로 다른 모델을 섞어서 오케스트레이션 가능합니다(서버 보안 검\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39147,
+   "title": "LlamaIndex OCRia Nano 1.5 - GPU 없이 CPU에서 실행하는 3,200만 파라미터 문서 인식 모델",
+   "url": "https://news.hada.io/topic?id=39147",
+   "publishedAt": "2026-12-17T09:40:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- GPU 없이 일반 CPU에서 PDF와 스캔 문서를 처리할 수 있도록 설계한 3,200만 파라미터 규모의 초경량 문서 파싱 모델 \n- 문자 영역 감지와 인식을 담당하는 OCR 모델에 표와 문서 레이아웃을 분석하는 LayoutNet을 결합\n- 한국어, 중국어, 일본어 인식을 위한 별도의 518만 파라미터 CJK 모델 포함\n- PDF에 이미 포함된 텍스트와 OCR 결과를 병합하고 각 요소의 위치 정보를 포함한 Markdown이나 JSON으로 변환\n- 개발팀 벤치마크에서 16 vCPU, 32GiB 메모리 환경으로 초당 26.4페이지 처리\n- ONNX 기반으로 Windows, macOS, Linux에서 실행하며 Web\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39148,
+   "title": "네가 Claude로 뽑아낸 그 빌어먹을 결과물은 보고 싶지 않다",
+   "url": "https://news.hada.io/topic?id=39148",
+   "publishedAt": "2026-12-17T09:41:03+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 사람들이 Claude로 써서 보내는 장문의 글 이 감당할 수 없을 만큼 쏟아지고 있음\n- 프롬프트 한두 문장 을 써서 보냈다고 전문가가 되거나 남에게 도움이 되는 건 아님\n- Claude가 쓴 글을 스스로 이해하지 못한다면 애초에 그 대화에 참여해선 안 됨\n- “여기서 우리가 실행에 옮길 만한 게 있나요?”라는 질문은 결국 상대방에게 몇 페이지 분량의 글을 검증해 달라 는 요구임\n- 남이 쓰는 Claude가 내게 일을 배정하는 꼴이라면 뭔가 거꾸로 가고 있음\n 프롬프트 한두 문장이 전문성을 만들어 주진 않음\n- Claude로 생성한 장문의 글 을 보내는 사람\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39149,
+   "title": "풀 리퀘스트를 없애고 장점만 남기기",
+   "url": "https://news.hada.io/topic?id=39149",
+   "publishedAt": "2026-12-17T09:50:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Zed가 개발한 AI 코딩 협업 도구 Delta 팀은 GitHub에 공개한 오픈소스 저장소를 제외하고 수개월째 풀 리퀘스트(PR) 없이 협업 중\n- 기존 PR 절차에서 가장 가치 있는 동료와 변경 사항을 논의하고, 자동 검사를 통과하면 병합하는 두 단계 만 남김\n- 에이전트와 작업하던 대화 스레드에서 동료를 @멘션하면 코드 리뷰가 시작되며, 리뷰어는 에이전트에게 구현 이유와 검토했던 대안을 직접 질문할 수 있음\n- 다른 팀원이 중단된 작업을 이어받을 때도 에이전트가 이전 논의를 바탕으로 진행 상황을 설명하고, 병합 충돌 해결과 CI 확인, 최종 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39150,
+   "title": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
+   "url": "https://news.hada.io/topic?id=39150",
+   "publishedAt": "2026-12-17T10:00:03+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 고객과 직접 일하며 문제 발견부터 제품 설계, 개발, 배포까지 책임지는 현장 배치 엔지니어(FDE) 의 채용 공고가 1년간 400% 증가해 전 세계 약 1,500개에 달함\n- Lenny's Podcast에서 기업가치 30억 달러 규모의 AI 스타트업 Serval 의 초기 FDE인 Jack Gaul이 직무의 성장 배경과 실제 업무 방식을 소개\n- AI 코딩 도구로 고객과 대화하는 도중에도 프로토타입을 만들 수 있게 되면서, 무엇을 만들고 무엇을 만들지 않을지 판단하는 능력 이 더욱 중요해짐\n- Serval은 창업 이후 전통적인 PM을 한 명도 채용하지 않고, 고객 전담 전략가와 현장\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39152,
+   "title": "Show GN: ArachneControl – 로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP 에이전트)",
+   "url": "https://news.hada.io/topic?id=39152",
+   "publishedAt": "2026-12-17T10:06:14+09:00",
+   "author": "kingtw",
+   "originalUrl": null,
+   "content": "이미 로그인해 둔 내 브라우저 가 수집을 대신 합니다. 무엇을 어떻게 모을지는 서버가 그때그때 내려 보냅니다.\n 북마크릿을 한 번 등록하면 다시 바꿀 일이 없고, 수집 로직을 고칠 때는 서버만 바꾸면 됩니다.\n 크롤러를 새로 짤 때마다 부딪히는 세 가지를 설계로 풉니다.\n- 로그인 벽 : 내 세션(쿠키) 그대로 접근합니다.\n- 타겟 부하·차단 : 서버가 타겟에 직접 요청하지 않고, 사람이 보는 페이지에서 읽기만 합니다.\n- 재배포 : 로직이 바뀌어도 클라이언트는 그대로 둡니다.\n 쓰는 법 세 가지\n- 보이는 목록 모으기 : 사이트 탭에 호스트와 셀렉\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39154,
+   "title": "Show GN: BrowserDo·Embiody 0.9 – AI 에이전트 전용 브라우저",
+   "url": "https://news.hada.io/topic?id=39154",
+   "publishedAt": "2026-12-17T12:44:44+09:00",
+   "author": "embiody",
+   "originalUrl": null,
+   "content": "BrowserDo·Embiody 0.9 프리뷰가 11월 15일 공개 베타를 시작했어요. 2주 동안 비공개 베타를 진행하며 작은 업데이트를 다섯 번 거쳤고, 이제 누구나 설치할 수 있어요.\n Embiody는 사람과 AI 에이전트가 함께 쓰는 브라우저예요. 에이전트가 연 탭은 백그라운드에서도 전속력으로 돌아가요. 그동안 여러분은 평소처럼 컴퓨터를 쓰면 되고, 로그인이나 결제가 필요해지면 에이전트가 탭을 넘겨줘요.\n BrowserDo는 에이전트와 Embiody 브라우저를 이어 주는 MCP 도구예요.\n 0.9 프리뷰의 주요 기능은 이 아홉 가지예요.\n- AI 탭 백그라운드 전\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39155,
+   "title": "Tell HN: 캐나다에서 사생활 보호를 무너뜨리는 법안 C-22가 막 통과됐고, 기업들이 떠나고 있습니다",
+   "url": "https://news.hada.io/topic?id=39155",
+   "publishedAt": "2026-12-17T13:01:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Canadian Civil Liberties Association에 따르면, 정부는 법원 허가 없이 모든 디지털 서비스 제공업체에 제품에 감시 도구를 내장하도록 명령할 수 있음\n- 기업은 모든 사람의 위치, 교류 상대, 사용 앱을 추적하고 해당 기록을 최대 6개월간 보관 하도록 강제받을 수 있으며, 이런 의무는 비밀리에 부과될 수 있음\n- 캐나다 VPN 업체 Windscribe 는 법안에 따르지 않고 캐나다에서 철수하겠다고 발표함\n- 캐나다 의회의 모든 야당 이 법안에 반대함\n- 법안 통과 당일, 캐나다 정부는 AI 기반 사이버 공격 으로 주요 기업과 인프라가 마비될 가능성에\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39156,
+   "title": "Show GN: 드리프트 도전장 - 링크 하나로 친구 고스트와 겨루는 원버튼 레이싱 게임",
+   "url": "https://news.hada.io/topic?id=39156",
+   "publishedAt": "2026-12-17T13:48:34+09:00",
+   "author": "ksyz7",
+   "originalUrl": null,
+   "content": "원버튼 드리프트 레이싱 게임을 직접 만들었습니다. 누르고 있으면 차가 돌고, 떼면 직진하는 게 조작 전부이고, 한 판에 10초 정도 걸립니다. 가입이나 설치 없이 PC·모바일 브라우저에서 바로 해보실 수 있습니다.\n 한 판 끝나고 '도전장 보내기'를 누르면 링크가 하나 만들어지고, 받은 사람은 같은 트랙에서 보낸 사람의 주행을 고스트로 보면서 겨룹니다. 받은 사람이 기록 깨고 다시 보내면 링크에 데이터가 계속 붙어서, 단톡방 안에서 10명까지 순위표가 만들어집니다. 서버나 계정 없이 링크 하나로만 돌아갑니다.\n 친구한테 기록 자랑을 링크로 하고 싶었는데 서버까지 붙이기는 귀찮아서 그냥 링크 안에 기록을 다 박아 넣었습니다. 정확히는 기록 시간 대신 '몇 번째 프레임에 눌렀다 뗐는지'만 들어가고, 링크를 연 사람이 그 입력으로 시뮬레이션을 다시 돌려서 시간을 계산하는 방식입니다. 그게 그대로 고스트가 되고요. 그래서 URL 숫자만 살짝 바꿔서 주작하는 건 안 됩니다. (물론 매크로 짜서 입력하는 것까진 못 막습니다..)\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-17T05:59:55+09:00",
+ "updatedAt": "2026-12-17T14:41:41+09:00",
  "counts": {
-  "items": 6,
-  "candidates": 6,
-  "aiGuess": 4
+  "items": 25,
+  "candidates": 25,
+  "aiGuess": 19
  },
  "status": "ok"
 }
