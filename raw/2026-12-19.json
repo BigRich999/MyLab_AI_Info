@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-19",
+ "window": "2026-12-18 03:00 ~ 2026-12-19 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-18T06:58:41+09:00",
+   "rssUpdated": "2026-12-18T05:32:36+09:00",
+   "entries": 5,
+   "added": 5,
+   "rssOldest": "2026-12-17T22:44:25+09:00",
+   "rssNewest": "2026-12-18T05:32:36+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 39187,
+   "title": "Mistral 5 Flash와 Nano 출시, Flash는 100만 토큰 컨텍스트 지원",
+   "url": "https://news.hada.io/topic?id=39187",
+   "publishedAt": "2026-12-18T03:36:33+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Mistral AI가 자사 API에 Mistral 5 Flash 와 Mistral 5 Nano 모델을 추가함\n- Flash는 100만 토큰 컨텍스트 윈도우 를 갖추고 도구 사용과 이미지 입력을 지원함\n- 활성 파라미터 수는 Flash가 240억 개 , Nano가 70억 개 로 알려짐\n- 두 모델 모두 MXFP4 양자화 를 사용함\n- Mistral AI는 공식 발표나 벤치마크 공개 없이 토렌트 링크 로도 두 모델을 배포함\n API 모델과 지원 기능\n- Mistral AI가 API에 추가한 두 모델의 식별자는 다음과 같음 \n- Mistral 5 Flash : mistral-5-0-flash \n- Mistral 5 Nano : mistral-5-0-nano \n- Flash는 100만 토큰 컨텍스트 윈도 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39188,
+   "title": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
+   "url": "https://news.hada.io/topic?id=39188",
+   "publishedAt": "2026-12-18T03:39:34+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39189,
+   "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
+   "url": "https://news.hada.io/topic?id=39189",
+   "publishedAt": "2026-12-18T04:38:25+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Google이 구체적인 위반 행위를 밝히지 않은 채 Canarics의 GCP 프로젝트 전체 를 정지하면서 Gemini뿐 아니라 데이터베이스, 로그인, 웹사이트, 비밀 키까지 접근이 차단됨\n- 주차장 차단기를 열어주는 AI 음성 에이전트 가 멈추면서 새벽 1시 57분부터 오전 8시 12분까지 운전자들의 전화에 응답하지 못함\n- 평소 실제 통화 일부를 처리하던 Azure 로 모든 전화를 전환하고, Firestore 에뮬레이터를 운영 환경에 투입해 정지 사실을 확인한 지 72분 만에 전화 서비스를 복구함\n- Firestore 시점 복구 기능도 프로젝트에 접근할 수 없으니 무용지\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39190,
+   "title": "Claude Conjectures - Claude와 과학자들이 함께 발굴한 생물학 연구 아이디어 수백 건을 담은 공개 카...",
+   "url": "https://news.hada.io/topic?id=39190",
+   "publishedAt": "2026-12-18T04:41:25+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anthropic이 두 달간 Claude 에이전트와 공개 유전체 데이터를 분석해 찾아낸 잠재적 발견 수만 건 중 유망한 수백 건을 선별해 공개함\n- 수천 개의 에이전트 가 자율적으로 역할을 나눠 탐색하고, 다른 에이전트들이 비판적 검토와 분석 재현, 문헌 조사를 거친 뒤 과학자들이 연구 아이디어를 다듬음\n- 염기를 한 번에 8개씩 읽는 유전 암호, 인간 뇌에서 활성화되지만 그동안 알려지지 않았던 유전자, 자연적으로 존재하는 유전자 편집 도구 등이 후보에 포함됨\n- 각 후보는 근거가 충분하지만 실험으로 확증되지 않은 추측 이며, Anthropic은\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39191,
+   "title": "Mistral 5 Nano와 Flash - 자체 인프라에서 실행할 수 있는 오픈 웨이트 AI 모델 프리뷰 공개",
+   "url": "https://news.hada.io/topic?id=39191",
+   "publishedAt": "2026-12-18T05:32:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Mistral이 NVIDIA, Nemotron Coalition과 공동 개발한 Mistral 5 Nano와 Flash 를 공개함. 기존 최상위 오픈 모델보다 적은 매개변수로 두 모델 모두 Artificial Analysis 지능 지수에서 오픈 웨이트 모델 상위 5위 에 진입함\n- Nano 는 전체 매개변수 950억 개 중 70억 개를 활성화하며, 평균적인 최상위 모델의 약 1/10 크기로 NVIDIA Hopper GPU 한 대 에서 실행 가능함\n- Flash 는 전체 매개변수 4,220억 개 중 240억 개를 활성화하며, Mistral의 비교에 따르면 크기가 더 큰 DeepSeek, GLM, Qwen의 최신 모델과 동등한 성능을 냄\n- Nano는 Arti \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-18T06:58:41+09:00",
+ "counts": {
+  "items": 5,
+  "candidates": 5,
+  "aiGuess": 4
+ },
+ "status": "ok"
+}
