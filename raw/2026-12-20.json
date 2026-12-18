@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-20",
+ "window": "2026-12-19 03:00 ~ 2026-12-20 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-19T06:53:13+09:00",
+   "rssUpdated": "2026-12-19T04:45:52+09:00",
+   "entries": 7,
+   "added": 7,
+   "rssOldest": "2026-12-19T01:01:09+09:00",
+   "rssNewest": "2026-12-19T04:45:52+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 39250,
+   "title": "Gemini Helium - 대량 작업을 빠르게 처리하는 Google의 AI 모델",
+   "url": "https://news.hada.io/topic?id=39250",
+   "publishedAt": "2026-12-19T03:41:43+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Google이 병렬 하위 에이전트 실행 과 복잡한 다단계 작업에 최적화한 Gemini Helium을 Gemini API, Gemini 앱 등에 순차 출시함\n- 기본 추론 설정에서 Gemini Hydrogen의 최고 지능 평가 점수와 동률을 기록하면서 출력 토큰을 40% 넘게 절감 함\n- Google 내부 실사용 코딩 테스트에서 Hydrogen 대비 medium 설정의 추정 비용은 20~30% 감소 했고, xhigh 에서는 코딩 턴 처리 속도가 최대 2배 빨라짐\n- 다단계 업무 자동화 성능을 측정하는 Zapier의 AutomationBench v1.5 에서 52.0%로 동급 모델 중 1위를 기록해 일부 대형 최첨단 모델도 앞섬\n- 10 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39251,
+   "title": "Anthropic의 Rattle - 실행 파일까지 정형 검증하는 Rust 스타일 프로그래밍 언어",
+   "url": "https://news.hada.io/topic?id=39251",
+   "publishedAt": "2026-12-19T03:44:43+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Rattle 은 Rust와 유사한 의존 타입 언어로, 메모리 안전성을 기본으로 제공하고 범용 프로그램의 기능적 정확성을 대상 프로세서에서 실행되는 바이너리 수준까지 검증할 수 있음\n- 함수의 사전조건과 사후조건을 AnTT 증명 보조기로 작성하고, 컴파일러 백엔드가 중간 표현(MIR)에서 x86 실행 파일로 변환하는 과정에서 프로그램의 의미가 보존됨을 증명함\n- Rust보다 10배 빠른 디버그 빌드 와 수정 후 100ms 미만의 증분 빌드를 목표로 하며, 자체 언어로 구현하고 검증한 O3 백엔드는 LLVM O3와 경쟁할 수 있는 성능을 갖춤\n- 검증된 컴파일\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39252,
+   "title": "Anna’s Archive 폐쇄의 아이러니",
+   "url": "https://news.hada.io/topic?id=39252",
+   "publishedAt": "2026-12-19T03:47:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anna’s Archive 운영진의 서버 접근이 차단되면서 사이트가 문을 닫음. 법 집행 조치로 추정되지만 누가 차단했는지는 밝혀지지 않음\n- 학술 논문을 누구나 무료로 볼 수 있게 하려던 Aaron Swartz 는 최대 징역 35년에 처할 위기에 놓였고, 재판이 시작되기 전 스스로 목숨을 끊음\n- Meta 는 Llama 학습을 위해 Anna’s Archive에서만 81TB가 넘는 자료를 내려받았으며, 법원은 해당 소송에서 원고 측 논거의 한계를 들어 공정 이용 을 인정함\n- Anthropic 은 LibGen 자료 이용과 관련해 15억 달러 에 합의했지만, 해당 데이터로 학습한 모델은 여\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39253,
+   "title": "전이중 비디오를 지원하는 GPT-Live-1.2",
+   "url": "https://news.hada.io/topic?id=39253",
+   "publishedAt": "2026-12-19T03:50:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- GPT-Live-1.2 는 사용자의 말을 듣고 응답하는 동시에 카메라 영상이나 공유 중인 휴대폰 화면을 실시간으로 처리할 수 있음\n- 화면과 주변 상황의 변화를 파악해 사용자가 요청하기 전에도 단계별 안내와 피드백 을 제공하며, 기기 문제 해결이나 실시간 번역 등에 활용할 수 있음\n- Plus, Pro, Business, Enterprise 사용자의 ChatGPT와 Codex 기본 음성 모델 로 제공되며, iOS와 Android용 ChatGPT에서 실시간 비디오와 화면 공유를 지원함\n- 개발자는 OpenAI API 로 사용자의 작업을 실시간으로 파악하는 시청각 에이전트를 구축하고, speech_e \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39254,
+   "title": "Anna's Archive 토렌트 스웜 상태 진단 및 분류",
+   "url": "https://news.hada.io/topic?id=39254",
+   "publishedAt": "2026-12-19T04:39:52+09:00",
+   "author": "neo",
+   "originalUrl": "https://project-elyx.github.io/ATor/",
+   "content": "- ATor 는 Anna's Archive의 토렌트별 스웜 상태와 조각(fragments) 수를 한눈에 확인할 수 있는 대시보드임\n- 목록에 나온 토렌트 300개 모두 상태가 dead 로 표시됨\n- 잡지 컬렉션( aa_magazines )은 111개 토렌트로 구성되며, 토렌트별 조각 수는 2~22개임\n- Academia.edu 컬렉션( academia_edu )은 189개 토렌트로 구성되며, 토렌트별 조각 수는 1~25개임\n- 각 .torrent 파일명에는 컬렉션 식별자 와 초 단위 UTC 타임스탬프가 포함됨\n 토렌트 스웜 상태\n- ATor 는 토렌트별 스웜 상태와 조각 수 , 수치 변동 내역을 컬렉션 이름, 파일명과 함께 표시함\n- 두 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39255,
+   "title": "Contabo가 털렸다. 피해가 얼마나 크냐고? Contabo도 그게 궁금하다",
+   "url": "https://news.hada.io/topic?id=39255",
+   "publishedAt": "2026-12-19T04:42:52+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 호스팅 업체 Contabo가 시스템 침입을 탐지한 지 33일 만에 한 고객에게 공격자가 고객의 서버 2대에 접근했을 가능성을 배제할 수 없다고 통보함\n- 포렌식 조사 완료 를 선언한 지 3주 뒤 공격자가 이용했을 수 있는 추가 접근 경로를 발견했다고 알렸지만, 공개 사고 페이지는 여전히 [Resolved] 상태임\n- 해당 고객의 Object Storage 접근 키 는 침입이 시작된 무렵부터 작동하지 않아 35일 연속 백업에 실패했으며, 침입과의 연관성은 확인되지 않음\n- 관리 화면에는 기존 버킷 6개 가 보이지 않는데도 고객 지원 챗봇 ContaBro는 증상이 다른\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39256,
+   "title": "Ask HN: HN에도 자체 /meet 페이지가 있어야 할까요?",
+   "url": "https://news.hada.io/topic?id=39256",
+   "publishedAt": "2026-12-19T04:45:52+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- meet.hn 이 다시 주목받으면서 제작자가 HN 자체에 /meet 페이지를 추가하는 방안을 다시 논의하길 원함\n- 2024년 9월에 dang 에게 문의했을 당시 장기적으로는 이 아이디어에 열려 있다는 답변을 받음\n- AI 붐 으로 아이디어가 그 어느 때보다 중요해졌고, 좋은 아이디어를 찾으려면 다른 사람과 교류하며 받는 자극이 핵심이라고 봄\n- 새롭고 흥미로운 사람들을 만나는 것도 그 과정의 일부이며, HN에 /meet 이 없다는 이유만으로 세상이 많은 기회를 놓치고 있다고 생각함\n- Zapier 공동 창업자들은 meet.hn과 비슷한 웹사이트를 통해 서로 만났다\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-19T06:53:13+09:00",
+ "counts": {
+  "items": 7,
+  "candidates": 7,
+  "aiGuess": 6
+ },
+ "status": "ok"
+}
