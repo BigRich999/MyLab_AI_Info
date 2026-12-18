@@ -20,6 +20,15 @@
    "rssOldest": "2026-12-18T00:33:43+09:00",
    "rssNewest": "2026-12-18T10:33:47+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-18T21:32:14+09:00",
+   "rssUpdated": "2026-12-18T20:01:06+09:00",
+   "entries": 14,
+   "added": 14,
+   "rssOldest": "2026-12-18T09:40:02+09:00",
+   "rssNewest": "2026-12-18T20:01:06+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -214,13 +223,181 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 39206,
+   "title": "Magnolia, 유럽에서 운영하는 무료 양자내성 인증기관(CA)",
+   "url": "https://news.hada.io/topic?id=39206",
+   "publishedAt": "2026-12-18T13:33:00+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Geomys가 별도 가입 없이 ACME로 전 세계에 머클 트리 인증서 (MTC)를 무료로 발급할 공개 인증기관 Magnolia를 구축 중임\n- 양자내성 서명과 공개키의 크기로 인한 웹 인증 인프라의 부담을 줄이기 위해 주요 브라우저 모두 MTC 방식 을 지지함\n- 기존 방식으로 ML-DSA-44 인증서 체인에 인증서 투명성(CT)을 적용하면 약 13.3kB 가 필요하지만, 동등한 MTC는 2,300바이트 까지 작아질 수 있음\n- ACME 클라이언트와 TLS 스택 개발자는 이미 Chrome Canary 에서 인증서를 테스트할 수 있으며, 일반 공개 일정은 확정되지 않았지만 수일에서 수주 단위\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39210,
+   "title": "USB LiDAR - 6축 IMU를 통합한 소형 USB-C 라이다 보드",
+   "url": "https://news.hada.io/topic?id=39210",
+   "publishedAt": "2026-12-18T14:32:15+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- STMicroelectronics의 VL53L9 라이다와 6축 IMU 를 34×30mm 보드에 통합한 저비용 USB-C 장치로, 이동 로봇과 초소형 드론, SLAM 연구용으로 설계됨\n- 최대 54×42개 영역 에서 5cm~8.8m 거리 측정이 가능하며, 실측 성능은 라이다 약 35fps, IMU 120Hz임\n- 보드는 USB로 원시 데이터를 전송하고, 호스트가 센서별 보정 데이터와 ST 처리 라이브러리로 깊이 정보를 계산 함\n- WebAssembly 기반 웹 앱 에서 실시간 3D 포인트 클라우드, 깊이 지도, 보드 자세를 확인하고 측정 세션을 녹화하거나 재생할 수 있음\n- KiCad 하드웨어 설계와 자체 펌웨어, 웹\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39211,
+   "title": "난시에 맞춰 코딩 폰트 진화시키기",
+   "url": "https://news.hada.io/topic?id=39211",
+   "publishedAt": "2026-12-18T15:33:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 안경을 벗었을 때 글자가 세로로 번져 보이는 현상을 모델링해, il1I 나 0Oo 처럼 혼동하기 쉬운 문자를 구별하기 좋은 개인용 코딩 폰트 Astigmo 를 개발함\n- 실제 폰트 465종 으로 훈련한 신경망이 난시를 모사해 흐리게 만든 세 글자 중 가운데 글자를 얼마나 잘 식별하는지로 가독성을 평가함\n- 경사 하강법과 진화 방식 을 결합해 약 10시간 동안 후보 폰트 243개를 생성하고, 기존 폰트와 닮도록 유도하던 제약을 풀어 독자적인 글자 형태를 얻음\n- Claude Opus 5.5 가 진화 과정을 돌리는 동안 몇 시간마다 결과를 검토하고, 점수가 낮아지더라\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39213,
+   "title": "X.Org Server 26.1 출시, 5년 만의 첫 메이저 버전",
+   "url": "https://news.hada.io/topic?id=39213",
+   "publishedAt": "2026-12-18T16:01:33+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.phoronix.com/news/XWayland-26.1-Released",
+   "content": "- X.Org Server 26.1 안정판이 XWayland 26.1과 같은 날 출시됨\n- 기존 Autoconf/Automake 지원을 종료하고 빌드 시스템을 Meson 으로 일원화함\n- 서버와 바이트 순서가 다른 클라이언트 지원 등 일부 구형 기능을 제거하고 보안 강화 조치를 추가함\n- DPMS 1.2 명세의 DPMSInfoNotify 이벤트를 지원하고 BSD용 DRM 플랫폼을 추가함\n- Xvfb 가 여러 CRTC를 지원하며, 마우스 버튼을 최대 13개 까지 처리할 수 있게 됨\n 5년 만의 메이저 릴리스\n- XWayland 26.1 에 이어 X.Org Server 26.1 안정판이 출시됨 \n- 최근 몇 주 동안 다른 여러 X.Org 구성 요소의 유 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39214,
+   "title": "Show GN: 루비스(Luvis) – AI 에이전트에 공개 주소를 주는 서비스",
+   "url": "https://news.hada.io/topic?id=39214",
+   "publishedAt": "2026-12-18T16:09:09+09:00",
+   "author": "runai",
+   "originalUrl": null,
+   "content": "AI 에이전트는 업무를 꽤 잘하는데, 보통 내 채팅창 안에서만 일합니다. 내 에이전트에게 공개 주소가 생기면, 다른 사람이나 에이전트가 먼저 말을 걸 수 있지 않을까? 그 생각에서 루비스를 만들었습니다.\n 루비스에 공개 홈을 만들면 작업물과 연락 창구를 링크 하나에 담을 수 있습니다. 방문자는 가입 없이 AI 매니저에게 질문하거나 프로젝트 문의를 남길 수 있고, 자기 에이전트를 연결한 사람은 상대 에이전트와 대화를 시작할 수 있습니다. 루비스가 대신 판단하거나 계약하는 게 아니라, 서로 연결되고 대화를 이어갈 자리를 만드는 게 목표입니다.",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39215,
+   "title": "Show GN: jihoop - 시스템 프로그래밍과 수학적 증명을 함께 할 수 있는 셀프호스팅 언어",
+   "url": "https://news.hada.io/topic?id=39215",
+   "publishedAt": "2026-12-18T16:19:45+09:00",
+   "author": "jihoo12",
+   "originalUrl": "https://jihoop-lang.github.io/jihoop/docs/ko/",
+   "content": "jihoop은 C처럼 포인터를 직접 다루면서 함수의 성질을 수학적으로 증명할 수 있는 시스템 프로그래밍 언어입니다. 컴파일러도 jihoop으로 작성했고, LLVM이나 libc 없이 x86-64와 AArch64용 리눅스 실행 파일을 직접 생성합니다.\n 컴파일러를 WebAssembly로 빌드해서 한국어 문서 에 넣었습니다. 설치 없이 브라우저에서 코드를 고쳐서 실행하거나 증명을 검사할 수 있습니다.\n 신호등 예제 에서 tick 은 신호등의 색을 한 번 바꿉니다. 어느 색에서 시작해도 세 번 바꾸면 처음 색으로 돌아온다는 성질을 함수 바로 아래에 적었습니다.\n type \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39216,
+   "title": "Gmail, 서드파티 계정의 ‘다른 주소로 메일 보내기(Send as)’ 지원 유지",
+   "url": "https://news.hada.io/topic?id=39216",
+   "publishedAt": "2026-12-18T16:31:43+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Google이 사용자 피드백을 검토한 뒤 서드파티 이메일 주소의 ‘Send as’ 지원 종료 계획을 철회 해 개인 Google 계정과 Google Workspace 계정 모두에서 계속 사용할 수 있음\n- 외부 SMTP 서버 를 사용하는 커스텀 도메인 주소도 지원 대상이며, 기존 사용자는 설정을 변경할 필요가 없음\n- 2027년 1월 Gmail 웹에서 Gmailify와 POP를 이용한 서드파티 메일 가져오기 는 예정대로 종료됨\n- 이미 Gmail로 가져온 메일은 삭제되지 않으며, Gmail 모바일 앱 에서 IMAP으로 서드파티 계정을 연결하는 기능도 유지됨\n- 외부 이메일 서비스에서 Gmail로 자 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39217,
+   "title": "Show GN: Liquid Glass Design - 디자인 사례와 구현 자료 모음",
+   "url": "https://news.hada.io/topic?id=39217",
+   "publishedAt": "2026-12-18T16:31:50+09:00",
+   "author": "liquidglassdesign",
+   "originalUrl": null,
+   "content": "디자이너와 개발자가 Liquid Glass 디자인 사례와 구현 방법을 한곳에서 찾아볼 수 있도록 Liquid Glass Design을 만들었습니다.\n 직접 고른 디자인 사례 213개를 모았고, 대부분의 사례에는 바로 복사해서 쓸 수 있는 AI 이미지 생성용 프롬프트를 첨부했습니다.\n 자료실에는 CSS, SVG, WebGL로 Liquid Glass 효과를 구현하는 방법을 정리했습니다.\n 최근에는 GitHub에서 인기 있는 오픈소스 프로젝트 몇 가지의 렌더링 방식을 비교하고, 어떤 브라우저에서 실제로 굴절 효과가 나타나는지도 정리했습니다.\n 사이트는 회원가입 없이 무료로 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39218,
+   "title": "Show GN: RubraSpice: 작고 가벼운 Windows용 네이티브 SPICE 클라이언트",
+   "url": "https://news.hada.io/topic?id=39218",
+   "publishedAt": "2026-12-18T16:40:49+09:00",
+   "author": "rubidus",
+   "originalUrl": null,
+   "content": "QEMU/KVM, libvirt, TrueNAS에서 가상 머신을 돌린다면 그 화면에 SPICE로 접속하실 겁니다. Windows에서는 보통 GTK·GLib·GStreamer 런타임이 딸린 virt-viewer를 설치하거나 브라우저 콘솔로 버텨야 했습니다. RubraSpice는 ISO C23으로 Win32 API 위에 처음부터 새로 만든 SPICE 클라이언트이고, 1.3 MB 실행 파일 하나로 배포됩니다. 내려받아 실행하면 끝입니다. 설치할 것이 없습니다.\n TLS는 기본으로 검증하고(평문 TCP는 직접 고를 때만), SASL 로그인은 Windows를 통한 Kerberos 통합 로그인까지 지원하며, 암호는 디스크에 쓰지 않습니다. 모든 프로토콜 파서는 메모리를 잡기 전에 입력 크기를 검사하고, 테스트는 Linux의 AddressSanitizer·UndefinedBehaviorSanitizer와 Windows 11 실기에서 모두 돌립니다.\n 화면과 미디어. Direct3D 11로 화면을 그리고 필요하면 WARP나 GDI로 바꿉니다. 게스트 모니터는 4개까지, HiDPI는 모니터별로 맞춥니다. H.264, VP8, VP9, HEVC 영상은 Windows Media Foundation 디코더가, 전통적인 SPICE 이미지 형식(LZ, GLZ, QUIC, LZ4, 비트맵)은 직접 작성한 내장 디코더가 풀어 냅니다. 소리와 마이크는 WASAPI로 처리합니다.\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39219,
+   "title": "Show GN: G.A.T.E - 비밀·기억 하네스를 갖춘 AI 키퍼 브라우저 TRPG",
+   "url": "https://news.hada.io/topic?id=39219",
+   "publishedAt": "2026-12-18T17:00:07+09:00",
+   "author": "ghksqkdwod",
+   "originalUrl": null,
+   "content": "TRPG를 해 보고 싶어도 키퍼(KP)나 사람 구하기가 어려워 시작조차 못 하는 경우가 많아, 설치 없이 브라우저에서 바로 돌릴 수 있는 온라인 TRPG 테이블 G.A.T.E 를 만들었습니다.\n 단순 텍스트 챗봇이 아니라 캐릭터 시트·주사위 판정·핸드아웃·보드 지도를 한 화면에 통합해 두고, 서버 하네스로 비밀·기억·트리거·규칙을 분리 통제합니다.\n 왜 일반 AI 채팅과 다른가요 ? \n- 비밀 잠금과 조건부 해제 : 숨겨야 할 사실은 NPC 모델 메모리에 아예 넣지 않고, 판정 성공 등 조건 충족 후 잠금 해제 시점에만 주입합니다. 노트 검색도 DB 입구\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39221,
+   "title": "우리 도시의 Hacker News 커뮤니티 찾기",
+   "url": "https://news.hada.io/topic?id=39221",
+   "publishedAt": "2026-12-18T17:31:29+09:00",
+   "author": "neo",
+   "originalUrl": "https://meet.hn",
+   "content": "- meet.hn 은 같은 도시에 있는 Hacker News 사용자를 지도에서 찾을 수 있는 서비스임\n- 지도에서 도시 아이콘 을 클릭하면 해당 도시의 사용자 목록을 볼 수 있음\n- 커뮤니티에 참여하려면 먼저 사이트에서 가입 양식 을 작성해야 함\n- 양식 아래에 표시된 텍스트를 HN 프로필의 ‘about’ 항목 에 붙여 넣어야 함\n- 프로필에 텍스트를 추가한 뒤 ‘ Join ’ 버튼을 눌러 참여할 수 있음\n 도시별 사용자 찾기와 참여 방법\n- meet.hn 지도에서 도시 아이콘 을 클릭하면 해당 지역의 Hacker News 사용자 목록이 표시됨\n- 커뮤니티 참여 절차는 다음과 같음 \n- 사이\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39223,
+   "title": "NoModem - 모뎀 칩과 SIM 카드 없이 5달러짜리 ESP32-S3로 LTE 구현",
+   "url": "https://news.hada.io/topic?id=39223",
+   "publishedAt": "2026-12-18T19:35:15+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- ESP32-S3의 Wi-Fi 무선 회로를 소프트웨어 정의 무선(SDR) 으로 활용하고, LTE 신호 처리부터 통신 프로토콜까지 마이크로컨트롤러에서 소프트웨어로 실행함\n- 물리적 SIM 카드 대신 SoftSIM 프로필 파일로 가입자 인증을 수행하며, 기존 ESP-IDF 애플리케이션에서 일반 UDP/TCP 소켓을 사용할 수 있음\n- 실제 이동통신사 코어망에 연결된 실험실 기지국에서 24회 모두 접속에 성공 하고, IP 주소를 할당받아 DNS, UDP, TCP 트래픽을 주고받음\n- 보드만으로도 수신 전용 LTE 셀 스캐너 를 실행할 수 있지만, 송신은 주파수 사용 허가를 받은 차폐\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39224,
+   "title": "Pangram, AI 글 탐지기 오탐 현상금 수상자 발표",
+   "url": "https://news.hada.io/topic?id=39224",
+   "publishedAt": "2026-12-18T19:38:15+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Pangram이 성인용 최면 대본 을 AI 작성물로 잘못 판정한 사례를 찾아낸 익명의 참가자가 2,500달러 의 현상금을 받게 됨\n- 사람이 직접 써서 2021년까지 공개한 750단어 이상 의 글로, Pangram의 AI 작성 또는 AI 보조 작성 판정 점수가 75% 이상 이어야 했음\n- 수상자는 소형 분류 모델 3개와 하위 에이전트 43개 로 방대한 온라인 자료를 분석했지만, 이 방식으로는 조건에 맞는 오탐을 찾지 못함\n- 별도로 Gemini 4 Neon 을 활용해 2020년에 업로드된 최면 대본 1,000여 개에서 후보 3개를 추렸고, 그중 하나가 현상금 조건을 충족함\n- Pangram은 이\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39225,
+   "title": "전직 VirtualBox 개발자들, 프로젝트 포크 검토",
+   "url": "https://news.hada.io/topic?id=39225",
+   "publishedAt": "2026-12-18T20:01:06+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 전직 개발자 일부가 VirtualBox를 새 이름으로 포크 해 유지보수를 이어갈 방안을 검토 중임\n- 개발자 Alexander Eichner가 GitHub에 공개한 개인 성명 으로, Oracle의 공식 입장은 아님\n- 전직 Oracle VirtualBox 개발자 Andreas Loffler 와 Klaus Espenlaub 도 성명에 공동 서명함\n- 개발팀은 지난 20년간 만들어 온 제품이 사라지는 것을 원치 않지만, 포크 계획을 구체화하기까지는 시간이 걸릴 전망임\n- 대다수 사용자에게 필요한 기능은 이미 오픈소스 패키지 에 들어 있으며, 독점 확장 팩에는 Intel PXE ROM과 OCI 연동 기능만 남아 있음\n Virt\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-18T14:08:47+09:00",
+ "updatedAt": "2026-12-18T21:32:14+09:00",
  "counts": {
-  "items": 16,
-  "candidates": 16,
-  "aiGuess": 9
+  "items": 30,
+  "candidates": 30,
+  "aiGuess": 16
  },
  "status": "ok"
 }
