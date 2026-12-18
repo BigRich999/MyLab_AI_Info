@@ -11,6 +11,15 @@
    "rssOldest": "2026-12-17T22:44:25+09:00",
    "rssNewest": "2026-12-18T05:32:36+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-18T14:08:47+09:00",
+   "rssUpdated": "2026-12-18T12:37:06+09:00",
+   "entries": 11,
+   "added": 11,
+   "rssOldest": "2026-12-18T00:33:43+09:00",
+   "rssNewest": "2026-12-18T10:33:47+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -73,13 +82,145 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 39192,
+   "title": "엡스타인 파일 속 파쇄 문서 복원하기",
+   "url": "https://news.hada.io/topic?id=39192",
+   "publishedAt": "2026-12-18T07:35:33+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- FBI가 제프리 엡스타인의 개인 섬에서 수거한 파쇄 문서의 스캔본 109쪽을 GPT-6.3 Astra 로 재조립해 전체 종이 조각의 89.7% 를 배치함\n- FBI는 앞서 Matchmaker 소프트웨어로 복원을 시도했으나, 전체 조각 중 배치한 비율은 24.7% 였음\n- Astra로 스캔본에서 개별 조각을 분리하고 앞뒷면의 짝을 찾은 뒤, 여러 에이전트 에 복원 작업을 분담함\n- 직원 명단에서 직함이 같은 두 조각의 배치 오류를 뒷면 대조 로 찾아내 앞뒷면 정렬 오차를 436픽셀에서 약 3픽셀 로 줄임\n- 복원 결과는 182개 패널 로 공개했으며, 피해자 보호를 위해 FBI가 이미 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39193,
+   "title": "Google 데스크톱 검색, 이제 결과 4페이지부터 로그인 요구",
+   "url": "https://news.hada.io/topic?id=39193",
+   "publishedAt": "2026-12-18T07:38:33+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Google이 12월 16일부터 데스크톱에서 검색 결과 4페이지 로 넘어갈 때 계정 로그인을 요구함\n- 로그인하지 않아도 검색어마다 상위 30개 결과 는 볼 수 있으며, 더 보려면 사람인지 확인하기 위해 로그인하라는 안내가 뜸\n- 로그아웃 상태로 검색 결과를 수집하는 SEO 순위 추적 도구 일부가 31~100위 데이터를 갱신하지 못함\n- AccuRanker와 Keyword.com은 제한 직후 31~100위 키워드에 마지막으로 확인한 순위 를 그대로 표시함\n- Semrush는 유료 요금제에서 상위 100개 순위 를 계속 추적했지만, 일부 검색 분석 서비스의 데이터 갱신은 일시 중단\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39194,
+   "title": "1Password 자동 완성 기능에서 이름, 이메일 주소, 카드 번호 일부 유출 가능",
+   "url": "https://news.hada.io/topic?id=39194",
+   "publishedAt": "2026-12-18T08:32:35+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 1Password 브라우저 확장 프로그램에서 사용자가 자동 완성 메뉴를 클릭하지 않아도 웹페이지가 저장된 개인정보를 알아낼 수 있는 취약점을 발견\n- 보관함의 잠금이 풀려 있으면 웹페이지가 추천 메뉴의 높이 변화 를 통해 이름과 이메일 주소, 카드 번호의 앞 4자리와 뒤 4자리를 추론할 수 있었음\n- 연구진이 테스트용 보관함에서 카드 3장의 번호 일부와 이메일 주소 하나를 알아내는 데 30초도 걸리지 않았음 \n- 1Password는 카드 번호와 이름이 노출되는 문제를 수정했지만, 연구진이 재검증한 8.12.50.20 에서도 기본 설정에서는 이메일 주\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39195,
+   "title": "Fish Audio, 맞장구와 끼어들기를 구분하는 실시간 음성 모델 Realtime1-Mini 공개",
+   "url": "https://news.hada.io/topic?id=39195",
+   "publishedAt": "2026-12-18T09:20:03+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Fish Audio가 통화 음성을 직접 듣고 답변하거나 외부 도구를 호출하는 Realtime1-Mini 의 핵심 모델 2종과 가중치를 공개\n- 상대가 “네, 네” 하고 맞장구를 치면 설명을 이어가고, 말을 끊고 질문하면 말을 멈추는 양방향 음성 대화 지원\n- 320ms 마다 상대의 말이 끝났는지 판단해 답변을 미리 준비하고, 상대가 말을 이어가면 준비한 답변을 폐기함\n- OpenAI Realtime API와 호환되며, 이용료는 세션 1시간당 1.20달러 로 초 단위 과금\n- 한국어를 포함한 10개 언어에서 발화 종료와 맞장구 감지 성능을 측정했으며, 전체 통화 성능은 영어로만\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39196,
+   "title": "Mister Download Manager - 오픈소스로 구현한 Internet Download Manager 대체재",
+   "url": "https://news.hada.io/topic?id=39196",
+   "publishedAt": "2026-12-18T09:30:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 오랫동안 사용돼 온 다운로드 가속기 Internet Download Manager(IDM) 의 사용 경험을 Rust로 처음부터 새롭게 구현\n- 기존 IDM에 익숙한 다운로드 목록, 카테고리, 진행 상황 창, 브라우저 연동 기능 제공\n- 네트워크 연결이 끊기거나 프로그램이 종료돼도 중단된 지점부터 다운로드 재개\n- 동영상의 화질을 선택 하거나 영상, 음원, 자막 을 개별적으로 저장\n- 다운로드 대기열과 예약 기능으로 야간에 컴퓨터를 깨워 다운로드하고 완료 후 자동 종료\n- Chrome, Edge, Firefox 등 브라우저 확장 프로그램과 87개 언어 지원\n- Windows, Linux, macOS(실\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39197,
+   "title": "Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델",
+   "url": "https://news.hada.io/topic?id=39197",
+   "publishedAt": "2026-12-18T09:40:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 과거의 매출, 서버 부하, 전력 소비량 등 시간에 따라 변하는 데이터를 기반으로 별도의 학습 없이 미래 수치를 예측 하는 시계열 파운데이션 모델\n- 이번 버전에서는 과거 데이터만으로는 알 수 없는 미래의 사건이나 예정된 변화를 자연어로 설명해 예측에 반영 가능 \n- 예를 들어 “다른 리전으로 우회했던 트래픽이 1월 31일 정오부터 3시간에 걸쳐 복귀할 예정”이라고 알려주고 서버 CPU 수요를 예측\n- LLM이 자연어 설명을 Chronos-3가 이해할 수 있는 조건으로 변환한 뒤 예측을 수행\n- 단일 시계열, 여러 변수 간의 관계를 고려하는 다변\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39198,
+   "title": "회사를 좋은 조건에 팔려면, 팔지 않아도 되는 회사를 만들어라",
+   "url": "https://news.hada.io/topic?id=39198",
+   "publishedAt": "2026-12-18T10:00:05+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Smart Bear를 매각하고 WP Engine에서 여러 회사를 인수한 제이슨 코언 은 인수 제안이 한 번도 오지 않아도 계속 운영하고 싶은 회사를 만들라고 조언함\n- 매출과 이익이 꾸준히 늘면 창업자가 마음에 들지 않는 인수 제안을 거절할 수 있어 가격 협상에서 유리함\n- 대기업은 기존 영업망으로 신규 고객을 늘릴 수 있어도, 고객이 세 달 만에 떠나는 제품 을 고치기는 어려움\n- 코언이 꼽은 우선순위는 고객 이탈을 줄이고, 기존 고객 매출을 늘리고, 창업자 없이도 회사가 돌아가게 하는 것 임\n- 다만 경영에서 손을 떼기로 했거나 사업의 앞날을 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39199,
+   "title": "초기 스타트업은 언제부터 광고비를 써야 할까?",
+   "url": "https://news.hada.io/topic?id=39199",
+   "publishedAt": "2026-12-18T10:10:03+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- HubSpot에서 10년간 유료 광고를 맡았던 렉스 겔브는 목표 고객을 정하고 그 고객들이 제품을 계속 쓰는지 확인한 뒤 광고를 시험해 보라고 권함\n- 제품 시장 적합성(PMF)을 찾기 전에도 제품 사용 방식을 관찰하고 인터뷰할 사람을 빠르게 모으려는 목적이라면 광고비를 사용자 조사 비용 으로 쓸 수 있음\n- 시리즈 A 기업에는 월 1만~5만 달러로 최소 두 달간 테스트할 것을 권하되, 실패해도 감당할 수 있는 범위에서 영업 주기와 자금 사정에 맞춰 조정함\n- B2B SaaS와 AI 기업이라면 구매 의도가 검색어에 드러나는 Google 검색 광고 와 직무\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39200,
+   "title": "Keycloak 인증 우회 및 계정 탈취 취약점",
+   "url": "https://news.hada.io/topic?id=39200",
+   "publishedAt": "2026-12-18T10:10:35+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "Keycloak 인증 우회 및 계정 탈취 취약점",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39201,
+   "title": "영국, 귀족원을 폐지하고 선출직 상원으로 대체 추진",
+   "url": "https://news.hada.io/topic?id=39201",
+   "publishedAt": "2026-12-18T10:13:34+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 앤디 번햄 영국 총리가 10개년 국정 계획 을 발표하며, 현 의회 임기 중 입법을 마치고 다음 총선에서 영국의 각 구성국과 지역을 대표하는 상원을 선출하겠다고 밝힘\n- 버킹엄궁 은 이례적으로 공식 성명을 내고, 개편 절차와 양원 간 관계, 기존 귀족원의 전문성과 법안 심사 기능을 보존하는 방안을 정부와 협의 중이라고 밝힘\n- 노동당은 1910년부터 귀족원 폐지 를 추진해 왔지만, 대규모 헌정 개혁은 복잡하고 시간이 오래 걸리는 데다 유권자의 우선순위에서도 밀려 번번이 실현되지 못함\n- 10개년 계획에는 사회주택과 저렴한 주택 공급에 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39203,
+   "title": "CVE-2026-128988: PHP 레거시 문자셋에서 셸 이스케이프 우회로 명령어 주입 가능",
+   "url": "https://news.hada.io/topic?id=39203",
+   "publishedAt": "2026-12-18T10:33:47+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- PHP가 멀티바이트 문자에 포함된 셸 특수문자를 이스케이프하지 않아, 인증되지 않은 공격자가 PHP 프로세스 권한으로 임의 명령을 실행 할 수 있는 치명적 취약점임\n- 요청 데이터를 mail() 의 다섯 번째 인자 로 전달하거나 escapeshellcmd() 로 처리한 뒤 셸 명령을 실행하는 애플리케이션이 주요 공격 대상임\n- PHP와 셸 중 한쪽이라도 GBK, GB18030, Big5, Shift_JIS 계열 등 특정 문자셋을 사용하면 노출될 수 있으며, 양쪽 모두 C 또는 UTF-8 로케일 을 쓰면 확인된 공격 조건이 성립하지 않음\n- 취약한 코드는 PHP 5.2.6 에서 처음 도입됐으\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-18T06:58:41+09:00",
+ "updatedAt": "2026-12-18T14:08:47+09:00",
  "counts": {
-  "items": 5,
-  "candidates": 5,
-  "aiGuess": 4
+  "items": 16,
+  "candidates": 16,
+  "aiGuess": 9
  },
  "status": "ok"
 }
