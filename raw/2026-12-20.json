@@ -29,6 +29,15 @@
    "rssOldest": "2026-12-19T10:40:02+09:00",
    "rssNewest": "2026-12-19T20:02:13+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-20T01:56:52+09:00",
+   "rssUpdated": "2026-12-20T00:43:30+09:00",
+   "entries": 9,
+   "added": 9,
+   "rssOldest": "2026-12-19T12:33:02+09:00",
+   "rssNewest": "2026-12-20T00:43:30+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -463,13 +472,121 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 39301,
+   "title": "Show GN: nest-ultrafast - NestJS 앱을 코드 수정 없이 실행 파일 하나로 빌드하기",
+   "url": "https://news.hada.io/topic?id=39301",
+   "publishedAt": "2026-12-19T20:44:29+09:00",
+   "author": "junjuny0227",
+   "originalUrl": null,
+   "content": "NestJS 앱을 코드 수정 없이 실행 파일 하나로 만들어주는 빌드 도구를 만들고 있어서 소개드립니다. 아직 pre-alpha라 실서비스에 쓸 단계는 아니고, 피드백을 받고 싶어서 올립니다.\n 어떤 도구인가요 \n- nest build 대신 npx nest-ultrafast build 를 쓰면 ./dist/app 실행 파일 하나가 나옵니다.\n- 실행할 때 Node.js와 node_modules 가 필요 없습니다. 기본 빌드는 미리 빌드한 엔진을 npm으로 받아 앱을 붙이는 방식이라 Rust 설치도 필요 없습니다.\n- Nest가 켜질 때마다 반복하던 일(모듈 훑기, 데코레이터 읽기, 의존성 연결)을 빌드할 때\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39302,
+   "title": "Wix가 내 .com 도메인 이전 비용을 환불하고 계정을 잠근 뒤, 이제는 도메인 소유권까지 주장",
+   "url": "https://news.hada.io/topic?id=39302",
+   "publishedAt": "2026-12-19T21:32:12+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 한 이용자가 수년간 보유한 .com 도메인 을 Wix로 옮긴 뒤, 도메인 이전에만 사용한 신규 계정 이 차단됨\n- Wix는 이전 비용을 환불 했으므로 이제 도메인이 이용자가 아닌 Wix 소유라고 주장함\n- 본인 확인을 위해 신분증과 은행 카드 사진 을 이메일로 보내라고 요구하고, 안전한 업로드 링크 제공은 거부함\n- 이용자가 요청받은 자료를 제출한 뒤에도 Wix는 계정 잠금 해제 와 도메인 이전 인증 코드(EPP 코드) 발급 을 모두 거부함\n- ICANN 에 민원을 접수했지만 답변은 2~3주에 한 번 씩만 오고, Wix에 인증 코드를 요청했다는 추가 증거를 반복해서\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39303,
+   "title": "OpenAI, 연구 에이전트가 내린 결정을 연구자가 얼마나 아는지 측정",
+   "url": "https://news.hada.io/topic?id=39303",
+   "publishedAt": "2026-12-19T21:59:46+09:00",
+   "author": "tedkim",
+   "originalUrl": null,
+   "content": "- OpenAI가 4월부터 11월까지 사내 연구에서 Codex 에이전트의 작업 기록 15만 건을 분석해, 에이전트가 내린 설계 결정과 연구자의 파악 정도를 측정\n- 대량 반복 작업을 빼고도 에이전트의 설계 결정은 16배로 늘었고(같은 기간 사용량은 8배), 에이전트는 자기 결정 가운데 절반이 안 되는 것만 최종 답에 밝힘\n- 연구자 94명에게 자기 작업에서 내려진 결정을 물은 결과 43%는 \"모름\", 답한 문항의 정답률은 45%(셋 중 하나를 고르는 문제라 무작위 기준 33%)\n- 연구자가 나중에 이의를 제기한 결정은 약 6%이고, 이의 제기까지 걸린 시간의 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39304,
+   "title": "후회의 경제",
+   "url": "https://news.hada.io/topic?id=39304",
+   "publishedAt": "2026-12-19T22:44:18+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 소셜 미디어와 온라인 도박을 비롯한 21세기 여가 산업은 사람들이 그다지 즐기지도 않고 나중에 후회하면서도 반복하는 행동을 수익화하는 후회 경제 를 형성함\n- 미국인 1,000여 명을 대상으로 한 설문에서 독서, 음악 감상, 운동은 후회가 가장 적었고, Instagram, TikTok, Facebook, 온라인 도박 은 가장 많았음\n- 개인화된 무한 스크롤 은 순간적인 지루함을 달래지만, 다른 즐길 거리를 끊임없이 의식하게 해 오히려 지루함을 키울 수 있음\n- 2022년 연구는 소셜 미디어 앱 이용 시간의 31% 가 자기 통제의 어려움에서 비롯된다고 추산함. 이\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39305,
+   "title": "서로의 모델을 도입하는 빅테크, AI 영상 시장은 ‘경쟁과 협력의 시대’에 접어들었나?",
+   "url": "https://news.hada.io/topic?id=39305",
+   "publishedAt": "2026-12-19T22:47:19+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 상용화 수준에 도달한 AI 영상 모델이 늘면서 경쟁의 중심이 개별 모델 성능에서 창작 과정 전체를 지원하는 플랫폼 으로 옮겨가고 있음\n- 바이트댄스, 알리바바, 텐센트는 경쟁사 모델까지 도입하고 에이전트 기반 워크플로 로 기획부터 영상 생성, 후반 작업까지 통합하고 있음\n- LibTV, TapNow 등 독립 플랫폼은 신규 모델의 핵심 유통 채널로 자리 잡아 모델 공급사에 대한 협상력 이 커졌지만, 빅테크와 직접 창작자 확보 경쟁을 벌이게 됨\n- LibTV 모회사 옌위커지의 연환산 매출은 3억 달러를 넘어섰지만, 2026년 첫 5개월간 매출총이익률은 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39306,
+   "title": "Reid Hoffman: AI는 어떻게 경제 전반으로 확산될까",
+   "url": "https://news.hada.io/topic?id=39306",
+   "publishedAt": "2026-12-19T22:52:17+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- Reid Hoffman은 AI가 모든 산업을 한꺼번에 바꾸기보다 소프트웨어로 처리할 수 있는 업무 부터 빠르게 바꾸며, 산업별로 확산 속도에 큰 차이가 날 것으로 전망함\n- 코딩 에이전트는 빠르게 발전했지만, 일반 기업에서는 에이전트 활용 이 팀 전체로 확산되지 못하고 개인 단위에 머무는 경우가 많음\n- 한 배관 서비스 업체는 AI를 활용해 통상 4~5일 걸리던 견적 제공 시간을 1시간 이내 로 줄이겠다는 기준을 세움. 현장 작업을 자동화하지 않고도 경쟁력을 높일 수 있는 사례임\n- 개발자의 핵심 역량은 프로그래밍 언어 숙련도에서 여러 에이전 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39307,
+   "title": "링광, 직접 만든 앱을 ‘위챗 모멘트’처럼 공유하는 피드 선보여… ‘1인 앱’ 시대가 열릴까?",
+   "url": "https://news.hada.io/topic?id=39307",
+   "publishedAt": "2026-12-19T22:53:51+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 앤트그룹의 링광 (灵光)이 사용자가 직접 만든 앱을 게시하고 다른 사람이 피드에서 바로 실행할 수 있는 소셜 공간 링광취안 (灵光圈)을 출시함\n- 의도 기반 프로그래밍 (Wish Coding)으로 코딩 경험이 없는 사람도 원하는 기능을 자연어로 설명하면 복잡한 배포 과정 없이 실행 가능한 앱을 만들 수 있음\n- 링광에서 만든 플래시 앱 (闪应用)은 3,000만 개 를 넘어섰으며, 감정을 표현하는 미니게임부터 개인의 세세한 요구에 맞춘 생활 도구까지 다양함\n- 앱에 좋아요를 누르거나 댓글을 다는 것 외에도 2차 창작과 공동 편집 이 가능해 다른 사용\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39308,
+   "title": "GitLab.com, 양자내성 SSH 키 지원 시작",
+   "url": "https://news.hada.io/topic?id=39308",
+   "publishedAt": "2026-12-20T00:40:31+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- OpenSSH 10.6 이상 을 사용하면 GitLab.com에서 코드를 푸시하고 풀 때 키 교환, 서버 인증, 사용자 인증 모두에 양자내성 암호를 적용할 수 있음\n- 충분히 강력한 양자컴퓨터가 등장하면 공격자가 기존 RSA, ECDSA, Ed25519 공개키에서 개인키를 알아내 다른 사용자 명의로 코드를 푸시할 위험이 있음\n- 새 SSH 알고리듬은 ML-KEM 또는 ML-DSA 를 기존 암호 기술과 결합한 하이브리드 방식으로, 공격자가 두 알고리듬을 모두 깨야 함\n- OpenSSH 10.0부터 양자내성 키 교환이 기본이지만, 호스트 키와 사용자 키 는 별도로 등록하고 SSH 설정에서 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39309,
+   "title": "Ask HN: AI 시대에 라이선스가 무슨 의미가 있나요?",
+   "url": "https://news.hada.io/topic?id=39309",
+   "publishedAt": "2026-12-20T00:43:30+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 모두가 AI를 사용하는 상황 에서 여전히 라이선스를 지켜야 할 이유가 있는지 의문임\n- 거의 모든 AI 연구소 가 라이선스를 노골적으로 무시한 채 사람이 만든 지식을 수집한다고 가정함\n- 수집 대상에는 데이터, 예술 작품, 코드 등이 포함됨\n- 사회적 관점 에서 누구든 계속 라이선스를 존중해야 할 이유가 무엇인지 궁금함\n- 법적 관점 에서도 여전히 라이선스를 준수해야 하는 근거가 무엇인지 의문임\n AI의 지식 수집과 라이선스 준수\n- 모두가 AI를 사용하고, 거의 모든 AI 연구소 가 라이선스와 관계없이 사람이 만든 데이터, 예술 작품, 코드 등을\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-19T20:54:29+09:00",
+ "updatedAt": "2026-12-20T01:56:52+09:00",
  "counts": {
-  "items": 36,
-  "candidates": 36,
-  "aiGuess": 25
+  "items": 45,
+  "candidates": 45,
+  "aiGuess": 30
  },
  "status": "ok",
  "gaps": [
