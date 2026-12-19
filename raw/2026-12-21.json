@@ -11,6 +11,15 @@
    "rssOldest": "2026-12-19T19:02:12+09:00",
    "rssNewest": "2026-12-20T03:48:07+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-20T06:11:47+09:00",
+   "rssUpdated": "2026-12-20T05:40:56+09:00",
+   "entries": 5,
+   "added": 5,
+   "rssOldest": "2026-12-19T21:59:46+09:00",
+   "rssNewest": "2026-12-20T05:40:56+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -49,13 +58,73 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 39319,
+   "title": "Show GN: Insightshub - OpenDART, SEC, 한국은행 데이터를 한 화면에서 보는 주식/경제 대시보드",
+   "url": "https://news.hada.io/topic?id=39319",
+   "publishedAt": "2026-12-20T04:15:16+09:00",
+   "author": "anjwoc",
+   "originalUrl": null,
+   "content": "Insightshub는 여러 매체의 경제 뉴스를 같은 이슈끼리 묶어서, 요약과 호재 요인, 악재 요인, 관련 종목을 보여주는 웹 서비스입니다. 가입 없이 https://insightshub.app 에 접속하면 바로 실시간 속보 목록을 볼 수 있고, 이슈를 누르면 요약과 관련 종목이 나옵니다.\n 제가 직접 만들었습니다.\n 만든 이유\n 경제 뉴스를 보다 보면 같은 사건이 매체마다 따로 올라와서 같은 내용을 여러 번 읽게 됩니다. 그 뉴스가 내가 보는 종목에 어떤 영향인지는 다시 따로 찾아봐야 했습니다. 이슈 단위로 묶고 종목 영향을 바로 옆에 두면 이 과정\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39320,
+   "title": "Tell HN: Opus 5.5가 ‘생물학과 조금이라도 관련된’ 코드 작업을 전부 거부합니다",
+   "url": "https://news.hada.io/topic?id=39320",
+   "publishedAt": "2026-12-20T04:37:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 며칠 전부터 Opus 5.5 가 내 생물학 연구용 머신러닝 코드 작업을 전부 거부하고, 안전장치가 세션을 차단했다는 메시지와 Details: [bio] 만 표시함\n- 소속 연구팀은 인간 혈액 세포 를 컴퓨터로 분석하고 자체 데이터로 딥러닝 모델을 정기적으로 학습시킴\n- 분석 대상은 건강한 기증자의 정상 상태(steady-state) 데이터 뿐이라 생물안전 측면에서 차단할 이유가 없다고 봄\n- 범용 생물정보학 도구 개발에 필요한 컴퓨팅 자원을 요청하는 연구비 신청서용 자료 조사에도 Opus 5.5가 실패함\n- Fable 5.2 는 아직 같은 작업을 수행할 수 있음\n 의생명 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39321,
+   "title": "YouTube에 따르면 자신이 소유한 미디어를 직접 호스팅하는 건 유해하다 (2025)",
+   "url": "https://news.hada.io/topic?id=39321",
+   "publishedAt": "2026-12-20T04:40:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- YouTube가 Raspberry Pi 5에서 LibreELEC 으로 4K 재생을 시연한 영상을 ‘위험하거나 유해한 콘텐츠’로 분류해 삭제함\n- 삭제 사유는 유료 콘텐츠에 무단 또는 무료로 접근하는 방법 을 안내했다는 것이지만, 영상은 개인 미디어 라이브러리를 직접 호스팅하는 방법만 다룸\n- 조회 수 100만 회 를 넘긴 이 영상에 대한 첫 이의 신청은 기각됐지만, YouTube는 삭제 하루 만에 영상을 복구함\n- 앞서 Jellyfin 설치 영상 도 공개 2년여 만에 커뮤니티 가이드라인 위반 경고를 받았으나, 이의 신청으로 한 시간 이내에 경고가 철회됨\n- 대체 플랫폼에서\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39322,
+   "title": "Google에서 AI 해석 가능성 팀을 3년간 이끌고 오늘 사임했습니다",
+   "url": "https://news.hada.io/topic?id=39322",
+   "publishedAt": "2026-12-20T05:37:56+09:00",
+   "author": "neo",
+   "originalUrl": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+   "content": "- Google에서 사임한 Neel Nanda 는 AI 발전 속도 가 지나치게 빠르다고 판단함\n- 현재 추세로는 AI 안전성과 해석 가능성 문제를 제때 해결하기 어렵다고 봄\n- AI 개발 속도 를 늦추는 일이 시급하다고 판단함\n- 동시에 AI 안전성 확보 에 더 속도를 내야 한다고 봄\n- 앞으로는 시간을 확보하는 일 에 집중하기로 함\n Google 사임과 AI 안전성에 대한 우려\n- Neel Nanda 는 Google에서 AI 해석 가능성(interpretability) 팀 을 3년간 이끌었으며 오늘 사임함\n- AI가 지나치게 빠르게 발전하고 있어 현재 추세로는 AI 안전성과 해석 가능성 문제 를 제때 해결하기\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39323,
+   "title": "학술대회는 과부하에 걸렸고 동료 심사는 망가졌다",
+   "url": "https://news.hada.io/topic?id=39323",
+   "publishedAt": "2026-12-20T05:40:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 컴퓨터 과학 학술대회는 연구의 타당성 검증, 연구자 멘토링, 실적 평가, 발표 기회 배분 을 한 번의 논문 채택 결정으로 처리해 동료 심사에 과도한 부담을 지우고 있음\n- 논문 수로 연구자를 평가하는 기존 관행에 AI를 통한 연구 자동화 가 더해지면서 투고가 급증하고, 심사위원의 전문성에 맞게 논문을 배정하기도 어려워짐\n- NeurIPS에서 독립된 두 프로그램 위원회가 같은 논문을 심사한 실험에서는 한쪽이 채택한 논문의 57%를 다른 쪽이 거절함\n- 심사 결과를 예측하기 어려워 재투고가 반복되면서 심사 부담이 더 커지고, 정작 학술대회\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-20T03:58:02+09:00",
+ "updatedAt": "2026-12-20T06:11:47+09:00",
  "counts": {
-  "items": 3,
-  "candidates": 3,
-  "aiGuess": 2
+  "items": 8,
+  "candidates": 8,
+  "aiGuess": 5
  },
  "status": "ok"
 }
