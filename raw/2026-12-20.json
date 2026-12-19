@@ -20,6 +20,15 @@
    "rssOldest": "2026-12-19T09:30:02+09:00",
    "rssNewest": "2026-12-19T13:33:02+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-19T20:54:29+09:00",
+   "rssUpdated": "2026-12-19T20:02:13+09:00",
+   "entries": 9,
+   "added": 9,
+   "rssOldest": "2026-12-19T10:40:02+09:00",
+   "rssNewest": "2026-12-19T20:02:13+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -346,13 +355,121 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 39291,
+   "title": "Anthropic, Claude를 활용한 AI 연구에 대한 안전장치 확대",
+   "url": "https://news.hada.io/topic?id=39291",
+   "publishedAt": "2026-12-19T14:34:19+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anthropic은 차기 Opus 모델부터 연구 대상 모델의 크기와 관계없이 대규모 언어 모델(LLM) 사전학습 연구 를 차단할 예정임\n- Claude Fable 5.2 출시 이후 공개 모델의 학습 방식도 바꿔, LLM 연구개발 역량이 Claude Opus 5.5 수준 을 크게 넘어서지 않도록 역량 향상 속도를 늦추고 있음\n- AI가 더 적은 연산으로 강력한 모델을 만드는 알고리듬 을 찾아내면, 안전장치 없는 모델이 확산되거나 AI 발전이 인간의 통제를 벗어날 수 있다는 판단임\n- 요청이 차단되면 사용자에게 알리고 이전 Claude 모델 에서 작업을 이어갈 수 있도록 함. 일반 코\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39292,
+   "title": "Bongo Cat - 키보드로 봉고와 여러 악기를 연주하는 웹사이트",
+   "url": "https://news.hada.io/topic?id=39292",
+   "publishedAt": "2026-12-19T14:37:19+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 키보드의 A와 D 키 로 Bongo Cat처럼 봉고를 두드릴 수 있음\n- 심벌즈, 카우벨, 탬버린 도 각각 지정된 키로 연주할 수 있음\n- 피아노 는 숫자 키 1 부터 0 까지 사용함\n- 마림바 는 영문 키 Q 부터 P 까지 사용함\n- 스페이스바 를 누르면 고양이 울음소리가 남\n 악기별 키보드 조작법\n- 봉고 는 A 와 D 키로 연주함\n- 심벌즈는 C , 카우벨은 F , 탬버린은 B 키로 연주함\n- 피아노와 마림바 는 각각 키보드의 한 줄을 사용함 \n- 피아노는 숫자 키 1 ~ 9 와 0 을 사용함\n- 마림바는 영문 키 Q 부터 P 까지 사용함\n- 고양이 울음소리 는 SPACE 키로 낼 수 있음\n 화면 조작 메뉴\n- 봉고, 키\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39294,
+   "title": "Show GN: Swiftal 0.14.0 & Cydeck 1.10.1 - 백그라운드 Metal Liquid Glass와 프로세스 경계 입자 업데이트",
+   "url": "https://news.hada.io/topic?id=39294",
+   "publishedAt": "2026-12-19T15:21:09+09:00",
+   "author": "oozoofrog",
+   "originalUrl": null,
+   "content": "백그라운드 스레드 레이아웃 기반 Metal 선언형 UI 키트 Swiftal 0.14.0과, 이를 실제 macOS 메뉴 막대·HUD 하드웨어 모니터로 구현한 Cydeck 1.10.1을 함께 공개합니다.\n 요즘 코딩 에이전트와 함께 두 프로젝트를 다듬고 있는데, 구현 속도가 너무 빨라 만든 저도 가끔 제 저장소를 따라잡느라 당황할 때가 있습니다. 최근에는 기능을 더 붙이는 것보다 벤치마크, 회귀 테스트, 문서를 구현 속도에 맞춰 유지하는 쪽에 더 신경을 쓰고 있습니다.\n 1. 업데이트 연출과 프로세스 경계 Metal 핸드오프 (Cydeck 1.10.1)\n 놀라지 마세요. 이 분\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39295,
+   "title": "‘모두 거부’ 선택을 받아들인 웹사이트의 42%가 이후에도 추적기를 불러옴",
+   "url": "https://news.hada.io/topic?id=39295",
+   "publishedAt": "2026-12-19T17:37:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- OpenDingo가 EU에서 웹사이트 40,215개 를 조사한 결과, 쿠키 배너의 ‘모두 거부’ 클릭이 정상 처리된 9,260개 중 3,877개 가 이후에도 주요 추적 서비스를 불러옴\n- 방문자가 동의 여부를 선택하기 전에 이미 추적기를 불러온 사이트는 전체의 49.5% 로, 쿠키 배너가 있는 사이트에서는 이 비율이 59.5%에 달함\n- 거부 전에 불러온 추적기를 거부 후에도 다시 불러온 비율은 HubSpot 87%, Microsoft Clarity 79%, Google Analytics 46% 였음 {b:87,79,46}\n- EU 및 유럽경제지역(EEA) 국가 도메인을 사용하는 사이트의 거부 후 추적 비율은 34% \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39296,
+   "title": "새 LiteRT 가속기로 데스크톱에서 Gemma 4 더 빠르게 실행하기",
+   "url": "https://news.hada.io/topic?id=39296",
+   "publishedAt": "2026-12-19T17:40:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Google의 온디바이스 추론 런타임 LiteRT 에 NVIDIA TensorRT RTX, Apple Core AI, Intel OpenVINO 기반의 GPU/NPU 가속 백엔드 3종이 추가됨\n- GeForce RTX 5080에서 Gemma 4 26B-A4B를 64k 컨텍스트로 실행한 결과, llama.cpp 대비 프리필은 1.6배, 디코딩은 1.4배 빨라졌으며 최대 256k 컨텍스트를 지원함\n- M4 Pro 탑재 MacBook Pro의 Apple Neural Engine 에서 Gemma 4 E2B로 긴 문서를 요약하면 LiteRT 기본 GPU 백엔드보다 1.5배 빠르고 에너지 소비량은 13.2분의 1로 줄어듦\n- Intel Core Ultra 9 386H의 NPU 에서 Gemma 4 12B를 실행하면\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39297,
+   "title": "Ask HN: 오픈 모델 개선에 어떻게 기여할 수 있을까요?",
+   "url": "https://news.hada.io/topic?id=39297",
+   "publishedAt": "2026-12-19T18:32:01+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anthropic이 사전학습 연구 에 제한을 둔 것을 계기로, 개인이 오픈 모델 개선 에 어떻게 기여할 수 있을지 궁금함",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39298,
+   "title": "Git, 3.0 출시 준비 중",
+   "url": "https://news.hada.io/topic?id=39298",
+   "publishedAt": "2026-12-19T19:02:12+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Git 3.0 은 2027년 4월 출시 예정으로, 새 저장소의 기본 해시 함수를 SHA-1에서 SHA-256 으로 변경할 계획임\n- 현재 SHA-256 저장소와 SHA-1 저장소 간에는 푸시/풀이 불가능 하며, 기존 저장소의 해시 형식을 제자리에서 변환하는 방법도 공식적으로 지원하지 않음\n- 두 해시 형식의 객체 ID를 연결하는 변환 테이블 로 상호운용성을 확보하는 방안을 논의 중이지만, 3.0 출시 전 충분한 테스트 시간을 확보할 수 있을지는 불확실함\n- Git 3.0에서는 참조 저장 방식도 reftable 로 변경하고, 일부 훅 실행을 제한하며 폐기 예정 명령어 두 개를 제\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39299,
+   "title": "M5 Max 맥북의 Linux 환경에서 Cyberpunk 2077을 70 FPS로 플레이 가능",
+   "url": "https://news.hada.io/topic?id=39299",
+   "publishedAt": "2026-12-19T19:57:12+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- M5 Max 탑재 16인치 MacBook Pro에서 Cyberpunk 2077을 2560×1600 네이티브 해상도, High 설정 으로 실행한 결과, Linux가 70.65 FPS로 macOS의 96.6% 에 도달함\n- Linux 커널과 Borealis GPU 드라이버 , FEX, vkd3d-proton을 최적화해 약 한 달 만에 초기 17.22 FPS의 4.10배 로 성능을 높임\n- GPU의 시스템 수준 캐시 활성화, 하드웨어 경계 검사, 비동기 컴퓨트 등을 적용해 프레임당 GPU 유휴 시간 을 7.70ms에서 0.63ms로 줄임\n- 업스케일링과 프레임 생성 없이 실험 빌드를 5회 반복 측정한 평균은 70.50 FPS 였으며, 별도의 메인라인 드라이버\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39300,
+   "title": "눈이 보이지 않으면 코드는 어떻게 보일까",
+   "url": "https://news.hada.io/topic?id=39300",
+   "publishedAt": "2026-12-19T20:02:13+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 앞을 전혀 볼 수 없는 한 개발자는 화면 낭독기로 코드를 분당 약 910단어 속도로 듣고, 머릿속에서는 자신만의 6점 점자 로 떠올림\n- 화면 낭독기가 읽지 않는 문장부호는 코드의 맥락과 익숙한 문법으로 채워 넣되, 중괄호 는 항상 읽도록 설정함\n- 각 줄을 읽는 음성과 동시에 들여쓰기 깊이 에 따라 높낮이가 달라지는 음을 들으며 코드의 중첩 구조를 파악함\n- 머릿속 점자는 미국 영어 점자 EBAE 를 바탕으로 숫자와 연산자에는 수학 점자 Nemeth, 괄호에는 통일 영어 점자 UEB의 표기법을 섞어 씀\n- Windows에서는 Notepad2 로 코드를 작성하고\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-19T13:59:01+09:00",
+ "updatedAt": "2026-12-19T20:54:29+09:00",
  "counts": {
-  "items": 27,
-  "candidates": 27,
-  "aiGuess": 20
+  "items": 36,
+  "candidates": 36,
+  "aiGuess": 25
  },
  "status": "ok",
  "gaps": [
