@@ -47,6 +47,15 @@
    "rssOldest": "2026-12-20T13:52:26+09:00",
    "rssNewest": "2026-12-21T00:46:25+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-21T03:58:03+09:00",
+   "rssUpdated": "2026-12-21T02:32:38+09:00",
+   "entries": 1,
+   "added": 1,
+   "rssOldest": "2026-12-20T14:31:07+09:00",
+   "rssNewest": "2026-12-21T02:32:38+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -553,13 +562,25 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 39363,
+   "title": "이미 너무 늦었다: AI와 지식재산권의 종말",
+   "url": "https://news.hada.io/topic?id=39363",
+   "publishedAt": "2026-12-21T02:32:38+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI로 모든 디지털 생산 비용이 0에 수렴 하면서, 미국 경제가 지난 40년간 보상해 온 지식재산권 중심의 사업 모델은 수명을 다할 전망\n- 누구나 채용 절차나 인사 관리 부담 없이 기존 비용의 100분의 1 로 나만큼 실력 있는 소프트웨어 엔지니어를 고용할 수 있고, 미술, 음악, 영상 제작 분야의 일자리도 위협받음\n- Anthropic 이 모델 접근 제한을 대대적으로 알리는 진짜 목적은 대중의 분노를 유도하는 데 있다고 봄\n- AI가 직접 만들 수 없는 물리적 제품을 제조하는 comma 와 달리, tinygrad 는 소프트웨어 부문의 가치가 0이 될 것으로 보고\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-21T02:13:26+09:00",
+ "updatedAt": "2026-12-21T03:58:03+09:00",
  "counts": {
-  "items": 42,
-  "candidates": 42,
-  "aiGuess": 22
+  "items": 43,
+  "candidates": 43,
+  "aiGuess": 23
  },
  "status": "ok"
 }
