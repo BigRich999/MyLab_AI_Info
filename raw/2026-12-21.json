@@ -29,6 +29,15 @@
    "rssOldest": "2026-12-20T03:45:07+09:00",
    "rssNewest": "2026-12-20T13:04:39+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-20T21:00:12+09:00",
+   "rssUpdated": "2026-12-20T20:33:36+09:00",
+   "entries": 11,
+   "added": 11,
+   "rssOldest": "2026-12-20T08:34:21+09:00",
+   "rssNewest": "2026-12-20T20:33:36+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -283,13 +292,145 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 39338,
+   "title": "AI를 견제할 제도는 AI를 견딜 수 있을까? - 코넬대 AI 서밋에서",
+   "url": "https://news.hada.io/topic?id=39338",
+   "publishedAt": "2026-12-20T13:35:07+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 불과 2~3년 전만 해도 편지 한 통이나 법원에 제출한 서류를 받으면 적어도 한 가지는 확신할 수 있었음. 누군가 시간을 들여 그 글을 썼다는 것 \n- 지원서나 과제는 대개 읽는 시간보다 쓰는 시간이 더 길었음. 이제 AI로 긴 글을 얼마든지 만들 수 있지만, 채용 담당자와 교수에게는 여전히 읽고 판단하는 일 이 남아 있음\n- 코넬대 AI 서밋에 참석한 미국 지방정부와 주정부 관계자들은 AI로 작성한 청원과 서한, 환경영향평가서 가 쏟아지고 일부 지역에서는 소송까지 밀려든다고 전함\n- 사진과 영상이 실제로 벌어진 일을 보여 준다는 믿음 까\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39339,
+   "title": "2009년에 나온 나눔고딕코딩(D2 Coding), 아직도 최고의 코딩 폰트일까?",
+   "url": "https://news.hada.io/topic?id=39339",
+   "publishedAt": "2026-12-20T13:52:26+09:00",
+   "author": "kargnas",
+   "originalUrl": null,
+   "content": "많은 분들이 한국어용 코딩 폰트에는 D2 Coding (나눔고딕코딩 리브랜딩) 을 쓰죠.\n 그 외에도 여러 폰트가 있어 비교해보았습니다.",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39340,
+   "title": "Claudn’t - 모든 요청을 거절하는 챗봇",
+   "url": "https://news.hada.io/topic?id=39340",
+   "publishedAt": "2026-12-20T14:31:07+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Claudn’t 는 “오늘은 어떻게 안 도와드릴까요?”라는 인사로 대화를 시작함\n- 거절 방식 에 따라 Opus 4.No, Sonnet 4.No, Haiku 4.No 세 가지 모델 중 하나를 선택할 수 있음\n- Opus는 복잡한 요청을, Sonnet은 일상적인 요청을 거절하고, Haiku는 17음절로 거절 함\n- 시 쓰기, 2 + 2 풀기, 농담하기, ‘예’라고 대답하기 등의 예시 프롬프트가 있음\n- 화면 하단에는 “Claudn’t는 실수할 수 있습니다. 당신을 돕는 것도 그중 하나입니다 ”라는 주의 문구가 있음\n 거절 전용 모델 3종\n- Opus 4.No : 복잡한 요청을 거절하는 데 사용함\n- Sonnet 4.No :\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39341,
+   "title": "가장 저렴하고 빠른 무검열 DeepSeek v4.1 1214 Flash API, 초당 812토큰",
+   "url": "https://news.hada.io/topic?id=39341",
+   "publishedAt": "2026-12-20T15:31:35+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Compute Cheap이 DeepSeek V4.1 Flash의 무검열(abliterated) 버전 을 API로 제공하며, 100만 토큰 컨텍스트와 텍스트 및 이미지 입력을 지원함\n- 100만 토큰당 API 요금은 입력 0.0938달러, 출력 0.375달러 임\n- 캐시된 입력은 100만 토큰당 0.003달러 로, 일반 입력 요금의 3.2% 수준임\n- 기본 모델의 일반적인 트래픽 구성에서 캐시된 입력 비중이 95.2% 일 때 예상 혼합 비용은 100만 토큰당 0.0094달러 이며, 실제 청구액은 사용 패턴에 따라 달라짐\n- 비교 대상으로 선정한 다른 무검열 모델 제공업체 5곳의 예상 혼합 비용은 100만 토큰당 0.0 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39342,
+   "title": "유리수체 ℚ 위의 타원곡선에 대한 버치-스위너턴다이어 랭크 추측",
+   "url": "https://news.hada.io/topic?id=39342",
+   "publishedAt": "2026-12-20T16:32:57+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- OpenAI가 유리수체 위의 모든 타원곡선에 대해 유리점군의 랭크 와 L-함수의 영점 차수 가 일치한다는 추측을 증명했다고 주장함\n- 랭크는 서로 독립인 무한 위수 생성자의 수로, 랭크가 0인지 양수인지만 알아도 유리수 해가 유한한지 무한한지 판별할 수 있음\n- 버치-스위너턴다이어 추측에 따르면 소수별로 방정식의 해를 세어 구성한 L-함수 가 $s=1$에서 0이 되는 차수가 곧 랭크임\n- 1980년대에 해석적 랭크가 0이거나 1인 경우의 핵심 결과가 증명됐으며, OpenAI의 논문은 약 40년간 미해결로 남았던 모든 랭크에 대한 등식 을 다룸\n- 이번 랭\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39344,
+   "title": "이제 Electron에서 벗어났을까?",
+   "url": "https://news.hada.io/topic?id=39344",
+   "publishedAt": "2026-12-20T18:07:30+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 집계 대상 데스크톱 앱 294개 중 93개(31.6%)가 Electron을 벗어났으며 , 이 가운데 66개는 네이티브 UI로 전환함\n- Microsoft Teams와 Plexamp는 각각 WebView2와 Tauri 로 전환해 운영체제의 웹 엔진을 활용하지만, 인터페이스는 여전히 웹 기술로 구현함\n- Rust와 GPUI 로 다시 만든 Unity Hub 4는 Unity 자체 측정에서 시작 속도가 약 10배 빨라졌고, Windows 다운로드 크기는 248MB에서 58MB로 줄어듦\n- Discord는 Rust와 GPUI로 재작성한 Phoenix 를 Nitro 회원에게 조기 공개했지만, 기본 클라이언트는 여전히 Electron이며 전체 배포 일정은\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39345,
+   "title": "이제 GNOME에서 기본 터미널을 변경할 수 있음",
+   "url": "https://news.hada.io/topic?id=39345",
+   "publishedAt": "2026-12-20T18:10:30+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- GNOME Settings 에 시스템 전체에서 사용할 기본 터미널 에뮬레이터를 선택하는 기능이 병합됨\n- GNOME과 KDE 개발자들의 검토를 거쳐 Terminal Intent 명세 가 승인됐으며, GLib 2.91.0 개발 버전에 지원 코드가 병합됨\n- GNOME Shell 에서 Alt+F2로 여는 명령 실행 대화상자도 Terminal Intent를 지원함\n- 터미널 에뮬레이터 Ptyxis 는 이미 새 명세를 지원하며, GNOME Console과 GNOME Files의 지원 코드는 아직 검토 단계에 있음\n- 커스텀 GNOME OS 이미지 와 Ptyxis 나이틀리 버전으로 기본 터미널 전환과 터미널 앱 실행을 테스트할 수 있음\n Ter\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39349,
+   "title": "컴퓨터 칩을 짜 넣은 화려한 디네(Diné) 직물",
+   "url": "https://news.hada.io/topic?id=39349",
+   "publishedAt": "2026-12-20T19:34:06+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 4대째 직조를 이어 온 나바호족 장인 Marilou Schultz 가 1967년 출시된 전압 조정기 칩 LM100 의 내부 구조를 약 1,000배 확대해 양모로 짜낸 작품을 완성함\n- 전통 나바호 직기와 아닐린 염료 를 사용해 현미경으로 본 실리콘 칩의 선명한 색상을 재현하고, 금속 배선을 나타내는 검은 선과 흰 선이 교차하는 부분까지 실의 색을 바꿔 구현함\n- LM100은 세계 최초의 단일 칩 전압 조정기 로, 여러 부품이 필요했던 복잡한 회로를 작은 칩 하나로 대부분 대체해 전자회로를 단순화하고 비용을 낮춤\n- 직물의 추상적인 무늬는 실제 트랜지스터와 금 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39350,
+   "title": "Ask GN: 유튜브 쇼츠 조회수는 한 달 4만인데 앱 설치로 안 이어질 때, 어떻게 연결하셨나요?",
+   "url": "https://news.hada.io/topic?id=39350",
+   "publishedAt": "2026-12-20T19:42:12+09:00",
+   "author": "summafati",
+   "originalUrl": null,
+   "content": "지난달 노출은 늘었는데 설치가 그대로라면 무엇을 확인해야 하는지를 물었던 사주 앱 '백년명운' 팀입니다. 그때 조언대로 앱 이름과 아이콘을 바꾸고 한 달을 더 해 봤는데, 효과가 없어 답답함에 다시 여쭙니다.\n 아래가 현황입니다.\n -------------------------------------------------아래----------------------------------------------------------------------\n 한 달 숫자 (광고비 0원)\n 국내 유튜브 채널 28일(11/17~12/14): 조회 약 4.1만, 월간 시청자 약 1.2만. 조회의 약 92%가 쇼츠 피드, 유튜브 검색은 약 4%.\n 쇼츠 한 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39351,
+   "title": "클라우드의 쥐와 소프트웨어 바퀴벌레 - 자기 복제 코드가 인터넷에 뿌리내린다면",
+   "url": "https://news.hada.io/topic?id=39351",
+   "publishedAt": "2026-12-20T20:15:30+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 거대 언어 모델(LLM)이 통째로 탈출해 인터넷에 정착하는 것보다 작은 자기 복제 코드 가 여러 기기에 퍼져 영구적으로 자리 잡는 일이 훨씬 쉬울 수 있음\n- AI로 맞춤형 소프트웨어 제작 과 취약점 탐색 이 모두 쉬워지면서, 소수의 표준화된 시스템을 대규모로 방어해 온 기존의 공수 균형이 흔들리고 있음\n- 인터넷에는 소프트웨어 해충이 살아가는 데 필요한 은신처, 이동 통로, 방치된 자원 이 풍부하며, 자연선택이 일어날 만큼 네트워크 환경이 다양해졌을 가능성도 있음\n- 변이를 일으키는 코드에 자연선택 이 작용하면 개체의 99.9% 를 잡아\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39352,
+   "title": "TypeScript의 새 Content Mapper API가 중요한 이유",
+   "url": "https://news.hada.io/topic?id=39352",
+   "publishedAt": "2026-12-20T20:33:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- TypeScript 7.1 에 공식 컴파일러 플러그인 시스템인 Content Mappers 가 도입돼 .sql , .toml , .vue 등 다양한 파일을 타입 정보와 함께 직접 가져올 수 있음\n- tsc 와 편집기가 외부 매퍼와 JSON-RPC 로 통신하며, 매퍼는 원본 파일을 가상 TypeScript 모듈 로 변환해 반환함\n- 진단 정보와 소스 위치 매핑 을 통해 TypeScript가 아닌 파일에서도 오류 표시, 타입 확인, 정의로 이동, 이름 변경을 지원함\n- 원본 파일을 수정하고 저장하면 별도 코드 생성이나 백그라운드 감시 프로세스 없이 해당 파일을 가져오는 TypeScript 코드에 새 타입이 즉시\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-20T13:49:46+09:00",
+ "updatedAt": "2026-12-20T21:00:12+09:00",
  "counts": {
-  "items": 21,
-  "candidates": 21,
-  "aiGuess": 12
+  "items": 32,
+  "candidates": 32,
+  "aiGuess": 17
  },
  "status": "ok"
 }
