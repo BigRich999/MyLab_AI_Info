@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-22",
+ "window": "2026-12-21 03:00 ~ 2026-12-22 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-21T06:29:15+09:00",
+   "rssUpdated": "2026-12-21T04:38:27+09:00",
+   "entries": 5,
+   "added": 5,
+   "rssOldest": "2026-12-20T19:34:06+09:00",
+   "rssNewest": "2026-12-21T04:38:18+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 39364,
+   "title": "차량 번호판 인식 카메라, 펜실베이니아주 감시 금지법을 위반하는 것으로 보여",
+   "url": "https://news.hada.io/topic?id=39364",
+   "publishedAt": "2026-12-21T04:00:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 펜실베이니아주 전역에 자동 번호판 인식 카메라 가 널리 보급됨\n- 일부 추산에 따르면 주 내 번호판 인식 카메라는 4,000대 이상 임\n- 이 추산에는 Flock 카메라 뿐 아니라 다른 자동 번호판 인식 장비도 포함됨\n- 서스쿼해나 타운십의 Front Street와 Linglestown Road 교차로에도 Flock Safety 카메라가 설치돼 있음\n- 이들 카메라는 펜실베이니아주의 감시 금지법 을 위반하는 것으로 보임\n 펜실베이니아주 번호판 인식 카메라 보급 현황\n- Flock 카메라 를 비롯한 자동 번호판 인식 장비가 펜실베이니아주 전역에 보급됐으며, 일부 추산에 따르면 그\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39365,
+   "title": "40C3 행사 일정표",
+   "url": "https://news.hada.io/topic?id=39365",
+   "publishedAt": "2026-12-21T04:03:12+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 40C3 가 2026년 12월 27일부터 30일까지 나흘간 열리며, 5개 발표장에서 총 204개 프로그램 이 진행됨\n- 보안과 해킹 분야에서는 Signal과 WhatsApp의 보안 및 개인정보 보호 문제, iOS 커널, Starlink 단말기, AMD Zen 5 마이크로코드 등을 다룸\n- AI와 소프트웨어 개발 분야에는 LLM을 활용한 Firefox 보안 개선, AI 에이전트 보안, 언어 모델 직접 구축, Fil-C의 C 메모리 안전성에 관한 발표가 예정돼 있음\n- 오픈소스와 하드웨어 분야에서는 오픈 칩 제조, FPGA 기반 GPS 신호 처리, 모바일 Linux, Apple 하드웨어의 Asahi Linux 지원 등을 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39366,
+   "title": "Show HN: ESP-DECT, 별도 DECT 칩 없이 5달러짜리 ESP32-S3로 구현한 DECT 기지국",
+   "url": "https://news.hada.io/topic?id=39366",
+   "publishedAt": "2026-12-21T04:06:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- ESP32-S3의 Wi-Fi 무선 회로를 소프트웨어 정의 무선(SDR)으로 구동 하고 DECT 주파수 대역에 맞춰, 일반 무선전화 단말기를 등록하고 통화할 수 있음\n- ESP32-S3가 시간 제약이 엄격한 무선 통신과 통화 제어를 맡고, USB로 연결한 PC 가 음성을 인터넷 라디오, Home Assistant Assist, SIP 계정 등으로 연결함\n- M5Stamp S3와 Gigaset A415 조합에서 양방향 음성 통화 를 확인했으며, 최저 송신 출력 설정에서 통신 거리는 장애물에 따라 5~10m였음\n- 현재 단말기 한 대만 사용할 수 있고, SIP 발신 통화는 작동하지만 수신 통화는 발신자에 따라\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39368,
+   "title": "엑스레이 필름과 메스로 그림을 그리는 90세 발명가 Mateo Flórez",
+   "url": "https://news.hada.io/topic?id=39368",
+   "publishedAt": "2026-12-21T04:35:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 은퇴한 의료전자기기 기술자 Flórez는 검게 변한 엑스레이 필름을 긁어 푸른빛의 사실적인 그림을 만드는 그라펠(grapel) 기법을 발명함\n- 필름 표면을 메스로 조금씩 긁어 17단계의 명암 을 구현하며, 한 번 긁어낸 부분은 수정할 수 없어 30×40cm 작품 한 점에 100~150시간이 걸림\n- 1973년 첫 작품을 시작으로 50여 년간 600점 이상 을 제작했으며, 사그라다 파밀리아를 재현하는 데는 필름 8장과 1년이 소요됨\n- 반세기 동안 그라펠로 그림 한 점을 완성한 다른 사람은 없으며 , 의료 영상의 디지털화로 재료인 엑스레이 필름도 사라지고 있음\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39369,
+   "title": "디지털 수채화 엽서",
+   "url": "https://news.hada.io/topic?id=39369",
+   "publishedAt": "2026-12-21T04:38:18+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "디지털 수채화 엽서",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-21T06:29:15+09:00",
+ "counts": {
+  "items": 5,
+  "candidates": 5,
+  "aiGuess": 1
+ },
+ "status": "ok"
+}
