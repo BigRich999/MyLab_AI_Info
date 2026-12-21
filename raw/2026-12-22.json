@@ -29,6 +29,15 @@
    "rssOldest": "2026-12-21T11:38:15+09:00",
    "rssNewest": "2026-12-21T22:55:55+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-22T03:58:01+09:00",
+   "rssUpdated": "2026-12-22T03:39:52+09:00",
+   "entries": 10,
+   "added": 10,
+   "rssOldest": "2026-12-21T18:32:19+09:00",
+   "rssNewest": "2026-12-22T03:39:52+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -499,13 +508,133 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 39435,
+   "title": "Show GN: Vok - TypeScript 문법으로 컴파일러·libc·DB·GPU 커널까지 하나로 통합한 네이티브 언어 (Apache-2.0)",
+   "url": "https://news.hada.io/topic?id=39435",
+   "publishedAt": "2026-12-21T23:46:37+09:00",
+   "author": "twenim",
+   "originalUrl": null,
+   "content": "안녕하세요. 2000년부터 개발했고 현재 1인 AI 서비스(giz.ai)를 운영 중인 김경태입니다.\n 혼자 TypeScript, Python, C++/CUDA, ComfyUI, StarRocks 5개 스택을 유지보수하다가, 두 달 반 동안 코딩 에이전트 3~5대를 지휘해 하나의 네이티브 언어와 툴체인(Vok, 소스 ~91만 줄 + 테스트/벤치 ~23만 줄)으로 다시 만들었고, 이번에 추론 엔진과 DB까지 포함해 저장소 전체를 Apache-2.0으로 전면 공개합니다.\n 주요 기능 및 실서비스 성과\n- 자체 호스팅 LLVM 컴파일러 + 자체 Linux libc: TS 문법으로 네이티브 컴파일하며 2단계 LLVM 고정\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39437,
+   "title": "OpenAI Voyager 발표 - 기업과 연구기관의 난제 해결에 최신 AI 모델을 활용하는 협력 프로그램",
+   "url": "https://news.hada.io/topic?id=39437",
+   "publishedAt": "2026-12-22T00:45:41+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- OpenAI가 소수의 기업 및 연구기관과 함께 첨단 AI를 실제 연구개발에 적용하는 Voyager 프로그램을 시작하며, 첫 모델로 GPT-Ada 를 제공함\n- GPT-Ada가 처음부터 설계한 64비트 RISC-V CPU 코어 가운데 검증을 통과한 설계의 평균 추정 처리량은 기준 코어의 5배 에 달함\n- GPU 커널 최적화 실험에서는 목표 생성 속도에 따라 동일한 트래픽을 처리하는 데 필요한 하드웨어 비용을 1억 달러에서 최저 2,800만 달러 까지 줄일 가능성을 확인함\n- 로봇 제어에서는 훈련 중 접하지 않은 작업과 물체 에도 대응하고, 사람의 피드백과 시뮬레이션을 활\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39438,
+   "title": "Meta, 사용자가 Muse와 나눈 대화를 엿본다",
+   "url": "https://news.hada.io/topic?id=39438",
+   "publishedAt": "2026-12-22T00:48:40+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Meta가 AI 서비스 Muse와의 대화에서 파악한 사용자의 관심사를 Instagram과 Facebook에 공유하는 Interests 커넥터를 도입함\n- 공유한 관심사를 바탕으로 콘텐츠와 쇼핑 추천을 개인화하고 맞춤형 광고 를 노출함\n- 관심사 공유는 선택 사항이지만, 현재 기본 설정은 기존 사용자의 경우 꺼짐 , 신규 사용자의 경우 켜짐 임\n- Meta에 따르면 관심사 요약에는 취향, 취미, 선호도가 담기며 종교적 신념이나 성적 지향 같은 민감한 개인정보 는 포함되지 않음\n- 사용자는 관심사 요약 을 확인하고 수정할 수 있지만, 앞으로 설정을 찾기 어려워지고 기본\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39439,
+   "title": "yubikey-agent, 이제 양자 내성 SSH 키 지원",
+   "url": "https://news.hada.io/topic?id=39439",
+   "publishedAt": "2026-12-22T00:51:41+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- yubikey-agent v0.2.0 은 기존 YubiKey 4/5와 출시 예정인 YubiKey 6에서 양자 내성 SSH 키를 생성하고, 서버별로 가장 안전한 키를 선택하도록 안내함\n- 하드웨어와 OpenSSH 버전마다 지원하는 키 유형이 달라, 기존의 단일 P-256 키 대신 여러 유형의 키 를 생성하는 방식으로 전환함\n- 하이브리드 키 를 이용해 기존 YubiKey에서는 타원곡선 연산을, YubiKey 6에서는 양자 내성 알고리듬인 ML-DSA 연산을 하드웨어에서 처리함\n- 하드웨어에서 처리하지 않는 쪽의 개인 키는 PIV 토큰에 암호화해 저장하고, PIN 보호 와 YubiKey 터치로 로그인 승 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39440,
+   "title": "방글라데시 여러 은행, 사이버공격 위험에 대응해 디지털 서비스 중단",
+   "url": "https://news.hada.io/topic?id=39440",
+   "publishedAt": "2026-12-22T00:54:40+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 방글라데시 여러 은행이 사이버공격에 대비해 디지털 뱅킹 서비스를 일시 중단하거나 제한하면서 온라인 결제와 금융 거래에 차질 이 발생함\n- Sonali Bank 는 온라인 결제 관련 서비스를 전면 중단했지만, 핵심 은행 시스템(CBS)과 내부 업무 시스템은 계속 운영함\n- City Bank와 United Commercial Bank(UCB)는 별도 공지가 있을 때까지 디지털 뱅킹과 전자상거래 결제 를 중단했지만, City Bank의 ATM과 POS 거래는 정상적으로 이용 가능함\n- Bangladesh Development Bank(BDBL) 에서는 고객 계좌 최소 6개가 사이버공격의 표적이 됐으며, 이 중\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39441,
+   "title": "Anthropic은 인류가 누려 온 행운에 종지부를 찍으려 한다",
+   "url": "https://news.hada.io/topic?id=39441",
+   "publishedAt": "2026-12-22T01:34:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 인류가 대규모 언어 모델 (LLM)을 발명할 수 있었던 건 수많은 작은 선택이 맞아떨어진 행운이었음\n- 전 세계적으로 과학 연구를 공개하고 공유하는 문화 가 자리 잡지 않았다면 트랜스포머는 탄생하지 못했을 수도 있음\n- 전 세계가 함께 쓰는 웹의 탄생에는 CERN과 ARPA에 대한 공적 자금 지원 이, 웹의 대중화에는 닷컴 붐 이 결정적이었음\n- 컴퓨터 게임이 비주류 산업에 머물렀다면 GPU 연구 는 아예 시작되지 않았을 것임\n- Anthropic 이 AI의 탄생을 가능하게 한 인류의 행운을 끝내지 않길 바람\n AI의 탄생을 가능하게 한 여섯 가지 조건\n- AI가 존\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39442,
+   "title": "뇌, 로봇 엄지손가락 ‘Third Thumb’에 거의 즉시 적응한다는 연구 결과",
+   "url": "https://news.hada.io/topic?id=39442",
+   "publishedAt": "2026-12-22T01:37:38+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 케임브리지대가 100명 이상을 대상으로 실험한 결과, 뇌는 처음 착용한 로봇 엄지손가락의 감각 정보를 기존 신체 지도에 거의 즉시 통합 할 수 있었음\n- Third Thumb에는 촉각 센서가 없지만 , 뇌는 장치와 손의 피부가 맞닿는 부위를 통해 자연스럽게 전달되는 감각 신호를 활용함\n- 참가자들은 별다른 훈련 없이도 눈을 가린 채 로봇 엄지만으로 물체의 부드러움과 표면의 거칠기 를 구별할 수 있었음\n- 7일간 훈련 한 뒤 fMRI로 뇌 활동을 분석한 결과, 로봇 엄지의 감각 표상이 실제 손가락의 감각 표상과 더 유사해짐\n- 인공 팔다리가 신체의 촉\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39443,
+   "title": "집에 protobuf 있잖아 - C23 구조체에서 직렬화와 역직렬화 코드 생성하기",
+   "url": "https://news.hada.io/topic?id=39443",
+   "publishedAt": "2026-12-22T02:02:08+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 멀티플레이어 게임의 네트워크 메시지를 별도 언어로 다시 정의하지 않고, C23 구조체 에서 직렬화와 역직렬화 코드를 자동 생성하는 도구를 개발함\n- 컴파일러가 알 수 없는 속성을 무시하는 C23 규칙을 활용해 사용자 정의 속성 으로 요청, 응답, 배열의 구조를 지정함\n- Python으로 작성한 생성기가 Tree Sitter 로 C 헤더를 파싱하고 Jinja2 템플릿으로 C 코드를 생성함\n- 메시지 이름을 FNV-1a로 해싱해 64비트 타입 식별자 를 만들고, 데이터는 MessagePack을 단순화한 자체 형식인 simplepack 으로 인코딩함\n- 생성기는 해시 충돌 여부와 요청/\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39444,
+   "title": "물리학자들, GPT-Ada의 도움으로 수십 년 묵은 난제 해결에 진전",
+   "url": "https://news.hada.io/topic?id=39444",
+   "publishedAt": "2026-12-22T02:37:48+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 물리학자들이 GPT-Ada 를 활용해 우주의 가속 팽창 모형을 단순화하고 입자물리학 표준모형의 실시간 시뮬레이션 방법을 개발한 연구 두 편을 사전 공개함\n- 우주론 연구진은 여러 선행 연구의 아이디어를 결합해 M이론에서 안정적인 가속 팽창 을 구현하는 모형 가운데 지금까지 가장 단순한 모형을 만듦\n- 모형의 단순한 구조와 완만한 시공간 곡률 덕분에 양자 요동에서 비롯되는 카시미르 힘 을 이례적으로 정밀하게 계산하고 모형의 안정성을 검증할 수 있었음\n- 입자물리학 연구에서는 공간만 격자로 나누고 시간은 연속적으로 유지하면서, \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39445,
+   "title": "4년간 추적한 현대판 노예제, 상황은 더 악화됐다 [영상]",
+   "url": "https://news.hada.io/topic?id=39445",
+   "publishedAt": "2026-12-22T02:40:48+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 전 세계 160개국에서 약 5,000만 명 이 강제 노동, 강제 결혼, 채무 노예제 등으로 자유를 빼앗긴 채 살고 있으며, 최근 두 차례 세계 노예제 지수 조사 사이에 피해자가 1,000만 명 늘어남\n- 파키스탄 벽돌 공장과 인도 채석장에서는 채무 노예제 로 빚이 가족과 다음 세대에까지 이어지며, 온 가족이 일해도 빚이 오히려 불어남\n- 전 세계 강제 노동 사례의 약 3분의 2가 글로벌 공급망 과 연결돼 있으며, 대형 기술 기업조차 반도체와 전기차 배터리에 쓰이는 광물의 원산지를 모두 확인하기 어려움\n- 환경오염과 기후 재난, 전쟁으로 생계 터전\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-21T23:58:20+09:00",
+ "updatedAt": "2026-12-22T03:58:01+09:00",
  "counts": {
-  "items": 39,
-  "candidates": 39,
-  "aiGuess": 21
+  "items": 49,
+  "candidates": 49,
+  "aiGuess": 29
  },
  "status": "ok",
  "gaps": [

@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-23",
+ "window": "2026-12-22 03:00 ~ 2026-12-23 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-22T03:58:01+09:00",
+   "rssUpdated": "2026-12-22T03:39:52+09:00",
+   "entries": 2,
+   "added": 2,
+   "rssOldest": "2026-12-21T18:32:19+09:00",
+   "rssNewest": "2026-12-22T03:39:52+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 39446,
+   "title": "Pi Roam - 에이전트 앱을 함께 만들고 사용하는 공유 작업 공간",
+   "url": "https://news.hada.io/topic?id=39446",
+   "publishedAt": "2026-12-22T03:36:52+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Pi CLI의 유연성 을 터미널에서 데스크톱과 브라우저로 확장해, 업무와 일상에 맞는 에이전트 앱을 만들 수 있음\n- 여러 사람이 함께 쓰는 앱을 개발하는 데 필요한 에이전트 하네스 , 공유 상태와 권한 관리 기능을 기본 제공함\n- 업무 방식에 맞춘 코딩 에이전트 부터 파트너와 공유하는 이메일/캘린더 작업 공간, 자녀와 함께 만드는 게임까지 구현할 수 있음\n- 사용자별로 맞춤 화면과 역할 을 설정해 각자에게 부여된 권한 범위 안에서 협업할 수 있음\n- 현재 알파 단계 인 Pi Roam은 데스크톱 앱이나 서버 로 실행할 수 있으며, 노트북이나 스마트\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39447,
+   "title": "Darktable 5.8.0 - RAW 사진 편집에 아날로그 필름 시뮬레이션 도입",
+   "url": "https://news.hada.io/topic?id=39447",
+   "publishedAt": "2026-12-22T03:39:52+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 필름 노출과 현상부터 광학 인화, 스캔까지 물리적 사진 처리 과정을 재현하는 아날로그 필름 시뮬레이션 모듈을 추가함\n- 새로운 통합 마스크 패널 에서 직접 그린 도형, 색상 채널, 래스터 마스크, AI로 선택한 객체를 자유롭게 조합하고 중첩할 수 있음\n- MCP 서버 를 도입해 AI 에이전트가 원본 이미지를 변경하지 않고 RAW 처리 파이프라인을 제어하고 편집 결과를 확인할 수 있음\n- OpenCL 기반 GPU 가속 과 캐시 활용을 확대했으며, 이미지 10만 장이 포함된 컬렉션의 타임라인 표시 시간이 약 15분에서 수 초로 단축됨\n- 새 라이브러리와 설\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-22T03:58:01+09:00",
+ "counts": {
+  "items": 2,
+  "candidates": 2,
+  "aiGuess": 2
+ },
+ "status": "ok"
+}
