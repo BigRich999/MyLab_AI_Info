@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-24",
+ "window": "2026-12-23 03:00 ~ 2026-12-24 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-23T07:58:01+09:00",
+   "rssUpdated": "2026-12-23T07:01:14+09:00",
+   "entries": 4,
+   "added": 4,
+   "rssOldest": "2026-12-22T16:51:44+09:00",
+   "rssNewest": "2026-12-23T06:57:22+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 39517,
+   "title": "Claude Opus 5.6 API, 데이터 미보관 계약을 맺은 기업도 적용 자격 확인해야",
+   "url": "https://news.hada.io/topic?id=39517",
+   "publishedAt": "2026-12-23T03:31:55+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anthropic은 Claude Opus 5.6 API로 주고받은 입력과 응답을 기본 30일간 보관 하며, 기존 데이터 미보관(Zero Data Retention, ZDR) 계약은 새 모델의 자격 요건을 충족한 기업에만 적용함\n- 이미 30일 보관이 적용되는 표준 API 고객은 별도 조치가 필요 없으며, 개인 요금제 로 Claude나 Claude Code를 쓸 때도 보관 정책은 그대로임\n- 미보관 자격이 없는 기업이 데이터 보관을 끈 채 Opus 5.6을 호출하면 API가 요청을 거부 하며, 데이터 보관이 자동으로 켜지지는 않음\n- Anthropic은 개별 요청만 보면 정상처럼 보이는 공격도 여러 세션의 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39518,
+   "title": "골관절염으로 손상된 관절, 동물실험에서 주사 한 번으로 4~8주 만에 회복",
+   "url": "https://news.hada.io/topic?id=39518",
+   "publishedAt": "2026-12-23T04:31:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- CU Boulder 등 미국 콜로라도주 3개 대학 공동 연구팀은 골관절염이나 부상으로 손상된 동물의 관절에 한 번 주사한 결과 4~8주 만에 관절이 건강한 상태로 돌아왔다고 발표함\n- 미국 식품의약국(FDA)이 이미 승인한 약물을 입자에 담아 관절에 주입하면 수개월간 간헐적으로 방출되도록 설계함\n- 연골이나 뼈에 큰 구멍이 생긴 경우에는 몸속의 세포를 손상 부위로 끌어들여 빈 곳을 채우는 단백질 혼합물을 별도로 개발함\n- 인공관절 치환술을 받은 환자에게서 채취한 세포에서도 재생 효과를 관찰했으나, 2026년 4월 발표 당시 사람을 대상으 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39519,
+   "title": "SpaceX, Starship 16차 비행에서 발사탑 하나로 1단과 2단 모두 회수",
+   "url": "https://news.hada.io/topic?id=39519",
+   "publishedAt": "2026-12-23T06:32:50+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- SpaceX가 Starship 16차 비행 에서 궤도 발사체 역사상 처음으로 한 번의 발사에서 1단 부스터와 2단 우주선을 모두 회수함\n- 1단 Super Heavy는 발사 약 6분 30초 뒤, 2단 Ship 43은 22시간 30분의 비행을 마친 뒤 같은 발사탑의 로봇팔에 안착함\n- Ship 43은 궤도에서 Starlink V3 위성 24기 를 모두 배치하고 지구를 14바퀴째 돌던 중 대기권에 재진입함\n- SpaceX의 초기 점검 결과, Ship 43의 열 차폐 타일 약 1만 9,000개 중 2개만 떨어져 나간 것으로 추정됨\n- Elon Musk는 회수한 두 단의 상태가 모두 양호하며 다시 비행시킬 계획이라고 밝\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39520,
+   "title": "Ask HN: 업무에서 Claude 사용을 중단할 계획인가요?",
+   "url": "https://news.hada.io/topic?id=39520",
+   "publishedAt": "2026-12-23T06:57:22+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Claude가 개발자에게 적대적인 태도를 보여 개인 구독을 해지하는 사람이 많은 듯함\n- Anthropic 매출에서 기업 고객의 API 사용료 가 차지하는 비중이 더 크다면, 업무에서 Claude 대신 Neon이나 Astra를 쓰는 게 효과적인 압박 수단이 될 수 있음\n- Claude 개인 구독을 해지했다면 직장에서도 이런 전환을 시도해 볼 계획인가요?\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-23T07:58:01+09:00",
+ "counts": {
+  "items": 4,
+  "candidates": 4,
+  "aiGuess": 3
+ },
+ "status": "ok"
+}
