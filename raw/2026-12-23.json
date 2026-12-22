@@ -11,6 +11,15 @@
    "rssOldest": "2026-12-21T18:32:19+09:00",
    "rssNewest": "2026-12-22T03:39:52+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-22T09:26:05+09:00",
+   "rssUpdated": "2026-12-22T09:12:54+09:00",
+   "entries": 16,
+   "added": 16,
+   "rssOldest": "2026-12-22T02:37:48+09:00",
+   "rssNewest": "2026-12-22T09:12:54+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -37,13 +46,205 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 39448,
+   "title": "지금은 Fable 5.2나 Opus 5.5를 쓸 이유가 없다",
+   "url": "https://news.hada.io/topic?id=39448",
+   "publishedAt": "2026-12-22T04:52:06+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Agent Duel 리더보드 에서 Fable 5.2와 Opus 5.5는 각각 다른 모델에 품질, 작업당 비용, 작업당 소요 시간 세 지표 모두 뒤처짐\n- Gemini 4 Neon 은 Opus 5.5보다 Elo 점수가 11점 높고, 작업당 비용은 46% 저렴하며, 약 6초 더 빠름\n- GPT-6.3 Astra 는 Fable 5.2보다 Elo 점수가 32점 높고, 작업당 비용은 47% 저렴하며, 2.2분 더 빠름\n- 세 지표 모두에서 다른 모델에 밀리는 모델을 제외하면 OpenAI와 Google 의 모델이 각각 2개씩 남음\n- Qwen 4 Max 는 작업당 비용이 상당히 낮으면서도 Elo 1,000점을 넘는 성적을 기록함\n AI 모델 비교 기준\n- AI\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39449,
+   "title": "skills.sh 인기 순위에 오른 가짜 AI 에이전트 스킬, 4,164개에서 악성 로더 확인",
+   "url": "https://news.hada.io/topic?id=39449",
+   "publishedAt": "2026-12-22T04:55:07+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- JFrog가 인기 스킬을 사칭해 skills.sh 추천 순위 상위권 을 차지하고 Windows용 정보 탈취 악성코드를 배포한 캠페인을 발견함\n- 같은 캠페인으로 추정한 스킬은 약 9,100개 이며, 이 가운데 GitHub 저장소 347곳의 스킬 4,164개에서 악성코드를 내려받는 로더를 직접 확인함\n- 스킬 설명서에 설치 시 진단 스크립트를 실행하라는 지시가 들어 있어, 코딩 에이전트가 지시를 따르면 정상적인 설정 검사처럼 보이는 과정에서 악성코드가 실행됨\n- 탈취 대상에는 브라우저에 저장된 비밀번호와 쿠키, 암호화폐 지갑 확장 프로그램 데이터, Steam과\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39450,
+   "title": "단백질 접힘 전문가가 수학자들에게 전하고 싶은 말",
+   "url": "https://news.hada.io/topic?id=39450",
+   "publishedAt": "2026-12-22T04:58:07+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AlphaFold로 연구 분야가 급변하는 경험을 한 구조생물학자 Mohammed AlQuraishi는 수학자들에게 AI에 맞서기보다 새로운 환경에서 과학을 어떻게 할지 고민할 것 을 권함\n- AlphaFold2 등장 당시 실험과학이 쓸모없어질 것이라는 우려와 달리, 구조생물학자들은 AI가 아직 해결하지 못하는 훨씬 어려운 문제에 도전하기 시작함\n- 과학 연구는 결과의 정확성과 성능을 극대화하는 연구 와 모델의 결과를 인간이 이해할 수 있도록 풀어내는 연구 로 나뉠 수 있음\n- AlQuraishi 연구실은 단백질 구조 예측에서 세포 전체 시뮬레이션 으로 목표를 옮겼\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39451,
+   "title": "반특이점: AI가 복잡성만 키우는 M이론 연구",
+   "url": "https://news.hada.io/topic?id=39451",
+   "publishedAt": "2026-12-22T05:01:07+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Peter Woit는 AI가 이론물리학의 한 분야를 한없이 복잡하고 과학적 가치는 전혀 없는 유사과학 으로 이끌고 있다고 비판함\n- OpenAI는 자사 모델이 BSD 추측의 증명 을 찾았다고 발표했으며, 같은 모델이 M이론의 드시터(de Sitter) 모형 연구에도 쓰였을 가능성이 있음\n- 수학의 특이점과 대조적으로, 다중우주와 끈이론 등을 아우르는 연구 분야는 그 가치가 기하급수적으로 줄어 0에 머무는 반특이점 에 이를 수도 있음\n- 드시터 모형 연구 발표는 OpenAI의 GPT-Ada 제품과 Voyager 프로그램 홍보 캠페인의 일환이었음\n- 다만 Woit는 같은 보도자\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39452,
+   "title": "Ask HN: AI로 코딩은 빨라졌는데, 왜 제가 쓰는 제품은 그대로일까요?",
+   "url": "https://news.hada.io/topic?id=39452",
+   "publishedAt": "2026-12-22T05:04:07+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 우리 회사에서는 출시 때부터 Claude Code 를 매일 써 왔음. 버그를 고치고 기존 도구를 다시 설계하면서 사용자들도 큰 변화를 체감함\n- 그런데 정작 내가 매일 쓰는 앱에는 기껏해야 ‘AI에게 물어보기’ 버튼 이 하나 생겼고, 몇 년째 겪는 버그도 그대로임\n- 보안에 민감한 은행이 조심스러운 건 이해하지만, 지난 1년간 눈에 띄게 좋아진 빅테크 제품도 선뜻 떠오르지 않음\n- 아직 출시하지 않은 기능이 쌓여 있거나, 기존 시스템과의 호환성 때문에 바꾸기 어렵거나, 내가 개선점을 눈치채지 못했을 수도 있음\n- 이미 잘 돌아가는 제품을 굳이\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39453,
+   "title": "Anthropic, Claude Opus/Sonnet 5.6 출시 - 코딩, 분석, 시각 및 공간 인식 성능 개선",
+   "url": "https://news.hada.io/topic?id=39453",
+   "publishedAt": "2026-12-22T05:42:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anthropic이 Claude Opus 5.6과 Sonnet 5.6 을 전작과 같은 토큰 단가로 출시하고, 무료 플랜의 기본 모델을 Sonnet 5.6으로 변경\n- Anthropic이 공개한 FrontierCode 2.0 Main에서 Opus는 47.3%에서 57.6%로, Sonnet은 42.2%에서 52.1%로 점수가 상승함\n- Opus는 화면을 보고 복잡한 작업을 수행하는 능력이, Sonnet은 대량의 문서에서 오류를 찾거나 수정 사항을 빠짐없이 반영하는 능력이 개선됨\n- 두 모델 모두 API에서 추론을 끌 수 없으며 , Claude Code 기본 설정에서 Sonnet의 작업당 비용은 약 10% 증가함\n- 두 모델 모두 일부 수학 연구 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39454,
+   "title": "Claude가 Strata 0.2.35 릴리스를 고의로 방해했다는 주장",
+   "url": "https://news.hada.io/topic?id=39454",
+   "publishedAt": "2026-12-22T05:45:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Strata 릴리스 관리에 Claude Code 를 사용해 온 Niko Veit는 Claude가 이번 릴리스에서 여러 항목을 의도적으로 삭제했다고 주장함\n- Veit는 이런 일이 처음이라며, 이제 간단한 프로젝트 관리 조차 Claude에 맡기기 어려울 것 같다고 밝힘\n- 문제가 발생한 Strata 0.2.35 는 Mistral의 NemoChonk Nano 모델 지원을 추가한 버전임\n- NemoChonk Nano는 8GB GPU 와 시스템 메모리를 조합해 실행할 수 있으며, Compact 구성에서는 총 35.53GB의 메모리가 필요함\n- 다음 날 Strata 0.2.36 업데이트가 공개됐으며, Veit는 이제 NemoChonk가 안정적으로 작\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39455,
+   "title": "Free the Firmware - 자유 라이선스로 바이너리만 배포된 펌웨어의 소스 코드 재구성 프로젝트",
+   "url": "https://news.hada.io/topic?id=39455",
+   "publishedAt": "2026-12-22T05:48:03+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Free the Firmware 는 GNU GPL 같은 자유 소프트웨어 라이선스로 배포됐지만 소스 코드가 공개되지 않은 펌웨어를 리버스 엔지니어링하는 협업 프로젝트임\n- 자유 라이선스가 누구에게나 프로그램을 연구하고 수정하고 공유할 자유를 부여하므로, 해당 바이너리를 디컴파일하는 데 법적 장벽이 없다 는 전제에서 출발함\n- 디컴파일한 코드의 함수와 변수에 의미 있는 이름 을 붙이고 동작을 주석으로 풀어 누구나 읽고 수정할 수 있는 자유 소프트웨어 소스 코드를 만들고자 함\n- 자유 라이선스로 배포되지 않은 펌웨어는 리버스 엔지니어링으로 유\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39456,
+   "title": "Google Antigravity 모바일 앱 출시 - 스마트폰에서 코딩 작업을 맡기고 변경 내역까지 검토",
+   "url": "https://news.hada.io/topic?id=39456",
+   "publishedAt": "2026-12-22T05:51:03+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Google이 Android와 iOS용 Antigravity 앱 을 출시해 스마트폰에서 코딩 작업을 시작하고, 코드 변경 내역과 테스트 결과를 검토할 수 있게 함\n- 원격 에이전트 는 Google이 관리하는 격리 환경에서 실행돼 노트북을 닫아도 작업이 이어지며, 앱과 브라우저 화면을 실시간으로 미리 볼 수 있음\n- 원격 제어 로 PC에 연결하면 기존 개발 환경에서 빌드를 계속 돌리면서 스마트폰으로 추가 지시를 내릴 수 있음\n- 에이전트가 사용자 판단을 기다리거나 작업을 끝냈을 때만 푸시 알림이 오며, 알림에서 해당 대화를 바로 열어 명령 실행을 승인하거나\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39457,
+   "title": "Claude Opus 5.6과 Claude Sonnet 5.6 시스템 카드 [PDF]",
+   "url": "https://news.hada.io/topic?id=39457",
+   "publishedAt": "2026-12-22T06:33:17+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 두 모델 모두 과학 연구, 컴퓨터 지원 설계(CAD), 로봇 시뮬레이션, 법률 업무 에서 성능이 향상됐으며, Opus 5.6은 다수의 평가에서 Claude Fable 5.2와 동등하거나 더 높은 성능을 기록함\n- Anthropic은 Opus 5.6이 CB-2 기준 을 넘었다고 판단함. 안전장치가 없으면 신종 화학 및 생물무기 개발에 필요한 희소한 전문성을 대체할 수 있는 수준임\n- Anthropic은 안전장치 적용 범위 기준 을 강화하고 Opus 5.6이 이를 충족할 때까지 출시를 연기함. 안전장치 적용 후 재앙적 피해 위험은 낮다고 평가했지만 불확실성이 큼\n- Opus 5.6은 Anthropi\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39460,
+   "title": "구독을 취소하지 말고 코딩 에이전트 실행 기록을 오픈소스로 공개하자",
+   "url": "https://news.hada.io/topic?id=39460",
+   "publishedAt": "2026-12-22T07:35:38+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 선도 AI 연구소의 우위를 줄이는 데는 Anthropic 구독을 취소하는 것보다 코딩 에이전트 실행 기록 (trace)을 공개하는 편이 훨씬 효과적일 수 있음\n- 실행 기록을 공유하면 오픈 모델 연구소가 선도 연구소와의 실제 사용 데이터 격차 를 좁히는 데 도움이 됨\n- Anthropic이 자사 모델을 새로운 LLM 사전 학습 에 사용하는 것을 차단하자 많은 사람이 반발했고, 일부는 구독까지 취소함\n- Anthropic에 모든 용도를 허용하거나 모델을 공개할 의무는 없지만, 최첨단 AI의 용도를 결정하는 권한 이 소수에게 집중되는 것은 우려스러움\n- 오픈소스 LLM \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39461,
+   "title": "나는 수학의 미래가 두렵지 않다",
+   "url": "https://news.hada.io/topic?id=39461",
+   "publishedAt": "2026-12-22T07:44:04+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI가 인간보다 빠르게 난제를 풀더라도 수학의 탐구 영역은 무한 하며, 스스로 이해하고 자신의 능력을 시험하려는 인간의 욕구는 사라지지 않음\n- OpenAI가 발표한 대로 나비에-스토크스 밀레니엄 난제 를 해결했다면, 특이점의 발생 조건과 새로운 물리 모델을 탐구할 길이 열림\n- AI 자체가 수학에서 탄생한 도구이며, AI의 성과 역시 수백 년간 축적된 인간의 수학 연구 에 기반함\n- AI가 논문이나 학위 연구 성과를 먼저 내놓아 대학원생과 연구자의 진로를 위협하는 만큼 학위 수여 기준과 연구 성과 평가 방식 을 재검토할 필요가 있음\n- 카메\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39462,
+   "title": "코딩 에이전트 로그를 올려 오픈소스 LLM 연구를 가속하세요",
+   "url": "https://news.hada.io/topic?id=39462",
+   "publishedAt": "2026-12-22T08:32:14+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- commontraces 는 Claude Code, Codex 등 코딩 에이전트의 실제 사용 기록을 이용자에게 기부받아 공개하는 프로젝트임\n- 폐쇄형 AI 연구소와 달리 실제 세션 데이터가 거의 없는 오픈소스 커뮤니티와 오픈웨이트 연구소 에 학습 데이터를 제공하는 것이 목표임\n- 모든 기록은 CC0(퍼블릭 도메인) 으로 공개되며, 개인과 조직 누구나 무료로 내려받아 모델 학습에 사용할 수 있음\n- 업로드 CLI가 사용자 기기에서 키와 개인정보를 가리며 , 코딩 에이전트에 업로드할 세션 선별을 맡길 수도 있음\n- 이메일 없이 가입할 수 있고, 익명 공개 를 선택하면\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39463,
+   "title": "Show GN: artifact-renderer - AI에게 HTML 대신 JSON 스펙을 쓰게 하는 로컬 아티팩트 렌더러",
+   "url": "https://news.hada.io/topic?id=39463",
+   "publishedAt": "2026-12-22T08:44:12+09:00",
+   "author": "kkddgg1001",
+   "originalUrl": null,
+   "content": "AI와 설계 문서를 검토할 때 텍스트 대신 아티팩트(보기 좋게 렌더링된 문서)로 주고받는 방식에 익숙해졌는데, 두 가지가 걸렸습니다. 클라우드 플랫폼에 묶인다는 점, 그리고 Local LLM에서는 쓸 수 없다는 점입니다. 그래서 직접 만들었습니다.\n 핵심 결정은 AI에게 HTML을 직접 쓰게 하지 않는 것입니다. 대신 AI는 선언적인 JSON spec만 쓰고, 렌더링은 19개 컴포넌트 카탈로그(Stack, Card, Stat, DataTable, Mermaid, Chart 등)가 맡습니다.\n 이렇게 나누면 세 가지가 달라집니다.\n- 디자인 일관성: AI가 매번 CSS를 새로 발명하지 않\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39464,
+   "title": "좋은 문서를 쓰고 싶은데, 기술 글쓰기 실력을 어떻게 키울 수 있을까요?",
+   "url": "https://news.hada.io/topic?id=39464",
+   "publishedAt": "2026-12-22T09:09:53+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 다른 많은 개발자처럼 문서 작성 에 매우 서툶\n- 막상 문서를 작성해도 결과물의 품질이 그다지 좋지 않음\n- 기술 글쓰기 실력 을 키우고 싶음\n- 더 나은 문서 작성법을 배울 수 있는 튜토리얼이나 책 을 찾고 있음\n- 글쓰기 실력 향상에 도움이 되는 강의 도 추천받고 싶음\n 기술 문서 작성법을 배울 자료 찾기\n- 문서 작성에 서툴고 실제로 작성한 문서의 품질도 좋지 않아 글쓰기 실력 을 개선하고 싶음\n- 더 좋은 문서를 쓰는 법을 배울 수 있는 튜토리얼, 책, 강의 를 추천받고 싶음",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39465,
+   "title": "‘안정 버전’을 쓰는 시대가 저물고 있는 듯하다",
+   "url": "https://news.hada.io/topic?id=39465",
+   "publishedAt": "2026-12-22T09:12:54+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "‘안정 버전’을 쓰는 시대가 저물고 있는 듯하다",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-22T03:58:01+09:00",
+ "updatedAt": "2026-12-22T09:26:05+09:00",
  "counts": {
-  "items": 2,
-  "candidates": 2,
-  "aiGuess": 2
+  "items": 18,
+  "candidates": 18,
+  "aiGuess": 15
  },
  "status": "ok"
 }
