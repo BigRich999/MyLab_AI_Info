@@ -29,6 +29,15 @@
    "rssOldest": "2026-12-22T11:24:30+09:00",
    "rssNewest": "2026-12-22T22:02:09+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-23T03:57:55+09:00",
+   "rssUpdated": "2026-12-23T02:43:29+09:00",
+   "entries": 8,
+   "added": 8,
+   "rssOldest": "2026-12-22T13:50:59+09:00",
+   "rssNewest": "2026-12-23T02:43:29+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -487,13 +496,109 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 39508,
+   "title": "Show HN: EU의 MiFID II 규정 덕분에 개별 체결 내역까지 무료로 제공하는 주가 API, Sparcero",
+   "url": "https://news.hada.io/topic?id=39508",
+   "publishedAt": "2026-12-22T22:31:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Sparcero는 영국을 포함한 유럽 38개 거래소와 거래 플랫폼이 체결 15분 뒤 공개하는 가격, 수량, 시각을 모아 동일한 JSON 형식으로 무료 제공함\n- 주식 외에 ETF, 채권, 워런트, 옵션, 선물도 지원하며, API 키로 최신 가격부터 개별 체결 내역, 분봉과 일봉까지 조회 가능\n- 대부분의 거래소에 대해 2025년 9~10월부터 모든 체결 내역을 보관해 특정 거래일을 체결 단위로 재생하거나 백테스트에 쓸 수 있음\n- EU 데이터는 상업용 제품에 쓰거나 재배포할 수 있지만, 데이터 자체에 요금을 부과할 수 없음 \n- 영국 데이터를 유료 서비스에 쓰려\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39509,
+   "title": "Show GN: 아이의 서재 - 영유아를 위한 나이별 대출 순위",
+   "url": "https://news.hada.io/topic?id=39509",
+   "publishedAt": "2026-12-22T22:49:54+09:00",
+   "author": "power362",
+   "originalUrl": null,
+   "content": "아이와 도서관에 갈 때 지금 나이에 어떤 책을 빌려주면 좋을지 찾기 어려워서 직접 만든 사이트입니다.\n 도서관 정보나루에서 연령별 대출 순위를 보면 0-5세까지 영유아가 하나로 묶여 있습니다.\n 한살차이가 어느 연령대보다도 큰 차이가 나는 영유아시기인데 너무 격차가 커서 참고할 수가 없었습니다.\n 그래서 이를 한살 단위로 자료를 다시 수집하여 정리한 사이트 입니다.\n 도서관정보나루의 실제 대출 기록을 활용해 어린이책 약 9만 2천 권을 분석했습니다. 0~1세, 2세, 3세처럼 세분화해서 또래가 많이 빌린 책과 해당 나이에서 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39511,
+   "title": "Apple Container - Apple Silicon Mac에서 리눅스 컨테이너를 경량 가상 머신으로 실행 (2025)",
+   "url": "https://news.hada.io/topic?id=39511",
+   "publishedAt": "2026-12-22T23:31:14+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Apple의 container 는 Mac에서 리눅스 컨테이너를 경량 가상 머신(VM) 형태로 만들고 실행하는 명령줄 도구\n- OCI 호환 이미지 를 사용해 표준 컨테이너 레지스트리에서 이미지를 받아 실행하고, 직접 빌드한 이미지를 다른 OCI 호환 앱에서도 실행할 수 있음\n- Swift로 작성했으며, 컨테이너와 이미지, 프로세스의 저수준 관리는 Containerization Swift 패키지가 담당함\n- Apple Silicon Mac이 필요하며, macOS 26에 추가된 가상화와 네트워킹 기능을 활용해 이전 버전의 macOS는 지원하지 않음\n- 같은 메이저 버전에서는 대체로 기존 CLI 스크립\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39512,
+   "title": "Aurora 베타 공개, M1부터 M6까지 애플 실리콘 맥에 리눅스 설치 지원",
+   "url": "https://news.hada.io/topic?id=39512",
+   "publishedAt": "2026-12-23T01:33:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Aurora Silicon이 M1~M6 맥과 A18 Pro를 탑재한 MacBook Neo에 리눅스를 설치할 수 있는 Aurora 베타 를 공개함\n- 맥의 디스플레이, 스피커, Wi-Fi를 리눅스에서 쓸 수 있도록 커널과 드라이버를 수정함\n- 대표 배포판인 Omarchy 외에도 Fedora, Arch Linux ARM, Debian, NixOS와 Ubuntu 기반 에디션을 설치할 수 있음\n- Aurora Silicon의 MacBook Neo 지원 현황에 따르면 GPU 가속과 Touch ID를 포함한 31개 기능이 작동하고 3개는 부분적으로 작동함\n- 애플 실리콘 맥에서 Windows를 직접 부팅할 수 있도록 드라이버도 개발 중임\n 배포판별 설치 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39513,
+   "title": "Bosch, 히트펌프 로컬 조회와 원격 제어용 공식 API 공개",
+   "url": "https://news.hada.io/topic?id=39513",
+   "publishedAt": "2026-12-23T01:36:36+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Bosch Home Comfort Group이 히트펌프를 직접 만든 앱이나 스마트 홈에 연동할 수 있는 비상업용 REST API 2종을 제공함\n- Open Local API 는 인터넷 연결 없이 로컬 네트워크에서 히트펌프의 실시간 데이터를 읽을 수 있지만 설정 변경은 불가능함\n- Open Web API 는 원격으로 실시간 데이터를 조회하고 온도, 운전 모드, 난방 일정을 변경할 수 있음\n- Open Web API의 호출 한도는 읽기와 쓰기를 합쳐 하루 1,000회임\n- 현장에서 히트펌프를 제어하거나 전력 사용량을 제한할 수 있는 상업용 로컬 REST API도 별도로 제공함\n 비상업용 API 연동과 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39514,
+   "title": "Mistral, 과학 연구용 공개 AI와 시뮬레이션 도구를 만드는 연구팀 Mistral Discovery 출범",
+   "url": "https://news.hada.io/topic?id=39514",
+   "publishedAt": "2026-12-23T02:37:29+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Mistral AI가 분야별 과학자와 AI 연구자, 엔지니어를 모아 기초과학 난제를 풀고 그 과정에서 차세대 공개 모델을 개발하는 Mistral Discovery 를 출범시킴\n- 연구자가 소속 기관이나 컴퓨팅 예산에 구애받지 않고 최첨단 AI를 쓸 수 있도록 모델 가중치와 연구 방법론, 데이터셋, 추론 기록을 공개하는 방침\n- Mistral 자체 평가에서 Mistral 5 Nano 는 학생용 노트북 한 대에서 3달러 미만으로 에르되시 문제 풀이 4개를 생성함\n- 물리학 분야에서는 양자 물질의 동적 특성을 예측하는 신경망을 개발하고, 논문과 CUDA 구현을 바탕으로 입자 수\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39515,
+   "title": "양성 질환인 자궁내막증은 암과 어디까지 닮았나?",
+   "url": "https://news.hada.io/topic?id=39515",
+   "publishedAt": "2026-12-23T02:40:29+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 자궁내막과 비슷한 조직이 자궁 밖에서 자라는 자궁내막증 은 양성 질환이지만, 주변 조직을 파고들고 새로운 혈관과 신경을 형성하며 멀리 떨어진 장기에서도 병변을 만들 수 있음\n- 월경혈 역류는 여성의 약 90%에서 일어나지만 자궁내막증은 약 10%에서만 나타나 역류만으로는 발병 과정을 설명하기 어려움\n- 자궁내막증 세포는 암세포처럼 세포 사멸을 피하고, 면역세포가 보내는 사멸 신호를 오히려 생존과 증식에 활용함\n- 일부 난소암과 유전자 돌연변이를 공유하지만, 자궁내막증이 있는 사람의 난소암 절대위험 증가폭은 1.2%포인트 로 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39516,
+   "title": "Astra, SAT 솔버 MARK에 실험 코드 통합 요청 거절",
+   "url": "https://news.hada.io/topic?id=39516",
+   "publishedAt": "2026-12-23T02:43:29+09:00",
+   "author": "neo",
+   "originalUrl": "https://news.ycombinator.com/item?id=51004152",
+   "content": "- SAT 솔버 MARK 개발자가 실험 코드를 기존 솔버에 통합해 달라고 Astra 에 요청했다가 거절당함\n- 개발자는 ChatGPT, DS, GIN과 함께 MARK를 개발한 지 4개월째임\n- 이날 SAT 문제를 다항 시간에 풀 수 있을지 새로운 관점에서 접근할 아이디어를 떠올림\n- AI와 함께 아이디어의 수학적 근거를 검토하고 실험 코드를 작성해 예비 테스트까지 진행함\n- 개발자가 Astra에 통합을 요청하며 업로드한 코드는 이미 작동하는 상태였음\n 네 달간의 협업 끝에 남긴 말\n- MARK 개발자가 Hacker News에 남긴 글 은 “네 달을 함께 작업했는데, 오늘 우리가 맞닥뜨\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-22T22:52:59+09:00",
+ "updatedAt": "2026-12-23T03:57:55+09:00",
  "counts": {
-  "items": 38,
-  "candidates": 38,
-  "aiGuess": 31
+  "items": 46,
+  "candidates": 46,
+  "aiGuess": 34
  },
  "status": "ok",
  "gaps": [
