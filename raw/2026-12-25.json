@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-25",
+ "window": "2026-12-24 03:00 ~ 2026-12-25 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-24T07:51:16+09:00",
+   "rssUpdated": "2026-12-24T06:38:30+09:00",
+   "entries": 9,
+   "added": 9,
+   "rssOldest": "2026-12-23T21:36:05+09:00",
+   "rssNewest": "2026-12-24T06:38:30+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 39573,
+   "title": "GLM-5.4 - Z.ai의 첫 루프 트랜스포머 기반 플래그십 모델 가중치 공개",
+   "url": "https://news.hada.io/topic?id=39573",
+   "publishedAt": "2026-12-24T03:37:30+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Z.ai가 GLM-5.4 가중치 를 Hugging Face에 공개해 로컬 환경에서 직접 모델을 실행할 수 있음\n- Z.ai의 플래그십 모델 중 처음으로 루프 트랜스포머(Loop Transformer) 아키텍처를 적용\n- Z.ai는 GLM-5.4가 매개변수 2조~3조 개 규모의 모델과 견줄 만한 지능 수준에 도달했다고 평가\n- 코드를 기반으로 더 다양한 분야의 문제를 해결하는 ‘범용 코딩(Generalized Coding)’의 출발점으로 GLM-5.4를 제시\n- SGLang, vLLM, TokenSpeed, Transformers 등 4개 프레임워크로 로컬 배포 지원\n 루프 트랜스포머와 범용 코딩\n- GLM-5.4는 Z.ai의 플래그십 모\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39574,
+   "title": "Shellvetica, 폰트 안에서 실행되는 운영체제",
+   "url": "https://news.hada.io/topic?id=39574",
+   "publishedAt": "2026-12-24T03:40:30+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Shellvetica는 TrueType 글자 조형(shaping) 기능으로 폰트 안에서 실행되는 이식성 높은 유닉스 계열 운영체제\n- 폰트 파일 하나 로 배포되며, 설치 후 텍스트 편집기에서 Shellvetica를 글꼴로 선택하면 사용 가능\n- cut , grep 으로 데이터를 처리하고 ed 로 텍스트를 편집할 수 있으며, 파일과 디렉터리 권한도 유닉스 관례를 따름\n- 명령어 앞에 $ 를 붙이고 Enter 키 대신 공백과 역슬래시를 입력해 실행\n- 텍스트 편집기에 따라 세션이 20줄을 넘으면 메모리가 부족해질 수 있음\n 폰트 안에서 돌아가는 유닉스 환경\n- Shellvetica는 TrueType 글자\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39575,
+   "title": "발더스 게이트 II",
+   "url": "https://news.hada.io/topic?id=39575",
+   "publishedAt": "2026-12-24T03:43:30+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 2000년작 Baldur’s Gate II 는 복잡하고 글이 많은 컴퓨터 RPG를 다시 주류로 끌어올렸지만, 전작보다 더 많은 자유를 주려고 온갖 퀘스트를 채워 넣은 덕에 오히려 한가롭게 탐험할 여유는 줄어듦\n- BioWare는 60명 규모의 팀으로 1년 반도 안 돼 이 게임을 완성했으며, 끝없이 불어나는 개발 범위를 감당하다 못해 팀원들이 반기를 들고 배급사까지 개입\n- Final Fantasy VII에 자극받아 동료마다 저마다의 이야기를 부여하고 연애 선택지를 추가했는데, 특히 연애가 개발진의 예상을 뒤엎고 큰 인기를 끌어 이후 서구 컴퓨터 RPG의 관행을 바꿈\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39576,
+   "title": "Show HN: Inferrax - 통합 메모리 약 23 GiB로 95B MoE를 실행하는 Rust와 Metal 4.1 기반 LLM 엔진",
+   "url": "https://news.hada.io/topic?id=39576",
+   "publishedAt": "2026-12-24T04:35:30+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Inferrax 는 Apple Silicon에서 MoE 모델의 가중치 중 필요한 부분만 메모리에 올려 디스크 용량이 46.55 GiB인 Mistral Large 5 95B-A7B를 실행하는 추론 전용 엔진\n- 토큰마다 각 레이어의 전문가 512개 중 10개만 활성화되는 특성을 이용해 필요한 전문가만 SSD에서 읽고 GPU 캐시 크기에 상한을 설정\n- M5 Max 자체 벤치마크에서 MXFP4 양자화와 19 GiB 전문가 캐시를 적용한 결과, 최대 물리 메모리 사용량은 Apple MLX 전체 로딩 시 42.6 GiB에서 23.19 GiB 로 감소\n- 같은 환경에서 MTP를 적용한 토큰 생성 속도는 초당 58.8개에서 91.1개\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39577,
+   "title": "AI가 기후에 미치는 악영향, 기존에 알려진 것보다 크다는 연구 결과",
+   "url": "https://news.hada.io/topic?id=39577",
+   "publishedAt": "2026-12-24T04:38:31+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI가 화석연료 채굴 비용을 낮추고 경제 성장과 소비를 촉진하면서 발생하는 간접 배출량 이 데이터센터 전력 소비에 따른 배출량을 넘어설 수 있음\n- Nature Climate Change에 실린 연구에 따르면 기후 정책이 후퇴하는 최악의 시나리오에서는 향후 15년간 전 세계 온실가스 배출량이 최대 11% 증가 할 수 있지만, 강력한 기후 정책을 시행하면 오히려 감소할 수 있음\n- 미국 일부 데이터센터가 전력망 용량 부족으로 도입하는 저효율 자체 가스 발전기는 전력망에서 전기를 공급받을 때보다 온실가스를 최소 50% 더 배출하는 것으로 추산됨\n- 화\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39578,
+   "title": "Show GN: Somewhere, 2AM - 수달이 되어 낯선 사람과 함께 쉬는 심야 마을 본문",
+   "url": "https://news.hada.io/topic?id=39578",
+   "publishedAt": "2026-12-24T05:12:25+09:00",
+   "author": "cluenode",
+   "originalUrl": null,
+   "content": "새벽 두 시, 누군가 곁에 있었으면 좋겠는데 말을 걸 기운은 없는 날이 있습니다. 그럴 때 다른 사람과 가만히 앉아 있을 수 있는 공간을 만들고 싶었습니다.\n Somewhere, 2AM은 수달이 되어 돌아다니는 작은 웹 마을입니다. 가입이나 설치 없이 PC와 모바일 브라우저에서 바로 들어갈 수 있습니다.\n 마을에서 할 수 있는 일\n- 심야 목욕탕에서 빗소리를 들으며 옆자리 수달에게 귤을 띄워 보내기\n- 불가능한 우체국에서 편지 쓰기\n- 미술관에서 실제 미술 작품 감상하기\n- 2AM FM을 들으며 심야 고속도로 달리기\n- 친구와 포장마차에 들르고 사진관에\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39579,
+   "title": "Show HN: MesmerTools 무료 TTS 생성기 - 내 기기에서 10가지 목소리로 텍스트 읽기",
+   "url": "https://news.hada.io/topic?id=39579",
+   "publishedAt": "2026-12-24T05:33:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- MesmerTools의 무료 TTS 생성기는 브라우저에서 10가지 영어 목소리로 음성을 합성 하며, 가입이 필요 없고 입력한 텍스트가 기기 밖으로 나가지 않음\n- Kokoro-82M의 af_heart 목소리를 증류한 Paradee를 더 경량화한 Heart v4는 압축 모델이 405kB로, WebAssembly 엔진과 발음 변환기를 포함한 최초 다운로드 용량도 0.74MB \n- 개발자가 데스크톱 i7-14700K의 단일 스레드에서 Node로 시험 문장 200개를 합성한 결과, Heart v4의 속도는 실시간의 1,326배로 같은 조건에서 측정한 Paradee v1.1의 73.2배\n- 전용 엔진 pdn v3는 문장 전체를 합성\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39580,
+   "title": "핀란드, 영공 침범이 의심되는 드론 추정 비행체 격추",
+   "url": "https://news.hada.io/topic?id=39580",
+   "publishedAt": "2026-12-24T06:35:29+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 핀란드 공군이 12월 23일 동부 국경을 넘어온 것으로 보이는 비행체 한 대를 F/A-18 호넷 전투기 로 추적해 중부 Pihtipudas 인근에서 격추함\n- 오전 11시 18분 레이더로 국경 통과를 포착한 뒤 11시 43분에 발포 명령을 내리고 11시 55분에 격추함\n- 군 당국은 비행체가 무인기나 미사일일 가능성이 크다고 보지만, 정확한 종류와 출발지는 아직 확인되지 않음\n- 비행체가 거주 지역 상공을 지나지 않아 민간인에게 위험이 없었으며, 당국은 별도 경보를 발령하지 않음\n- 안보 정책 전문가에 따르면 핀란드 영공에서 비행체를 격추한 마지막 사례\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39581,
+   "title": "Anthropic의 새 언어 Rattle, 코드 출처를 추적해 보니 70%가 오픈소스에서 왔다",
+   "url": "https://news.hada.io/topic?id=39581",
+   "publishedAt": "2026-12-24T06:38:30+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Gary Gitton은 Anthropic의 Rattle 저장소 1,328만 줄 중 70.3% 를 오픈소스 이식분 52.0%와 기존 설계 및 형식 명세를 재구현한 18.3%로 분류\n- 새 컴파일러 아키텍처는 전체의 약 5.8%인 77만 3천 줄로, 이 수치에는 Anthropic이 새로 생성한 증명과 테스트, 문서 395만 줄(29.7%)이 포함되지 않음\n- Lean 4 수학 라이브러리 Mathlib4의 번역과 이식 관련 자료 661만 줄을 제외하면 나머지 저장소의 59.2% 가 새로 생성한 증명과 테스트, 문서\n- Mathlib4를 제외한 코드를 외부 저장소 68곳과 대조한 결과, 다른 언어로 다시 작성한 탓에 정규\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-24T07:51:16+09:00",
+ "counts": {
+  "items": 9,
+  "candidates": 9,
+  "aiGuess": 5
+ },
+ "status": "ok"
+}
