@@ -20,6 +20,15 @@
    "rssOldest": "2026-12-23T08:53:37+09:00",
    "rssNewest": "2026-12-23T13:52:16+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-23T22:36:50+09:00",
+   "rssUpdated": "2026-12-23T21:36:05+09:00",
+   "entries": 8,
+   "added": 8,
+   "rssOldest": "2026-12-23T09:22:37+09:00",
+   "rssNewest": "2026-12-23T21:36:05+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -310,13 +319,109 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 39548,
+   "title": "Cloudflare, Responsible AI 페이지에서 고객 데이터를 LLM 학습에 쓰지 않는다는 문구 삭제",
+   "url": "https://news.hada.io/topic?id=39548",
+   "publishedAt": "2026-12-23T14:31:09+09:00",
+   "author": "neo",
+   "originalUrl": "https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/",
+   "content": "- 12월 8일 웹 아카이브 에는 “Cloudflare의 차별점은 대규모 언어 모델(LLM)을 직접 학습하지 않아 고객이 자신의 데이터가 LLM 학습에 쓰일까 걱정할 필요가 없다는 점”이라는 문구가 있었음\n- 다음 기록인 12월 15일 웹 아카이브 에서는 해당 문장이 사라짐\n- Cloudflare가 지금 고객 데이터로 LLM을 학습하고 있다면, 어떤 모델인지 아는 사람이 있나요?\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39551,
+   "title": "Show GN: Rotoscoper - 웹사이트의 모션까지 측정해서 재현하는 에이전트 스킬 (오픈소스)",
+   "url": "https://news.hada.io/topic?id=39551",
+   "publishedAt": "2026-12-23T16:30:53+09:00",
+   "author": "wjdekdls3693",
+   "originalUrl": null,
+   "content": "코딩 에이전트에게 링크를 주고 똑같이 만들어 달라고 하면, 스크린샷은 비슷한데 스크롤하는 순간 달라집니다. 에이전트가 모션 값을 추측하기 때문입니다.\n 그래서 눈대중 대신 측정하게 만들었습니다.\n 원본을 실제 브라우저로 열어 레이아웃(3개 화면 크기), 인트로 프레임, 스크롤 위치, 호버 변화를 측정합니다\n 재현한 페이지도 똑같이 측정해 차이를 표로 뽑고, 에이전트가 그 표를 보고 고칩니다\n Claude Code, Codex, Cursor 등에서 쓸 수 있습니다 (MIT)\n 설치: npx skills add DainoJung/rotoscoper\n 템플릿 하나로 재보니 레이\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39554,
+   "title": "Mistral, 월 74.99달러에 Vibe 사용량을 Pro의 5배로 늘린 Max 요금제 출시",
+   "url": "https://news.hada.io/topic?id=39554",
+   "publishedAt": "2026-12-23T17:31:54+09:00",
+   "author": "neo",
+   "originalUrl": "https://mistral.ai/pricing/",
+   "content": "- Mistral이 AI 에이전트 Vibe를 하루 종일 사용하는 이용자를 위해 월 74.99달러의 Max 요금제 를 선보임\n- CLI, IDE, 웹에서 쓸 수 있는 Vibe 사용량은 Pro의 5배 로, 월 14.99달러인 Pro와 비교해 요금도 약 5배임\n- Max는 Pro보다 응답 속도가 빠르고 사용자가 몰리는 시간대에 우선 접속할 수 있음\n- Pro의 모든 기능을 포함하며, 두 요금제 모두 Mistral 5 Flash와 Nano 모델을 지원함\n- 메시지, 웹 검색, 이미지 생성 한도는 Pro와 Max가 동일함\n Pro와 Max의 공통 기능과 사용 한도\n- Mistral 요금제 비교표 에서 두 요금제의 메시지 한도는 무료\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39555,
+   "title": "Show GN: ops-harness - 여러 프로젝트를 한곳에서 관리하고, AI 에이전트가 맞는 프로젝트를 찾아 작업을 이어 ...",
+   "url": "https://news.hada.io/topic?id=39555",
+   "publishedAt": "2026-12-23T18:05:37+09:00",
+   "author": "y030125",
+   "originalUrl": null,
+   "content": "여러 프로젝트를 폴더 하나(허브)에 등록해 두고 Claude Code나 Codex로 이어서 작업하는 도구입니다. 허브에서 에이전트를 열고 할 일을 말하면, 에이전트가 등록 정보를 보고 맞는 프로젝트를 찾아줍니다.\n [주요 기능]\n 세션을 마무리하면 현재 상태, 결정, 작업 기록이 프로젝트 안의 Markdown 파일 세 개에 남습니다.\n Claude Code로 하던 일을 Codex가 이어받을 수 있고, 반대도 됩니다.\n 마무리할 때 사용자가 바로잡은 점이나 되풀이된 실패를 규칙으로 남길지 묻습니다. 승인하면 규칙이 되고, 이 기능은 끌 수 있습니다.\n 스킬 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39556,
+   "title": "Show GN: SETO - 내가 쓰는 버전이 어떤 취약점에 걸리는지 보여주는 표",
+   "url": "https://news.hada.io/topic?id=39556",
+   "publishedAt": "2026-12-23T18:25:46+09:00",
+   "author": "wenger01",
+   "originalUrl": null,
+   "content": "지금 쓰는 버전에 알려진 취약점이 있는지, 있다면 어느 버전으로 올려야 하는지 한눈에 보고 싶어서 만들었습니다.\n 예를 들어 Next.js를 열면 버전마다 걸리는 취약점 수와 심각도가 표로 나옵니다. 버전을 누르면 취약점 목록과 옮겨 갈 수 있는 버전을 볼 수 있습니다.\n- npm, Maven, PyPI, Go 등의 라이브러리부터 언어, 데이터베이스, 인프라 도구까지 928개\n- 취약점마다 CVSS, EPSS(악용될 확률), CISA KEV(실제 공격에 쓰였는지) 표시\n- 취약점 제목과 요약을 한국어로 제공 (기계 번역, 원문도 볼 수 있음)\n- 로그인 없이 바로 사용, 데\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39558,
+   "title": "Show GN: 포토제니(PhotoJeni) - 각자의 휴대폰에서 함께 찍는 네컷 사진",
+   "url": "https://news.hada.io/topic?id=39558",
+   "publishedAt": "2026-12-23T20:28:11+09:00",
+   "author": "yeongseon",
+   "originalUrl": null,
+   "content": "두 사람이 각자의 휴대폰에서 한 화면에 모여 네컷 사진을 찍을 수 있도록 만든 웹 서비스입니다.\n 초대 링크를 보내면 서로 다른 공간에서도 함께 포즈를 맞추고 사진을 찍을 수 있으며, 완성된 네컷 사진은 각자 저장할 수 있습니다.\n- 앱 설치 및 회원가입 없이 이용\n- 컬러·흑백 및 프레임 선택\n- 배경 제거와 합성은 각자 기기에서 처리\n- 사진과 영상은 서버에 저장하지 않음\n- 마이크 사용하지 않음\n 혼자 테스트하실 때는 휴대폰 두 대로 이용하실 수 있습니다.\n 현재 무료 오픈 베타로 운영 중이며, 하루 이용 횟수에 제한이 있습니다.\n 직접 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39559,
+   "title": "Tell HN: Claude가 내가 하는 일을 모조리 가로막는다",
+   "url": "https://news.hada.io/topic?id=39559",
+   "publishedAt": "2026-12-23T20:34:49+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 직접 개발한 프로토콜과 보드를 퍼징 하려는데, 이제는 Claude의 모든 모델이 요청을 거부함\n- Claude 사용자이자 과거 투자자로서 지금까지의 행보에 화가 나 나도 Claude를 그만 쓰기로 함\n- 전에는 알아보지 않던 가중치 공개 모델 까지 살펴보기 시작함\n- 2027년이 코앞인데 기본적인 작업을 하려고 도구와 씨름해야 할 이유가 있을까? 다른 분들도 답답했던 경험을 털어놓고 함께 속을 좀 풀었으면 함",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39561,
+   "title": "Show GN: JPyRust - Java ↔ Python 브릿지를 같이 고민하며 만들어 갈 개발자를 찾습니다!",
+   "url": "https://news.hada.io/topic?id=39561",
+   "publishedAt": "2026-12-23T21:36:05+09:00",
+   "author": "zmqkf16",
+   "originalUrl": null,
+   "content": "JPyRust는 Java에서 별도의 Python 서버를 실행하지 않고 Python 함수를 호출할 수 있도록 만든 라이브러리입니다.\n Java에서 함수를 호출하면 JNI를 거쳐 Rust로 전달되고, Rust가 관리하는 Python 워커 프로세스에서 실행됩니다. 명령은 파이프로 주고받고, 데이터는 공유 메모리를 사용합니다. Python이 설치되지 않은 환경에서도 첫 초기화 과정에서 CPython을 내려받아 실행할 수 있습니다.\n 처음에는 Java에서 YOLOv8n을 실행할 때마다 Python 프로세스를 새로 띄우는 시간이 아까워서 시작했습니다. 당시 subprocess 방식으로 평균 2,330ms 정도 걸리던 작업을 미리 실행해 둔 Python 워커를 사용하면서 약 6ms까지 줄였습니다.\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-23T14:51:26+09:00",
+ "updatedAt": "2026-12-23T22:36:50+09:00",
  "counts": {
-  "items": 24,
-  "candidates": 24,
-  "aiGuess": 17
+  "items": 32,
+  "candidates": 32,
+  "aiGuess": 22
  },
  "status": "ok",
  "gaps": [
