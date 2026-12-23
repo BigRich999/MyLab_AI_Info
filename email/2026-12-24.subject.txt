@@ -1,0 +1,1 @@
+[AI 트렌드 데일리] 12월 24일 — JetBrains가 '기존 IDE는 사라지고 있다'며 에이전트 중심의 Focus와 IDE CLI를 예고하고 Anthropic은 Claude 5.6부터 JSON 스키마 준수 보장을 거둔 사이
