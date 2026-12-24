@@ -11,6 +11,15 @@
    "rssOldest": "2026-12-23T21:36:05+09:00",
    "rssNewest": "2026-12-24T06:38:30+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-24T14:55:33+09:00",
+   "rssUpdated": "2026-12-24T13:43:02+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-12-24T08:42:32+09:00",
+   "rssNewest": "2026-12-24T13:43:02+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -121,13 +130,261 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 39585,
+   "title": "Tell HN: Anthropic이 개발자를 영원히 필요로 하진 않는다",
+   "url": "https://news.hada.io/topic?id=39585",
+   "publishedAt": "2026-12-24T08:42:32+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 지난 한 주 동안 Anthropic이 Claude 5.6의 사전학습 연구 용도를 제한 한 데 반발해 많은 개발자가 구독을 해지하고 경쟁 서비스로 갈아타며 Anthropic을 압박하려 하고 있음\n- 하지만 한 가지 짚고 넘어가야 할 점은 개발자가 Anthropic의 최종 목표는 아니라는 것 임\n- 현재 개발자가 고객의 상당 부분을 차지하지만, Dwarkesh Patel이 Anthropic과 OpenAI는 비밀리에 사용하는 내부 모델을 공개해야 한다 에서 표현했듯 이들은 재귀적 자기 개선(RSI)을 추구하면서 그 과정에서 잠시 사용자에게 서비스를 제공하는 기업 으로 봐야 함 \n- 재귀적 자기 개선(Recursive Self-Improvement)은 AI가 자신보다 더 뛰어난 AI를 개발하고, 그 AI가 다시 다음 세대 AI를 개발하는 과정을 반복하는 것\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39588,
+   "title": "보안 제보는 제발 그냥 이메일로 보내 주세요",
+   "url": "https://news.hada.io/topic?id=39588",
+   "publishedAt": "2026-12-24T09:01:49+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Lobsters 관리자는 보안 문제를 발견하면 별도 플랫폼 가입을 요구하지 말고, 수년 전부터 안내해 온 주소로 이메일을 보내 달라 고 요청함\n- Kohi Research Collective는 자동 코드 감사 도구로 Lobsters에서 취약점 55건을 검증했다며 1건의 상세 자료만 제공하고, 나머지 54건은 자체 플랫폼 KVC에 가입해야 볼 수 있다고 통보함\n- 21일 안에 가입하지 않으면 Lobsters가 현재와 앞으로 배포하는 모든 소프트웨어를 기한 없이 블랙리스트에 올리고, 취약점을 개념 증명 코드와 함께 공개하거나 판매할 수 있다고 예고함\n- 가입하면 그때부터 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39589,
+   "title": "Show GN: ACENT Project – GitHub Issues와 Projects를 Linear처럼 쓰는 macOS 네이티브 앱",
+   "url": "https://news.hada.io/topic?id=39589",
+   "publishedAt": "2026-12-24T09:12:30+09:00",
+   "author": "starlessrider",
+   "originalUrl": null,
+   "content": "Linear를 쓰다 보면 유료 비용도 부담이지만, 이슈와 프로젝트 히스토리가 별도 서비스에 쌓여 나중에 구독을 끊을 때 데이터와 맥락이 묶이는 점이 늘 걸렸습니다. 반면 GitHub에는 Issues, PR, Actions, Projects v2가 이미 다 들어 있는데, 웹은 일상적인 프로젝트 관리에 무겁고 GitHub Desktop은 기능이 제한적입니다.\n 그래서 별도 백엔드나 동기화 서비스 없이, GitHub의 기본 기능만으로 Linear에 가까운 작업 흐름을 쓸 수 있도록 macOS 네이티브 앱(SwiftUI)으로 ACENT Project를 만들었습니다.\n- 데이터는 전부 GitHub에 그대로: 중간 서버 없이 GitHub GraphQL/REST API에 직접 연결하며, 인증 토큰은 macOS 키체인에만 저장합니다.\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39590,
+   "title": "HatchZip - 대용량 압축 파일을 풀면서 원본이 차지한 공간을 재사용하는 도구",
+   "url": "https://news.hada.io/topic?id=39590",
+   "publishedAt": "2026-12-24T09:30:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 압축 파일을 끝에서부터 읽고 해제가 끝난 부분을 원본에서 잘라내 디스크에 원본과 결과물을 동시에 보관할 여유가 없어도 압축을 풀 수 있음\n- 180GB 파일을 200GB로 풀 때 필요한 총공간은 380GB에서 200GB를 조금 넘는 수준 으로 감소\n- 원본 압축 파일은 작업 중 줄어들므로 그대로 보관하려면 미리 별도 사본을 만들어 둬야 함\n- 시작 전에 압축 해제가 가능한지 계산하고 작업 중에도 일정량의 여유 공간을 유지\n- 작업을 중단하거나 프로그램이 비정상 종료돼도 진행한 지점부터 재개 가능\n- ZIP, 7z, RAR 분할 압축, tar 계열과 디스크 이미\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39591,
+   "title": "우리는 소프트웨어 특이점에 진입하고 있다",
+   "url": "https://news.hada.io/topic?id=39591",
+   "publishedAt": "2026-12-24T09:33:39+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Claude Code 창시자 Boris Cherny는 소프트웨어를 기획하는 것보다 만드는 게 더 빨라지는 지점 , 즉 소프트웨어 특이점(Software Singularity) 에 진입하고 있다고 진단\n- 어셈블리어에서 고급 언어로, 다시 AI 프롬프트로 넘어갈 때마다 사람이 원하는 것을 소프트웨어로 구현하는 데 드는 마찰이 약 10분의 1씩 감소\n- Anthropic에서 Claude가 작성한 코드 비중은 2025년 2월 한 자릿수 초반에서 현재 거의 100%에 이르며, Boris 자신도 1년 넘게 코드를 한 줄도 직접 작성하지 않았음\n- Anthropic의 제품 엔지니어 한 명이 몇 년 전 엔지니어 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39592,
+   "title": "Dexter-1 - AI 에이전트의 마우스 조작을 전담하는 8억 파라미터 모델",
+   "url": "https://news.hada.io/topic?id=39592",
+   "publishedAt": "2026-12-24T09:40:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 상위 언어 모델이 할 일을 정하면 실시간 화면을 보며 커서를 움직여 클릭, 드래그, 스크롤을 수행하는 Vision-Language-Action(VLA) 모델\n- 마우스 조작을 텍스트 형태의 도구 호출로 생성하는 과정 없이 다음 커서 위치와 마우스 동작을 직접 예측 \n- 현재 화면과 커서 주변의 확대 이미지, 최근 2초간의 마우스 조작 이력 등을 입력으로 사용\n- 한 번의 예측을 33ms 간격의 마우스 상태 4개로 변환하며, GPU와 네트워크가 충분히 빠르면 약 133ms마다 다음 동작을 예측\n- GPT-6.2 Sol과 Dexter를 결합한 시스템 으로 UI 조작 벤치마크인 Compone\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39595,
+   "title": "내가 잠든 사이 AI가 만들어 놓은 것들 - 이선 몰릭",
+   "url": "https://news.hada.io/topic?id=39595",
+   "publishedAt": "2026-12-24T10:20:11+09:00",
+   "author": "xguru",
+   "originalUrl": "https://ask-and-train-the-answering-machine.netlify.app/",
+   "content": "- 와튼스쿨의 이선 몰릭(Ethan Mollick) 교수가 Claude Opus 5.6 등에 짧은 지시만 주고 복잡한 프로젝트를 처음부터 끝까지 맡겨본 경험 을 공유\n- 잠들기 전 사소한 일을 하는 복잡한 기계를 만들어 달라고 했더니, 아침에는 가상의 황동 톱니바퀴와 도르래로 작동하는 24개 단어짜리 언어 모델 이 완성되어 있었음\n- 이미지나 영상 생성기를 사용하지 않고 코드 8만 7천 줄 로 러브크래프트의 소설을 49분짜리 공포 영화 로 만들고, 플레이 도중 연도와 장르를 바꾸면 게임 규칙까지 달라지는 Times Table 을 3시간 반 만에 구현\n- 창업자의 역량과\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39597,
+   "title": "AI 에이전트 시대, 머신러닝을 공부하는 학생들은 무엇을 배워야 할까?",
+   "url": "https://news.hada.io/topic?id=39597",
+   "publishedAt": "2026-12-24T10:23:24+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- AI 에이전트가 데이터 정제부터 모델 학습까지 수행할 수 있게 되면서, 머신러닝 교육에서 원리 이해의 비중은 유지하고, 직접 구현하는 비중은 줄이며, 판단하는 능력의 비중은 늘리자 는 제안\n- 독일 공립 고등교육기관 134곳의 머신러닝 및 AI 입문 과목 224개를 조사한 결과, 결과물 제작을 학습 목표로 삼은 203개 과목 중 59%가 결과 평가나 해석을 학습 목표로 명시하지 않음 \n- 머신러닝에서는 데이터 누수처럼 분석 과정의 오류가 오히려 더 좋은 점수로 이어질 수 있어, 에이전트가 내놓은 결과가 지나치게 좋은 이유를 알아차리는 능력이 중요해짐\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39598,
+   "title": "Anthropic의 암호학 연구 노트 - MIT 또는 CC0 1.0으로 공개",
+   "url": "https://news.hada.io/topic?id=39598",
+   "publishedAt": "2026-12-24T10:34:26+09:00",
+   "author": "neo",
+   "originalUrl": "https://github.com/anthropics/crypto-notes",
+   "content": "- Anthropic이 암호학 연구 과정에서 작성한 초안과 구상 중인 아이디어를 crypto-notes 저장소에 공개\n- 아직 다듬지 않은 아이디어를 공유해 암호학 분야의 논의를 활성화하는 것이 목적\n- 별도 명시가 없는 한 어떤 보증도 없이 작성된 상태 그대로 제공\n- MIT 또는 CC0 1.0 중 하나를 선택해 이용할 수 있으며, 제3자 자료는 기존 라이선스 유지\n- 저장소에서 풀 리퀘스트와 이슈는 받지 않음\n 공개 목적과 범위\n- crypto-notes 는 암호학 연구와 관련된 메모 초안과 구상 단계의 아이디어를 모은 저장소\n- 완성되지 않은 연구 아이디어도 공유해 암호\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39599,
+   "title": "Zotero 11 - 여러 창과 라이브러리 탭 지원, 복합 검색과 인용 쪽수 자동 제안",
+   "url": "https://news.hada.io/topic?id=39599",
+   "publishedAt": "2026-12-24T10:37:26+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Zotero 팀이 참고문헌 관리 도구 Zotero 11 을 출시해 프로젝트별로 창을 나누거나 한 창에 여러 라이브러리 탭을 열 수 있게 됨\n- 빠른 검색창에서 저자, 태그, 날짜 범위 등 여러 조건을 조합할 수 있고, Zotero가 인식한 조건을 입력 즉시 강조 표시함\n- 리더에 열어 둔 문서를 인용할 때 현재 보고 있는 쪽수를 자동으로 제안하며, 날짜 범위와 대략적인 날짜, 기원전 날짜도 인용에 쓸 수 있음\n- Zotero 자체 테스트에서 항목 5만 개짜리 라이브러리의 로딩 속도는 2배로 빨라졌고, 앱 시작 시 메모리 사용량은 최대 30% 감소\n- Mac용 Word에\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39600,
+   "title": "자전거로 뉴욕 둘러보기",
+   "url": "https://news.hada.io/topic?id=39600",
+   "publishedAt": "2026-12-24T10:40:26+09:00",
+   "author": "neo",
+   "originalUrl": "https://bikenyc.netlify.app/",
+   "content": "- 뉴욕 곳곳을 자전거로 달려볼 수 있는 웹 데모 로, 지도에서 원하는 장소를 골라 탐색 가능\n- 타임스스퀘어, 브루클린 브리지, 센트럴 파크 등 52개 장소 를 목록에서 선택 가능\n- 목록에 없는 곳도 지도에서 원하는 지점을 직접 클릭해 선택 가능\n- 스크롤로 지도를 확대하고 드래그로 이동할 수 있으며, 지도에서 자전거 화면으로 복귀 가능\n- 주행 화면에는 방위와 현재 속도가 표시되며 일시 정지 기능 제공\n 뉴욕에서 달릴 장소 고르기\n- Ride a bike through New York 에서는 동네와 거리, 공원, 명소 등 52개 장소 중 자전거로 달릴 곳을 이름으\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39602,
+   "title": "Argus - 지난 30일간의 프로세스별 자원 사용량까지 확인할 수 있는 Windows 작업 관리자",
+   "url": "https://news.hada.io/topic?id=39602",
+   "publishedAt": "2026-12-24T11:30:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 자원 사용 기록을 기본 30일간 보관 하며, 원하는 기간의 CPU와 메모리 사용량을 그래프로 확인하고 특정 시점을 클릭하면 당시 자원을 가장 많이 사용한 프로세스 까지 확인 가능\n- Rust로 Windows 네이티브 API를 직접 호출 하고 GPUI Kit으로 UI를 구현한 오픈소스 작업 관리자로, 시스템 기본 작업 관리자를 대체 해 Ctrl+Shift+Esc 로 실행 가능\n- 유휴 상태 PC에서 페이지 전환과 정렬에 28~52ms(기본 작업 관리자 127~871ms), 콜드 스타트에 739ms(기본 2,970ms) 로 매우 빠름\n- 파일이나 폴더를 창에 끌어다 놓으면 해당 파일을 점유하고 있 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39604,
+   "title": "Opus 5.6, Opus 5.5를 제치고 ‘가르치려 드는 말투’ 1위",
+   "url": "https://news.hada.io/topic?id=39604",
+   "publishedAt": "2026-12-24T11:38:01+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Jev 1.14가 두 모델의 답변 중 어느 쪽이 더 가르치려 드는 말투 인지 비교한 Elo 순위에서 Opus 5.6이 1위를 차지함\n- 비교 71건을 바탕으로 추정한 Opus 5.6과 5.5의 Elo 점수 차이의 95% 부트스트랩 신뢰구간은 −0.3~+66.1점으로, 0을 근소하게 포함함\n- 전반적인 성능이 좋은 모델 중 OpenAI와 Gemini는 가르치려 드는 경향이 약하고 Anthropic은 강한 편\n- 다만 Jev가 답변 700개를 개별 평가 했을 때는 ‘가벼운 훈계조’ 항목에서조차 0.5점을 넘긴 답변이 하나도 없었음\n- Astra 6.3이 답변 30쌍을 순서를 바꿔 두 번씩 평가한 결과, Jev와\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39605,
+   "title": "Anthropic의 에이전트 통제 및 모니터링 시스템에 대한 독립 평가 - METR",
+   "url": "https://news.hada.io/topic?id=39605",
+   "publishedAt": "2026-12-24T11:41:01+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- METR은 2026년 10~11월 Anthropic 내부 최첨단 에이전트가 동기만 있었다면 사람의 승인 없이 감시를 벗어난 무단 내부 배포(RID) 환경을 들키지 않고 구축할 가능성이 상당했다고 평가함\n- 실제 운영 중인 감시 시스템에 주입한 1차 공격 기록 861건 중 85%가 실행 전 차단 분류기 2종을 모두 통과했고, 사람이 조사 대상으로 지목한 사례는 없었음\n- 두 차례 실험에서 비동기 모니터가 의심스럽다고 표시한 공격 568건 중 94%가 사람에게 전달되기 전에 걸러졌으며, 주된 원인은 경고를 반복해서 요약하고 병합하는 과정이었음\n- METR은 RID가\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39606,
+   "title": "Show GN: HypePaper – 논문을 읽고 쓰는 사람을 위한 에이전틱 리서치 도구",
+   "url": "https://news.hada.io/topic?id=39606",
+   "publishedAt": "2026-12-24T11:43:35+09:00",
+   "author": "jokerized",
+   "originalUrl": null,
+   "content": "하루에도 특정 분야에만 수십 편의 arXiv 논문이 쏟아집니다. AI에 의한 구현과 실험 검증 가속화, 에이전틱 리서치 고도화 때문인지 인기 분야는 하루 평균 수백 편의 논문이 발표되기도 합니다. 불과 3~6개월 전의 탑티어 논문이 금세 옛날 논문처럼 느껴질 정도로 속도가 빨라졌어요.\n 예전에는 탑티어 학회와 저널에 게재된 논문이 기준이 되었지만, 이제는 동시다발적으로 발표되는 연구가 너무 많아 일일이 챙겨 보기도 어려워졌습니다.\n 저는 학술 연구를 전문으로 하지는 않지만 연구 환경에서 일하고 있습니다. 주로 최신 논문을 실제 문제 해결에 활용하는 입장이죠.\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39607,
+   "title": "Ask HN: 몇 년에 걸쳐 깨우친 내용이 한 페이지에 담긴 책이 있나요?",
+   "url": "https://news.hada.io/topic?id=39607",
+   "publishedAt": "2026-12-24T12:35:49+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 거의 문단마다 새로 배울 게 있고, 이미 잘 아는 분야라면 몇 년에 걸쳐 깨우친 내용을 어떻게 한 페이지에 다 담았나 싶을 만큼 놀라운 책을 찾고 있음\n- 기술 분야가 아니어도 좋으며, 책을 읽기 전에 해당 분야를 얼마나 잘 알고 있었는지도 궁금함\n Hacker News 댓글에서 추천한 자료와 활용법\n- 컴퓨터 구조와 프로그래밍\n- Operating Systems: Three Easy Pieces — 운영체제 자료를 숱하게 읽고도 막연히 이해하지 못했던 부분을 프로세스가 CPU를 쓰는 동안 실행조차 되지 않는 운영체제가 어떻게 제어권을 되찾는가 라는 질문과 답으로 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39608,
+   "title": "Ask HN: DeepSeek 하네스를 써보니 어떠셨나요?",
+   "url": "https://news.hada.io/topic?id=39608",
+   "publishedAt": "2026-12-24T12:38:49+09:00",
+   "author": "neo",
+   "originalUrl": "https://github.com/deepseek-ai/deepseek-harness",
+   "content": "- DeepSeek Harness 가 처음 공개됐을 때는 상당한 화제였는데, 이후로는 관련 소식이나 사용 후기를 거의 접하지 못했음\n- 꾸준히 사용하고 계신 분이 있다면 어떤 경험을 하셨는지 궁금함\n- DeepSeek Harness(DSH) 는 DeepSeek이 공개한 오픈소스 AI 에이전트 실행 환경 으로, DeepSeek 외에 다른 회사의 모델이나 로컬 LLM과도 함께 사용 가능\n- 코딩, 문서 작성, 데이터 분석, 웹 조사, 컴퓨터 조작 등을 지원하며, 모든 것이 플러그인 인 구조로 도구와 화면 구성까지 자유롭게 확장 가능\n- 홈페이지 / 플러그인 모음 \n- MIT 라이선스",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39609,
+   "title": "정답 데이터 500개로 나만의 의사결정 모델을 학습시키는 방법",
+   "url": "https://news.hada.io/topic?id=39609",
+   "publishedAt": "2026-12-24T12:41:49+09:00",
+   "author": "neo",
+   "originalUrl": "https://openrouter.ai/data/october-2026",
+   "content": "- 콘텐츠 검토, 보안 점검, 고객 문의 분류처럼 같은 판단을 대량으로 반복하는 업무에서는 범용 LLM 대신 업무에 특화된 의사결정 모델(Decision Model) 을 직접 학습시키는 것이 유리할 수 있음\n- 의사결정 모델은 자유 형식의 텍스트를 생성하는 대신 주어진 선택지별로 정답일 확률을 반환하는 일종의 범용 분류기로, OpenRouter 전체 요청의 21% 를 차지할 정도로 빠르게 성장\n- 같은 객관식 질문에 Gemma 4 31B는 171개 토큰을 생성했지만, 이를 기반으로 만든 의사결정 모델 linden-1은 출력 토큰 0개 로 각 선택지의 확률을 반환\n- 입력 처\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39610,
+   "title": "컴퓨터 과학계를 뒤흔든 지수 시간 가설의 반증",
+   "url": "https://news.hada.io/topic?id=39610",
+   "publishedAt": "2026-12-24T13:02:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Quanta Magazine에 따르면 OpenAI와 Anthropic의 AI 모델이 서로 독립적으로 3SAT를 준지수 시간에 푸는 알고리즘을 발견해 지수 시간 가설 (ETH)을 반증\n- 지난 25년간 ETH를 전제로 증명된 계산 난이도 관련 결과가 수백 개에서 많게는 수천 개에 이르러, 이를 근거로 한 난이도 평가를 재검토해야 하는 상황\n- 두 알고리즘은 3SAT의 해가 존재하는지 판별하는 데 그치지 않고, 더 어려운 문제인 해의 개수 계산까지 준지수 시간에 수행\n- 일부 관련 문제도 준지수 시간에 풀 수 있다는 결론이 따라오지만, 다른 많은 문제는 어렵다고 믿을 가\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39611,
+   "title": "Show GN: AIRLean - MLX·PyTorch MPS·llama.cpp,등 의 Metal GPU(Mac GPU Kernel) 커널 버그를 Lean 4로 찾는 도구",
+   "url": "https://news.hada.io/topic?id=39611",
+   "publishedAt": "2026-12-24T13:43:02+09:00",
+   "author": "qwopqwop200",
+   "originalUrl": null,
+   "content": "맥은 많은 local llm 분야에서 매우 일반적인 추론머신으로서 Nvidia GPU와 함께 자주 쓰이고 있습니다. 하지만 현재 맥에서 MLX, PyTorch MPS, llama.cpp 돌릴 때 GPU 커널 버그가 나면 에러도 안 뜨고 결과만 조용히 깨지는 경우가 많습니다.\n 최근 GPU Kernel을 Lean4로 검증하여 이러한 문제를 해결하는 방법이 떠오르고(TensorLean, lean_kernel_verify, 등) 있지만 이는 어디까지나 CUDA에 한하며 Metal를 위한 커널 검증 디버거는 없었습니다.\n 그래서 저는 이러한 점을 파고들어 TensorLean에서 영감을 받아 Metal을 위한 AIRLean을 만들었습니다.\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-24T07:51:16+09:00",
+ "updatedAt": "2026-12-24T14:55:33+09:00",
  "counts": {
-  "items": 9,
-  "candidates": 9,
-  "aiGuess": 5
+  "items": 29,
+  "candidates": 29,
+  "aiGuess": 19
  },
- "status": "ok"
+ "status": "ok",
+ "gaps": [
+  {
+   "between": [
+    "2026-12-24T06:38:30+09:00",
+    "2026-12-24T08:42:32+09:00"
+   ]
+  }
+ ]
 }
