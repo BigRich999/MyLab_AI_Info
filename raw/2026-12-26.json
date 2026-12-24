@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-26",
+ "window": "2026-12-25 03:00 ~ 2026-12-26 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-25T07:47:02+09:00",
+   "rssUpdated": "2026-12-25T05:35:04+09:00",
+   "entries": 4,
+   "added": 4,
+   "rssOldest": "2026-12-24T17:32:55+09:00",
+   "rssNewest": "2026-12-25T05:35:04+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 39640,
+   "title": "AMD RDNA3 GPU용 Metal 드라이버를 갖춘 Arm 해킨토시",
+   "url": "https://news.hada.io/topic?id=39640",
+   "publishedAt": "2026-12-25T03:36:15+09:00",
+   "author": "neo",
+   "originalUrl": "https://github.com/geerlingguy/windfall",
+   "content": "- Jeff Geerling이 Apple Silicon 없이 Thelio Astra 워크스테이션에서 macOS 27을 직접 부팅하고 Raspberry Pi 5에서도 가상화 없이 macOS를 구동함\n- 직접 개발한 Arm용 Metal 드라이버 Windfall 로 Apple이 지원한 적 없는 일부 RDNA3 GPU를 비롯해 여러 세대의 AMD 외장 GPU를 활용할 수 있음\n- XNU 커널의 64코어 제한을 수정해 128코어 중 126개를 활성화하고, HPL 벤치마크의 CPU FP64 연산에서 Linux의 128코어와 대등한 성능을 기록함\n- Thelio Astra에 장착한 Radeon RX 6700 XT는 Geekbench Metal 연산에서 M4 Pro를 앞섰고, Raspberry\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39641,
+   "title": "Warn HN: Vultr 서버 한 대에 사흘째 접속 불가, 고객 지원팀은 묵묵부답",
+   "url": "https://news.hada.io/topic?id=39641",
+   "publishedAt": "2026-12-25T03:39:15+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Vultr 이용자 한 명이 운영 중인 프로덕션 서버 약 5대 중 1대에 사흘째 네트워크로 접속하지 못하는 상황\n- 웹 콘솔로는 접속할 수 있지만 인스턴스가 DHCP로 IP 주소를 할당받지 못함\n- 지원 티켓을 여러 건 제출했지만 답변이나 설명은 전혀 없고 인스턴스 요금은 계속 부과됨\n- 이용자는 며칠 전 Vultr가 진행한 싱가포르 리전 유지보수와 관련이 있을 것으로 추측함\n- 이용자는 장애 자체보다 사흘간 고객 지원팀이 아무런 응답도 하지 않은 점을 더 큰 문제로 보고 다른 업체로 이전 중\n 웹 콘솔로는 접속되지만 IP 주소 할당 실패\n- Vultr에서\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39642,
+   "title": "오픈소스 AI 지지자들, 워싱턴 정책 공방 앞두고 결집",
+   "url": "https://news.hada.io/topic?id=39642",
+   "publishedAt": "2026-12-25T04:32:42+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.semafor.com/article/12/04/2026/hugging-faces-ceo-on-jensen-huang-china-and-the-future-of-open-source-ai",
+   "content": "- AI 연구자와 비영리 단체, 기술 기업들이 새로 출범할 미국 의회에 오픈소스 AI의 가치를 알리고 규제 대안을 제시하기 위해 연합을 구성 중\n- 핵심 우군인 Nvidia와 Jensen Huang이 조사와 의회 감시를 받는 가운데, 막대한 자금력을 갖춘 Anthropic과 OpenAI의 정책 영향력에 맞서려는 움직임\n- 이들이 반대하는 TRACE Act 는 중국 등 미국 적대국의 특정 AI 모델을 올리거나 내려받는 이용자의 신원을 플랫폼이 확인하도록 하는 초당적 하원 법안\n- Hugging Face CEO Clément Delangue는 AI 기술 자체보다 위험한 용도를 규제해야 한다 는 입장\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39643,
+   "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
+   "url": "https://news.hada.io/topic?id=39643",
+   "publishedAt": "2026-12-25T05:35:04+09:00",
+   "author": "neo",
+   "originalUrl": "https://gvisor.dev/docs/tutorials/docker-in-gvisor/",
+   "content": "- 작업마다 설치할 패키지와 실행할 도구가 달라지는 에이전트에는 Firecracker가, 도구 구성이 고정돼 있고 gVisor에서 테스트를 통과했다면 gVisor가 적합함\n- Firecracker는 독립된 Linux 커널에서 Docker Compose를 그대로 실행할 수 있지만, 시스템 호출을 사용자 공간에서 처리하는 gVisor에서는 별도의 Docker 설정 이 필요함\n- gVisor는 KVM을 쓸 수 없는 클라우드 VM에서도 동작하며, Kubernetes에 런타임으로 적용하거나 운영 환경에서 NVIDIA GPU를 사용하기에 유리함\n- E2B는 하드웨어 가상화로 호스트 접근 경로를 좁힌 Firecracker를\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-25T07:47:02+09:00",
+ "counts": {
+  "items": 4,
+  "candidates": 4,
+  "aiGuess": 3
+ },
+ "status": "ok"
+}
