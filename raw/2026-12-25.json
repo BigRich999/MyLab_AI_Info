@@ -29,6 +29,15 @@
    "rssOldest": "2026-12-24T12:41:49+09:00",
    "rssNewest": "2026-12-24T22:40:16+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-25T03:58:12+09:00",
+   "rssUpdated": "2026-12-25T02:36:30+09:00",
+   "entries": 4,
+   "added": 4,
+   "rssOldest": "2026-12-24T14:41:09+09:00",
+   "rssNewest": "2026-12-25T02:36:30+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -595,13 +604,61 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 39636,
+   "title": "네덜란드 법원, Meta 스마트 안경 판매 금지와 개인정보 처리 제한 명령",
+   "url": "https://news.hada.io/topic?id=39636",
+   "publishedAt": "2026-12-24T22:43:16+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 암스테르담 법원이 Meta Platforms Technologies Ireland에 직접 또는 제3자를 통해 네덜란드 일반 소비자에게 Meta 스마트 안경을 판매하는 행위 를 금지함\n- 별도 가처분 판결에서는 Meta Platforms Ireland가 안경으로 수집한 네덜란드 거주자의 개인정보를 유효한 법적 근거 없이 처리하지 못하도록 명령함\n- 일반 사진과 동영상 촬영 시에는 LED가 깜빡이지만, AI 비서가 질문에 답하기 위해 주변을 촬영할 때는 LED가 켜지지 않음\n- 법원은 사용자가 직접 촬영과 업로드를 결정하더라도 기기 설계와 기본 설정을 결정하는 Meta의 개인정보\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39637,
+   "title": "앱 스토어 없이도 소프트웨어 천국이었던 PalmPilot",
+   "url": "https://news.hada.io/topic?id=39637",
+   "publishedAt": "2026-12-24T23:32:40+09:00",
+   "author": "neo",
+   "originalUrl": "https://archive.org/details/ultimate-cd",
+   "content": "- Palm이 자체 앱 스토어를 열기까지는 12년이 걸렸지만, PalmPilot 출시 2년 만에 활동 중인 개발자가 7,000명을 넘어섬\n- PC에서 앱을 내려받아 직렬 케이블로 옮기던 시절, 책 한 권에 딸린 CD-ROM 한 장에 PalmOS 앱 3,100개가 들어갈 만큼 소프트웨어가 풍부했음\n- 취미로 시작한 앱 자료실이 여러 모바일 플랫폼을 아우르는 대형 유통사로 성장해, 오늘날 Apple과 비슷한 20~30%의 판매 수수료를 받기도 함\n- Apple의 App Store는 기기에서 직접 앱을 구매하고 설치하는 방식을 정착시키고, 출처가 불분명한 사이트에서 앱을 구하는 위험도\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39638,
+   "title": "Tell HN: 메리 크리스마스",
+   "url": "https://news.hada.io/topic?id=39638",
+   "publishedAt": "2026-12-25T02:33:30+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Ken Shirriff의 1980년대 크리스마스 멜로디 칩 역공학 글을 바탕으로 가상 UM66T의 멜로디 ROM과 음계 ROM 을 재구성함\n- 멜로디 ROM은 워드당 6비트 로, 음높이에 4비트, 음 길이(8분음표, 4분음표, 2분음표)에 2비트를 사용함\n- 시작과 반복 코드 사이에 Jingle Bells, Santa Claus Is Coming to Town, We Wish You a Merry Christmas 세 곡을 순서대로 수록함\n- 음계 ROM에는 G4 부터 C6 까지 각 음의 LFSR 초기값과 시프트 횟수 N , 32768 / N 으로 계산한 출력 주파수, 센트 단위의 음정 오차를 정리함",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39639,
+   "title": "Home Assistant의 SmartThings 연동에 유료 API 요금제 도입 - 무엇이 바뀌고 어떻게 해야 하나",
+   "url": "https://news.hada.io/topic?id=39639",
+   "publishedAt": "2026-12-25T02:36:30+09:00",
+   "author": "neo",
+   "originalUrl": "https://blog.smartthings.com/smartthings-updates/smartthings-api-additional-details-for-developers-and-business-partners/",
+   "content": "- SmartThings가 2026년 12월 15일부터 Home Assistant 연동에 유료 API 요금제 를 의무화하고, 개인 사용자에게는 Developer Plan 가입을 요구함\n- 12월 2일 새 연동이 도입된 뒤 기존 연동이 작동하는 약 2주 안에 전환해야 기기 연결이 끊기지 않음\n- 기존 연동을 삭제하고 다시 설정하면 기기와 자동화 설정은 그대로 유지됨\n- Developer Plan은 출시 시점에 일부 국가에서만 가입할 수 있지만, 기존 연동 종료일은 가입할 수 없는 국가에도 동일하게 적용됨\n- Developer Plan의 API 호출 한도는 계정당 월 10만 회로, 한도에 도달하면 Home Ass\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-24T22:42:03+09:00",
+ "updatedAt": "2026-12-25T03:58:12+09:00",
  "counts": {
-  "items": 47,
-  "candidates": 47,
-  "aiGuess": 34
+  "items": 51,
+  "candidates": 51,
+  "aiGuess": 35
  },
  "status": "ok",
  "gaps": [
