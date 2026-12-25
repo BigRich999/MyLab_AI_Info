@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-27",
+ "window": "2026-12-26 03:00 ~ 2026-12-27 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-26T07:46:52+09:00",
+   "rssUpdated": "2026-12-26T06:36:34+09:00",
+   "entries": 7,
+   "added": 7,
+   "rssOldest": "2026-12-25T20:32:55+09:00",
+   "rssNewest": "2026-12-26T06:36:34+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 39695,
+   "title": "Coinbase가 회사 자금 도난을 확인했지만 피해액은 밝히지 않음",
+   "url": "https://news.hada.io/topic?id=39695",
+   "publishedAt": "2026-12-26T03:32:05+09:00",
+   "author": "neo",
+   "originalUrl": "https://x.com/CoinbaseSupport/status/2136434487609184487",
+   "content": "- Coinbase가 암호화폐 거래 플랫폼의 버그를 악용한 회사 자금 탈취 사실을 공식 발표 로 확인함\n- 당초 보도된 약 8,000만 달러는 암호화폐 출금액 으로, 전액이 이번 취약점과 관련됐는지는 확인되지 않음\n- 출금된 자산은 이후 약 38,000 ETH와 1,870만 DAI로 교환된 것으로 알려짐\n- Coinbase는 도난당한 금액이 회사 보유 현금의 일부이며 고객 자금과 계정에는 피해가 없다 고 밝힘\n- 취약점 패치를 마쳤으며 자금을 탈취한 이들을 추적하고 피해 자금 회수를 추진 중\n 약 8,000만 달러의 출금액과 실제 피해액\n- 최초 보도에 따르면 동일한 주체가\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39696,
+   "title": "Ask HN: Anthropic은 모델 학습에 데이터 사용을 거부한 사용자의 Claude 이용 기록도 강화학습 환경 구...",
+   "url": "https://news.hada.io/topic?id=39696",
+   "publishedAt": "2026-12-26T04:33:10+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.anthropic.com/legal/privacy",
+   "content": "- Anthropic 개인정보 처리방침 제10조에 따르면 입력과 출력을 모델 학습을 제외한 서비스 개선과 연구 에 쓸 수 있음\n- 제2조에 따르면 계정 설정에서 거부하지 않는 한 입력과 출력을 Anthropic AI 모델 학습과 개선에 쓸 수 있음\n- 모델 학습에 내 데이터를 쓰지 않도록 설정해도 내가 다룬 문제와 ‘비슷한’ 문제를 풀기 위한 강화학습 환경을 만드는 데 내 이용 기록을 쓸 수 있는지 궁금함\n- 그렇다면 Anthropic이 20달러와 200달러짜리 구독 요금제의 비용을 일부 부담하는 이유도 설명될 듯함",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39697,
+   "title": "Inference Cooperative - 회원이 함께 운영하는 AI 추론 서비스",
+   "url": "https://news.hada.io/topic?id=39697",
+   "publishedAt": "2026-12-26T04:36:10+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Inference Cooperative는 회원이 공유 인프라의 운영 방침을 함께 정하는 AI 추론 프로젝트\n- 회원은 차등 책정된 회비 를 내고 AI 채팅과 API를 이용할 수 있음\n- 월별 기본 제공량과 크레딧 팩이 있으며, 회비 납부를 중단했을 때의 이용 조건도 안내함\n- 게이트웨이와 채팅 서버, 각 모델 제공자가 어떤 데이터를 보관하는지 구분해 안내함\n- 비영리 단체 Metagov가 재정 후원 기관을 맡고 Open Collective를 통해 운영 자금을 조달함\n 회원이 함께 결정하는 AI 인프라 운영\n- Inference Cooperative는 더 윤리적인 AI 추론 서비스 제공을 목표로 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39698,
+   "title": "Freenet 1.0 - 사용자가 함께 앱을 호스팅하는 탈중앙 웹",
+   "url": "https://news.hada.io/topic?id=39698",
+   "publishedAt": "2026-12-26T05:34:45+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Freenet 창립자 Ian Clarke가 별도 서버 없이 실시간 앱을 운영 할 수 있는 탈중앙 웹 플랫폼 Freenet 1.0 출시를 발표함\n- 각 노드가 대역폭과 저장 공간, 연산 능력을 나눠 제공하며, 앱 사용자가 늘수록 데이터를 저장하고 제공하는 노드도 늘어나는 구조\n- 앱을 만들었다는 이유만으로 개발자가 사용자를 통제할 권한을 갖지는 않음\n- 1.0부터 이미 배포한 앱과의 하위 호환성 을 유지하면서 개발 인터페이스를 개선하기로 함\n- 네트워크를 1년간 운영했지만 여전히 실험적인 부분이 많아, 더 많은 사용자가 참여해야 드러나는 문제 를 찾고 해결\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39699,
+   "title": "Roc은 입출력을 호스트에 맡기는 sans-io 언어",
+   "url": "https://news.hada.io/topic?id=39699",
+   "publishedAt": "2026-12-26T05:37:44+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.roc-lang.org",
+   "content": "- 함수형 언어 Roc 에서는 시계, 파일, 소켓에 임의로 접근할 수 없으며 , 이런 자원을 쓰려면 호스트가 플랫폼을 통해 제공하는 함수를 호출해야 함\n- 컴파일러가 순수 함수에서 부수 효과가 있는 함수를 호출하지 못하게 막아, 핵심 로직과 입출력을 분리하는 sans-io 프로그래밍 모델 에 잘 맞음\n- 실제 호스트를 시뮬레이터로 교체하면 애플리케이션 코드를 바꾸지 않고도 시간, 난수, 네트워크 동작을 통제해 결정론적 테스트가 가능함\n- 횡단보도 신호등 예제에서는 순수 함수가 시간을 재는 대신 필요한 대기 시간을 반환해, 실제로 기다리지\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39700,
+   "title": "Tell HN: Bitbucket이 수년 전 만든 내 저장소들을 예고 없이 삭제함",
+   "url": "https://news.hada.io/topic?id=39700",
+   "publishedAt": "2026-12-26T06:33:34+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 2012년부터 취미로 진행한 프로젝트가 여러 개 있었음\n- 몇 년간 로그인하지 않은 건 내 잘못이지만, 오늘 확인해 보니 저장소가 모두 삭제된 상태 였음\n- 받은편지함에는 저장소 삭제를 예고하는 이메일 이 한 통도 없었음\n- 고객 지원팀에는 연락조차 닿지 않아 아무 도움도 받지 못함",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39701,
+   "title": "IBM OS/2 v2.x용 Windows 3.1 소스 코드",
+   "url": "https://news.hada.io/topic?id=39701",
+   "publishedAt": "2026-12-26T06:36:34+09:00",
+   "author": "neo",
+   "originalUrl": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+   "content": "- 인터넷 아카이브에 IBM OS/2 v2.x용 Windows 3.1 소스 코드 가 등록됨\n- 자료 제목에는 IBM과 Microsoft 가 함께 표기됨\n 소스 코드 다운로드\n- IBM OS/2 v2.x Windows 3.1 source code - 인터넷 아카이브에서 무료 다운로드 로 제공",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-26T07:46:52+09:00",
+ "counts": {
+  "items": 7,
+  "candidates": 7,
+  "aiGuess": 3
+ },
+ "status": "ok"
+}
