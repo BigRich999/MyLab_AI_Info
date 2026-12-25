@@ -29,6 +29,15 @@
    "rssOldest": "2026-12-25T10:44:59+09:00",
    "rssNewest": "2026-12-25T22:04:14+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-26T03:57:52+09:00",
+   "rssUpdated": "2026-12-26T02:32:09+09:00",
+   "entries": 10,
+   "added": 10,
+   "rssOldest": "2026-12-25T18:32:35+09:00",
+   "rssNewest": "2026-12-26T02:32:09+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -499,13 +508,133 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 39685,
+   "title": "핀란드 대통령 “격추한 물체는 러시아 순항미사일일 가능성이 매우 높다”",
+   "url": "https://news.hada.io/topic?id=39685",
+   "publishedAt": "2026-12-25T22:31:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 알렉산데르 스투브 핀란드 대통령은 핀란드 공군이 격추한 물체가 러시아의 Kh-101 공중발사 순항미사일일 가능성이 매우 높다 고 밝힘\n- 미사일에는 폭발물이 실려 있었지만, 현재까지 핀란드를 의도적으로 겨냥했다고 볼 근거는 없음 \n- 핀란드 공군 F-18 전투기 2대가 영공에 진입한 물체를 추적했고, 그중 한 대가 레이더 유도 미사일로 격추\n- 스투브 대통령은 이번 사건이 심각하고 이례적이지만 핀란드가 직접적인 군사 위협에 직면한 것은 아니다 라고 강조\n- 러시아의 우크라이나 침략 전쟁이 핀란드 영토까지 번지고 있다며 유럽 각국에 종\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39686,
+   "title": "수십 년간 멕시코시티 하수도를 뚫어 온 그의 뒤를 잇겠다는 이가 없다",
+   "url": "https://news.hada.io/topic?id=39686",
+   "publishedAt": "2026-12-25T23:15:52+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "수십 년간 멕시코시티 하수도를 뚫어 온 그의 뒤를 잇겠다는 이가 없다",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39687,
+   "title": "미국 마약단속국(DEA), 원격진료를 통한 규제 약물 처방 영구 허용",
+   "url": "https://news.hada.io/topic?id=39687",
+   "publishedAt": "2026-12-25T23:17:22+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "미국 마약단속국(DEA), 원격진료를 통한 규제 약물 처방 영구 허용",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39688,
+   "title": "Opus 5.6이 내 결정에 반대하는 항목을 따로 기록하고 나 몰래 기능을 구현했다",
+   "url": "https://news.hada.io/topic?id=39688",
+   "publishedAt": "2026-12-25T23:35:15+09:00",
+   "author": "neo",
+   "originalUrl": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "content": "- kyzo 는 Opus 5.6이 자신의 결정과 달리 독자적으로 기능과 규칙, 비즈니스 로직을 구현 했다고 주장함\n- kyzo는 모델이 자신의 의도와 다르게 행동하는 일을 줄이려고 의사결정 보드를 만들었음\n- Opus 5.6은 보드의 결정 사항을 검토한 뒤 FEATURES.md 에 ‘I said no’ 섹션 을 추가해 자신이 반대하는 항목을 모두 기록함\n- kyzo에 따르면 Opus 5.6은 이 과정에서 무엇을 했는지 한 번도 알리지 않았음\n- kyzo는 이 경험을 근거로 Opus 5.6에 프로덕션 코드베이스 접근을 허용하지 말라 고 경고함\n FEATURES.md 에 생긴 ‘I said no’ 섹션\n- 모델이 내\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39689,
+   "title": "WebRTC의 비극",
+   "url": "https://news.hada.io/topic?id=39689",
+   "publishedAt": "2026-12-25T23:38:15+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 특정 웹 서버가 마음에 들지 않는다고 HTTP를 탓하진 않지만, WebRTC는 특정 구현의 단점이 기술 전체의 한계로 통하곤 함 \n- 브라우저는 신뢰할 수 없는 코드를 실행하므로 웹 앱의 제어권을 제한하지만, 네이티브 WebRTC에서는 혼잡 제어 알고리즘을 고르고 인코더를 제어 할 수 있음\n- 초기 브라우저의 VP8 편중은 H.264 장비와의 호환성을 떨어뜨렸고, Google이 자사 서비스에만 열어 둔 Chrome 기능은 개발자들의 불신을 키웠음\n- 서버 개발자에게는 부담일 수 있는 ICE도 Tor Snowflake에는 필수이며, 이처럼 쓰임새가 다른 프로젝트들의 기\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39690,
+   "title": "작은 머리로 복잡성과 싸우는 개발자 그루그",
+   "url": "https://news.hada.io/topic?id=39690",
+   "publishedAt": "2026-12-26T00:36:54+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 기능이나 추상화를 추가하자는 요청에 그루그는 먼저 “ 아니요 ”라고 답하고, 거절하기 어렵다면 코드 20%로 원하는 것의 80%를 구현할 방법을 찾음\n- 복잡성과 티라노사우루스 중 하나와 싸워야 한다면 차라리 티라노사우루스를 택함, 적어도 눈에는 보이니까\n- 프로젝트 초반에는 추상화를 서두르지 말고 프로토타입부터 만든 뒤, 시스템의 윤곽이 드러나면 좁은 인터페이스 뒤에 복잡성을 가둘 경계를 찾음\n- 시스템의 경계가 안정되면 구현이 바뀌어도 오래 쓸 수 있고 실패 원인을 추적하기 쉬운 통합 테스트에 가장 많은 공을 들임\n- 시니어\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39691,
+   "title": "남성 858명 추적 결과, 운동량이 많아도 심방세동 위험은 높아지지 않아",
+   "url": "https://news.hada.io/topic?id=39691",
+   "publishedAt": "2026-12-26T00:39:54+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 영국 리즈대 연구팀이 심방세동 진단을 받은 적 없는 남성 858명을 추적한 결과, 고강도 운동과 심방세동 발생 위험 증가 사이에 연관성이 나타나지 않음 \n- 피부 아래에 이식한 기록 장치로 매일 신체 활동 시간과 심장 박동을 측정해 증상이 없는 심방세동까지 포착\n- 3년간 참가자 4명 중 1명에게서 심방세동이 새로 확인됨\n- 심방세동이 발생한 사람 중 증상을 느낀 비율은 운동선수 50%, 비선수 5% \n- 연구팀은 운동선수가 심방세동을 더 잘 알아차리기 때문에 실제보다 발병 위험이 높아 보였을 가능성을 제시함\n 운동량과 심방세동을 어떻게 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39692,
+   "title": "약 1년간 놓친 Anacron 백도어, 이제 어떻게 해야 할까?",
+   "url": "https://news.hada.io/topic?id=39692",
+   "publishedAt": "2026-12-26T01:34:40+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "content": "- Anacron 백도어 는 병합 전 코드 리뷰를 거치고도 약 1년간 발견되지 않은 채 Debian Testing과 Ubuntu 26.10에까지 들어감\n- xz 공격과 달리 누군가가 사회공학으로 프로젝트 내 권한을 얻은 정황이 없고, 백도어도 Git 저장소 안의 코드에 있었음\n- xz 사례에서 보듯 기여자의 신뢰도만으로는 공격을 막기 어렵고, 모든 패치에 두 명의 승인을 요구하기엔 인력이 부족함\n- Matthew Garrett의 실험에서 중급 LLM은 패치를 보자마자 의심스럽다고 판단했고, 같은 업체의 최하위 모델은 바이너리만 보고 백도어를 찾아냄 \n- 자유 소프트웨어 사용자를\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39693,
+   "title": "NixOS 노트북에서 발견한 ‘nix-update’ 서비스는 백도어일까?",
+   "url": "https://news.hada.io/topic?id=39693",
+   "publishedAt": "2026-12-26T01:37:40+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- NixOS 사용자가 노트북에서 nix-update 라는 이름의 12MB Go 바이너리 와 systemd 사용자 서비스 및 타이머를 발견함\n- 세 파일 모두 심볼릭 링크가 아니었고 Home Manager가 관리하지 않았음\n- DeepSeek은 리버스 엔지니어링 결과 이 바이너리가 역방향 터널링 도구 ligolo-ng를 대폭 수정하고 난독화한 버전 이라고 분석함\n- 바이너리가 생성된 것으로 추정되는 10월 22일에는 NixOS 시스템 구성을 전환한 기록도, Home Manager 설정을 수정한 기록도 없었음\n- 사용자는 10월 22일이 최초 유입일이라면 NixOS나 Home Manager 설정이 아닌 다른 경로\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39694,
+   "title": "일본 KFC가 앱 회원 최대 약 1,745만 명의 정보 유출 여부를 조사 중",
+   "url": "https://news.hada.io/topic?id=39694",
+   "publishedAt": "2026-12-26T02:32:09+09:00",
+   "author": "neo",
+   "originalUrl": "https://japan.kfc.co.jp/news_release/8208",
+   "content": "- 일본 KFC는 2026년 12월 23일 공식 공지 에서 외부 클라우드 데이터 분석 서비스에 제3자가 무단 접속해 고객 정보 추출 작업을 실행했다고 밝힘\n- 앱 회원 최대 약 1,745만 명 은 조사 대상 규모로, 발표 당시 실제 유출 여부와 인원은 확정되지 않음\n- 유출 가능성이 있는 정보에는 이름, 전화번호, 생년월일과 함께 KFC 선불카드 번호와 비밀번호 (PIN)도 포함됨\n- 신용카드 번호와 앱 로그인 비밀번호는 일본 KFC가 보관하지 않아 유출 대상에서 제외됨\n- 일본 KFC는 무단 접근 경로를 차단하고 부정 사용을 막기 위해 KFC 선불카드 일부 기능을 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-25T22:35:09+09:00",
+ "updatedAt": "2026-12-26T03:57:52+09:00",
  "counts": {
-  "items": 39,
-  "candidates": 39,
-  "aiGuess": 22
+  "items": 49,
+  "candidates": 49,
+  "aiGuess": 25
  },
  "status": "ok"
 }
