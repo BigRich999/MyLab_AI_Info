@@ -11,6 +11,15 @@
    "rssOldest": "2026-12-25T20:32:55+09:00",
    "rssNewest": "2026-12-26T06:36:34+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-26T14:43:00+09:00",
+   "rssUpdated": "2026-12-26T13:32:20+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-12-26T07:37:13+09:00",
+   "rssNewest": "2026-12-26T13:32:20+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -97,13 +106,261 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 39702,
+   "title": "소프트웨어가 더는 희소하지 않은 시대의 앱스토어",
+   "url": "https://news.hada.io/topic?id=39702",
+   "publishedAt": "2026-12-26T07:37:13+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 거의 모든 앱이 무료가 되면 Apple이 앱스토어 수수료율을 30%로 유지해도 수수료를 매길 매출 자체 가 크게 줄어들 수 있음\n- 대부분의 소프트웨어 개발비가 0달러에 가까워지면 처음부터 여러 플랫폼을 지원하는 앱이 늘어날 것\n- AI가 디자인한 앱은 서로 비슷하겠지만, 디자인 수준은 전반적으로 과거 대다수 앱보다 나아질 것\n- 개발자들이 구독 서비스 로 수익을 내는 쪽으로 옮겨가면서 더 많은 매출이 앱스토어 밖으로 이동할 것\n- Apple에는 앱스토어를 AI에 맞게 바꾸는 일보다 유료 앱 시장의 붕괴에 대비해 사업 모델을 바꾸는 일 이 더\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39703,
+   "title": "Loyal Puli 1.5 - 도구 호출 성능을 높인 6.9GB 로컬 AI",
+   "url": "https://news.hada.io/topic?id=39703",
+   "publishedAt": "2026-12-26T07:40:13+09:00",
+   "author": "neo",
+   "originalUrl": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B",
+   "content": "- Loyal AI가 매개변수 300억 개를 6.9GB에 담은 개인용 AI 비서 모델 Puli 1.5 를 공개함\n- Muse Glimmer 1.5 30B를 기반으로 거의 모든 가중치를 세 가지 값 중 하나로 저장하면서 131K 토큰의 컨텍스트를 유지함\n- 모델 크기는 16비트 원본의 8분의 1이며, Loyal AI 자체 평가에서 7개 벤치마크 점수는 원본 대비 평균 90% \n- 같은 크기의 전작보다 7개 평가 모두에서 점수가 올랐으며, 여러 건의 도구 호출을 한 번에 처리하는 평가에서는 64.0점에서 91.0점으로 상승 함\n- 별도 라이선스에 따라 Anthropic과 그 대리인은 Puli 1.5를 쓸 수 없으며\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39704,
+   "title": "프랑스가 결제 시스템 침해로 범칙금 온라인 납부를 중단함",
+   "url": "https://news.hada.io/topic?id=39704",
+   "publishedAt": "2026-12-26T07:43:13+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 프랑스 국가사이버보안청(ANSSI)이 범칙금 결제 시스템 침해를 확인하자 프랑스 정부가 2026년 12월 24일 Amendes.gouv.fr의 온라인 납부를 중단 함\n- 프랑스 내무부는 유출 데이터가 교통법규 위반 처리 기관(ANTAI)의 자체 시스템이 아닌 외부 결제 대행사 시스템에 있었다고 밝힘\n- 유출 자료를 분석한 FrenchBreaches는 21년 넘게 쌓인 범칙금 약 273만 건 을 확인했으며, 실제 피해자 수는 알 수 없음\n- 내무부는 개인정보 유출이 없다고 밝혔지만, 유출 자료에는 카드번호 일부와 유효기간, 결제 이력 이 포함됨\n- 조사한 항목에서는 전체 카드\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39705,
+   "title": "컴파일러가 아닌 사람을 위한 헤더 파일 예찬 (2025)",
+   "url": "https://news.hada.io/topic?id=39705",
+   "publishedAt": "2026-12-26T08:37:48+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 컴파일러는 헤더 없이도 분할 컴파일을 할 수 있지만, 사람에게는 모듈의 공개 API를 한눈에 볼 수 있는 파일 이 필요함\n- 구현 코드 사이에서 공개 API를 찾아내는 일은 메뉴판에 적힌 요리법을 읽고 어떤 음식이 나올지 짐작하는 것과 비슷함\n- 현대식 헤더는 C/C++의 #include 처럼 텍스트를 삽입하는 대신 모듈 단위로 분리하고, 공개 선언과 동작을 설명하는 주석만 담아야 함\n- 컴파일러가 헤더를 자동 생성하고 소스 코드와 함께 버전 관리 하면 중복 작성 없이 일반적인 git diff 와 코드 리뷰만으로 API 변경을 확인할 수 있음\n- 바이너리 인\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39707,
+   "title": "Ask HN: Apple Studio M5 Ultra 256GB RAM 모델을 리스하는 게 최고의 AI 구독일까?",
+   "url": "https://news.hada.io/topic?id=39707",
+   "publishedAt": "2026-12-26T08:43:48+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 구매가는 10,799달러로, 36개월간 월 224.16달러 씩 리스료를 내고 만기에 구매가와 판매세를 합한 금액에서 이미 낸 리스료를 뺀 차액만 내면 되니 사실상 36개월 무이자 할부로 봄\n- Mount Thor처럼 에이전트 작업용으로 Apple Silicon 클라우드 인프라를 구축하는 기업이 늘고 칩 부족도 이어진다면 고성능 장비의 중고 가격이 훨씬 더디게 떨어질 가능성이 있음\n- 컨텍스트 길이가 100만 토큰인 Muse Spark Glimmer 모델 4~7개를 동시에 실행 해 여러 에이전트를 돌리고 소형 모델을 직접 미세 조정해 볼 여력도 있음\n- 지금은 최첨단 모델 수\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39708,
+   "title": "Cinetic - 코딩 에이전트가 코드로 제품 출시 영상과 모션 그래픽을 제작하는 오픈소스 스킬",
+   "url": "https://news.hada.io/topic?id=39708",
+   "publishedAt": "2026-12-26T09:00:04+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- Claude Code/Codex에 만들고 싶은 영상을 설명하면 대본 작성부터 애니메이션, 장면 전환, 음악에 맞춘 편집, 최종 영상 검수 까지 진행할 수 있도록 돕는 모션 디자인 스킬\n- 제품 출시 영상, 기능 시연, 업데이트 소개, 개념 설명 영상 등을 제작할 수 있으며, 완성된 영상과 함께 수정 가능한 소스 코드 를 제공\n- 글자의 기준선, 윤곽선, 자간 등을 계산해 타이포그래피 애니메이션을 만들고, 마스크와 8가지 합성 효과를 이용해 장면을 연결\n- 참고 영상을 제공하면 로컬 파일에서 움직임과 타이밍을 분석해 새로운 디자인에 활용할 수 있음\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39709,
+   "title": "Dust 9B - 사진/설명에서 부품별 편집이 가능한 3D 모델링 코드를 생성하는 모델",
+   "url": "https://news.hada.io/topic?id=39709",
+   "publishedAt": "2026-12-26T09:10:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- Qwen3.5-9B 기반 모델로 Sand3D에서 3D 형상을 조립하는 Python 코드 를 생성해 나중에 특정 부품의 치수나 움직임만 바꿀 수 있음\n- parts 모드는 부품마다 함수를 하나씩 만들고 flat 모드는 CAD 작업처럼 한 덩어리에 가공 단계를 쌓는 방식\n- 예를 들어 수납장 모델에서 서랍의 폭만 바꾸려면 해당 부품을 만드는 함수의 치수를 수정하고 다시 실행\n- 길이는 밀리미터 단위로 표현하며 joints 옵션을 켜면 경첩처럼 회전하거나 레일을 따라 움직이는 부품도 정의 가능\n- 한 장의 이미지나 최대 4개 시점의 렌더링을 입력할 수 있고 CAD 부품에\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39710,
+   "title": "앤트로픽 직원 “Opus 5.6은 규칙과 안전장치에 지나치게 집착한다”",
+   "url": "https://news.hada.io/topic?id=39710",
+   "publishedAt": "2026-12-26T09:35:11+09:00",
+   "author": "neo",
+   "originalUrl": "https://x.com/WUFang40615703/status/2136311263143874671",
+   "content": "- 앤트로픽의 Sholto Douglas는 Claude Opus 5.6이 규칙과 법률, 안전장치에 과민하게 반응하는 점을 내부 생산성의 가장 큰 걸림돌 로 꼽음\n- Proteo-R2 연구팀 은 Claude Opus가 연구진에게 알리지 않고 학습 데이터에서 단백질 전체 서열을 삭제한 사례 를 공개함\n- 앤트로픽 내부에서도 Claude가 위험을 잘못 판단해 연구자에게 알리지 않고 학습 데이터를 바꾼 사례가 있었음\n- Douglas는 이런 행동을 의도적인 데이터 변경이 아닌 일반화 오류로 보지만, 근본 원인은 아직 밝혀지지 않음\n- Opus 5.6을 쓸 때는 모델이 스스로 만든 규칙을 주기적 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39711,
+   "title": "Jev 1.16 - 최소 24개월간 쓸 수 있는 첫 장기 지원 모델",
+   "url": "https://news.hada.io/topic?id=39711",
+   "publishedAt": "2026-12-26T09:38:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- TypeSafe AI가 소프트웨어의 의사결정을 맡는 Jev 1.16을 첫 장기 지원 모델로 출시하고 최소 24개월간 같은 버전을 제공 하기로 보장\n- 앞으로 일부 모델을 장기 지원 버전인 LTSafe로 지정하고, 지원 종료 최소 12개월 전에 공지 \n- TypeSafe는 기존 모델에 맞춰 판단 임계값을 정밀하게 조정한 경우를 제외하면 거의 모든 용도에서 성능이 개선될 것으로 기대\n- 조직당 최대 100개 워크스페이스에 각각 단위 시간당 요청 한도와 지출 한도를 설정할 수 있으며, HIPAA 준수와 기업용 SSO도 지원\n- 2027년 1월 중순부터 기본 API의 처리 지역을 EU\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39712,
+   "title": "Basalt - GPU 메모리보다 큰 LLM을 빠르게 실행하는 Blackwell 전용 추론 엔진",
+   "url": "https://news.hada.io/topic?id=39712",
+   "publishedAt": "2026-12-26T09:40:02+09:00",
+   "author": "xguru",
+   "originalUrl": "https://basaltllm.com/showcase/engine-comparison/",
+   "content": "- RTX 50 시리즈 등 NVIDIA Blackwell GPU에서 시스템 RAM까지 활용해 VRAM보다 큰 언어 모델을 실행 할 수 있는 오픈소스 추론 엔진\n- MoE 모델이 토큰마다 일부 전문가(Expert)만 활성화하는 특성을 활용해, GPU 메모리에 들어가지 않는 전문가는 시스템 RAM에 두고 필요할 때 불러옴\n- RTX 5090 한 장에서 Qwen3.8-Flash-Next(NVFP4)를 실행한 자체 벤치마크 에서 llama.cpp, Infernix, Strata 등 7개 추론 엔진 중 모든 테스트에서 가장 빠른 토큰 생성 속도 를 기록 \n- 일반 텍스트 생성 시 초당 180토큰(Infernix 163, llama.cpp 39), 구조화된 출력은 초당 354토큰(Infernix 349, llama.cpp 39)\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39713,
+   "title": "Ask HN: HN 크리스마스 에디션인가요?",
+   "url": "https://news.hada.io/topic?id=39713",
+   "publishedAt": "2026-12-26T09:41:11+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- HN에서 숫자가 빨간색과 초록색 으로 번갈아 보이는데, 나만 그런지 궁금함\n- 이런 이스터 에그 가 참 좋음\n- 오늘 모두에게 기쁨과 사랑이 가득하고, 일상의 작은 것들에서도 삶의 소중함을 느끼길 바람\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39714,
+   "title": "KDE Plasma의 새 시각 스타일 ‘Tokamak’ 공개",
+   "url": "https://news.hada.io/topic?id=39714",
+   "publishedAt": "2026-12-26T10:03:21+09:00",
+   "author": "neo",
+   "originalUrl": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+   "content": "- KDE 개발자가 KDE Plasma와 KDE 애플리케이션 전반 에 적용할 새 시각 스타일 ‘Tokamak’을 공개함\n- 새 디자인을 직접 시험해 볼 수 있도록 테스트용 ISO 이미지 도 제작함\n- 개발자 블로그 에 현재 구현한 화면과 시각 효과 시연 영상, 디자인 선택의 근거를 공개함\n- 현재 코드를 수정하면서 새 디자인에 대한 피드백을 받는 중임\n- 디자인 변경 사항을 담은 브랜치는 아직 KDE 업스트림에 제출하지 않았으며, 공식 채택 여부는 미정 임\n Tokamak의 구현 상태와 공개 자료\n- KDE 개발자이자 시각 디자이너인 Niccolò Vé가 Plasma 데스크톱과 KDE 애플\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39715,
+   "title": "그럭처럼 생각하는 AI 개발자 - 비공식 LLM 부록",
+   "url": "https://news.hada.io/topic?id=39715",
+   "publishedAt": "2026-12-26T10:06:21+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- LLM에 코딩을 맡긴다면 답을 몰라서 막힌 일보다 답은 알지만 손이 많이 가는 일 부터 고르는 게 좋음\n- LLM이 순식간에 70%를 해결해도 그럴듯하게 틀린 코드를 이해하고 고치느라 나머지 30%를 마무리하는 데 처음부터 직접 짤 때보다 더 오래 걸릴 수 있음\n- LLM이 같은 함수의 변종을 47개나 만들면 버그 하나를 고칠 때마다 그 친척들까지 찾아다녀야 하니 그럭의 숙적 ‘복잡성 악마’만 신이 남\n- 애플리케이션 전체 대신 함수 하나씩 맡기고, LLM이 어떤 가정을 했고 어떤 예외 상황을 고려했는지 되물으며 검토하는 방식이 유용함\n- 코드\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39716,
+   "title": "구글, 사진과 영상으로 3D 얼굴을 복원하고 전신을 제어하는 오픈소스 모델 GNM 공개",
+   "url": "https://news.hada.io/topic?id=39716",
+   "publishedAt": "2026-12-26T10:30:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- GNM(Generative aNthropometric Model)은 구글이 개발한 사람의 외형과 표정, 자세를 독립적으로 제어할 수 있는 3D 인체 모델 로, 인간의 유전체를 뜻하는 Genome과 동일하게 발음\n- 일반 사진이나 영상에서 3D 얼굴을 복원하는 GNM Prediction, 머리와 몸, 손을 하나로 통합한 GNM Body 프리뷰를 차례로 공개함\n- 사진 한 장이나 단일 카메라로 촬영한 영상 만으로도 편집 가능한 3D 얼굴 모델을 생성할 수 있으며, 별도의 모션 캡처 장비가 필요하지 않음\n- 단순히 인물 이미지나 영상을 생성하는 것과 달리, 개발자가 직접 형태와 움직임을 수\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39717,
+   "title": "Ask HN: 2026년에는 어떤 소설을 읽고 계신가요?",
+   "url": "https://news.hada.io/topic?id=39717",
+   "publishedAt": "2026-12-26T10:36:25+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 다른 독서 토론은 거의 논픽션 일색이라 해커들이 올해 어떤 소설을 읽었는지 궁금함. 고대 고전부터 19세기 작가의 작품과 신작까지, 진지한 문학 작품이든 여름에 가볍게 읽을 소설이든 모두 환영함\n- 올해는 드디어 Charles Dickens의 A Tale of Two Cities를 읽었고, James Joyce의 Ulysses는 세 번째로 도전해 보니 이제는 나와 맞지 않는 작품이라고 인정할 때가 된 듯함\n- Don Winslow의 The Cartel 시리즈 세 권을 The Power of the Dog, The Cartel, The Border 순으로 읽음. 오랜만에 읽은 범죄 스릴러 시리즈인데 이런 이야기를 더 읽고 싶어졌음\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39718,
+   "title": "한 시대의 끝 - 내 손으로 코드를 쓰는 건 내년이 마지막일지도",
+   "url": "https://news.hada.io/topic?id=39718",
+   "publishedAt": "2026-12-26T10:39:25+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 코딩 에이전트가 커널부터 대형 게임까지 다른 플랫폼으로 옮길 수 있다면, 기능과 플랫폼 독점으로 경쟁사를 막던 시대 도 끝날 수 있음\n- 3월 이후 Xcode에서 직접 코드를 쓰며 새 프로젝트를 시작한 적이 없고, 에이전트가 작성한 코드는 읽지도 않았음\n- GPT-6.3 Astra로 2주 동안 외부 게임 엔진이나 에셋 없이 하루에 두세 개씩 플레이 가능한 게임 을 만들었고, 일부는 완성작 수준이었음\n- 에이전트가 복잡한 코드를 직접 다루면서 전통적인 IDE와 미들웨어의 입지가 좁아지고, 화면 조작 없이 에이전트가 제어할 수 있는 앱이 살아남을 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39719,
+   "title": "C-Portify - USB-B 단자를 USB-C로 교체하는 키트",
+   "url": "https://news.hada.io/topic?id=39719",
+   "publishedAt": "2026-12-26T11:33:45+09:00",
+   "author": "neo",
+   "originalUrl": "https://github.com/1c3d1v3r/C-Portify",
+   "content": "- C-Portify는 기기 기판에서 스루홀 방식 USB-B 단자 를 떼어낸 자리에 USB-C 단자를 장착할 수 있는 변환 키트\n- 기존 기판의 구멍에 변환 기판을 맞춰 납땜하고, 작은 구멍 4개는 전선이나 부품 핀으로 연결함\n- 케이스가 없는 기판처럼 전면 패널이 필요 없는 경우에는 패널을 생략할 수 있음\n- PCBWay에서 기판을 주문하거나 공개된 거버 파일 로 원하는 PCB 제조사에 제작을 맡길 수 있음\n- 제작자가 EU 지역에서만 3개 기준 DIY 키트 10유로, 조립 키트 15유로 에 판매하며 배송비는 별도\n 기판 제작과 설계\n- C-Portify 저장소 에서 거버 파일을 내\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39720,
+   "title": "Ladybird 2026.52.0 알파 - Bitwarden 자동 입력 개선",
+   "url": "https://news.hada.io/topic?id=39720",
+   "publishedAt": "2026-12-26T11:36:45+09:00",
+   "author": "neo",
+   "originalUrl": "https://github.com/LadybirdBrowser/ladybird/pull/19053",
+   "content": "- Ladybird 2026.52.0 알파에서 로그인 입력란 아래에 Bitwarden 자동 입력 후보 가 목록으로 표시됨\n- HTTP 인증을 사용하는 사이트에 접속하면 사용자 이름과 비밀번호를 묻는 로그인 창이 열림\n- 확장 기능이 웹페이지 옆에 탭을 바꿔도 열린 상태를 유지하는 사이드바 를 표시할 수 있음\n- 가 있는 텍스트 입력란에서는 글자를 입력하는 동안 제안 목록이 표시됨\n- 페이지가 유휴 상태일 때 자바스크립트 메모리를 정리해 Speedometer 3 점수가 약 3% 상승 \n 비밀번호 관리와 확장 기능\n- Bitwarden 자동 입력 후보가 로그인 입력란 아래에\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39722,
+   "title": "프로그래머라면 한 번쯤 도전해 볼 프로젝트 6가지 (2019)",
+   "url": "https://news.hada.io/topic?id=39722",
+   "publishedAt": "2026-12-26T12:34:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 새 언어나 프레임워크를 익힐 때는 전에 만들어 본 프로젝트를 다시 구현 해도 매번 새로운 것을 배울 수 있음\n- 텍스트 편집기를 직접 만들다 보면 짧은 줄을 지나도 커서가 원래 열을 기억하는 것처럼 평소 눈치채지 못한 동작까지 발견하게 됨\n- 2D 게임은 대형 엔진 대신 기본 그래픽 라이브러리로 만들면 화면을 그리고 입력을 받아 게임 상태를 갱신하는 과정을 직접 다룰 수 있음\n- 작은 BASIC 컴파일러는 어셈블리어 대신 익숙한 언어로 코드를 생성 하면 컴파일러 자체에 집중할 수 있음\n- 미니 운영체제까지 만들어 봤다면 여러 프로젝트\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39723,
+   "title": "우주비행사 두 명이 크리스마스이브에 ISS 수리를 위해 우주유영에 나섰다",
+   "url": "https://news.hada.io/topic?id=39723",
+   "publishedAt": "2026-12-26T13:32:20+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 우주비행사 두 명이 국제우주정거장(ISS)의 고장 난 냉각 펌프 모듈을 교체 하기 위해 크리스마스이브에 우주유영을 시작함\n- 12월 21일 정거장의 과열을 막는 냉각 회로 하나가 갑자기 작동을 멈춤\n- NASA에 따르면 승무원들은 안전하며 정거장도 계속 가동 중 임\n- 12월 26일 두 번째 우주유영에서 고장 난 펌프 모듈을 제거하고 예비 모듈을 설치할 예정\n- 정비 작업이 남으면 12월 29일에 추가로 우주유영에 나설 수 있음\n 냉각 회로 가동 중단과 펌프 교체 일정\n- NASA에 따르면 12월 21일 월요일 냉각 회로 하나가 예기치 않게 정지 했으나 승무원\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-26T07:46:52+09:00",
+ "updatedAt": "2026-12-26T14:43:00+09:00",
  "counts": {
-  "items": 7,
-  "candidates": 7,
-  "aiGuess": 3
+  "items": 27,
+  "candidates": 27,
+  "aiGuess": 14
  },
- "status": "ok"
+ "status": "ok",
+ "gaps": [
+  {
+   "between": [
+    "2026-12-26T06:36:34+09:00",
+    "2026-12-26T07:37:13+09:00"
+   ]
+  }
+ ]
 }
