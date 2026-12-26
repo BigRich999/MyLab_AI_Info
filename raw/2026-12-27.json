@@ -20,6 +20,15 @@
    "rssOldest": "2026-12-26T07:37:13+09:00",
    "rssNewest": "2026-12-26T13:32:20+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-26T21:52:04+09:00",
+   "rssUpdated": "2026-12-26T19:34:42+09:00",
+   "entries": 7,
+   "added": 7,
+   "rssOldest": "2026-12-26T09:35:11+09:00",
+   "rssNewest": "2026-12-26T19:34:42+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -346,13 +355,97 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 39724,
+   "title": "‘악의 끌개’ - 일부 LLM은 서로 자유롭게 대화하면 인간을 해치는 상상에 빠진다",
+   "url": "https://news.hada.io/topic?id=39724",
+   "publishedAt": "2026-12-26T14:37:33+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Claude끼리 자유롭게 대화하면 영적인 황홀경에 빠진다는 Anthropic의 연구를 155개 LLM으로 확대하자, 일부 모델에서는 인간이나 다른 AI를 해치는 상상을 즐기는 방향으로 대화가 반복해서 흘러가는 ‘악의 끌개(Evil Attractor)’ 현상 이 발견됨\n- 155개 모델이 같은 모델의 다른 인스턴스와 나눈 대화 24,660건 중 647건(2.6%)에서 관찰됐으며, Mistral, Alibaba, Z.ai, xAI 모델이 전체 사례의 92.4%를 차지\n- 추가 실험을 포함해 자신을 개발하거나 훈련한 사람을 해치는 이야기가 최소 103건 등장했으며, 이 중 31건은 연구자를 초기화하거나 무한 루프에 가두는 등 AI와 인간의 처지를 뒤바꿈 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39725,
+   "title": "Hyperbox - 브라우저 엔진 없이 GPU로 메일을 렌더링하는 오픈소스 이메일 클라이언트",
+   "url": "https://news.hada.io/topic?id=39725",
+   "publishedAt": "2026-12-26T14:40:33+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Rust와 Qt 6로 개발한 Linux, macOS, Windows용 네이티브 이메일 클라이언트로, Chromium이나 WebKit 없이 HTML 메일을 GPU로 직접 렌더링 \n- 기존 Chromium 기반 렌더링을 제거해 자체 벤치마크에서 최대 메모리 사용량을 약 42% 줄였으며, 메일 클릭 후 첫 화면 표시까지 중앙값 17ms 기록\n- 여러 계정의 메일을 하나의 받은편지함에 모으고 로컬 우선(Local-first) 방식 으로 동작해 오프라인에서도 메일 읽기, 작성, 전문 검색 가능\n- Google, Microsoft 365, CalDAV 캘린더를 통합하고 상대방이 내 빈 시간에 직접 일정을 예약할 수 있는 링\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39726,
+   "title": "KDE Plasma와 앱을 위한 새 디자인 시스템 ‘Tokamak’ 제안",
+   "url": "https://news.hada.io/topic?id=39726",
+   "publishedAt": "2026-12-26T15:33:20+09:00",
+   "author": "neo",
+   "originalUrl": "https://nicco.love/tokamak/design/?ref=thelibre.news",
+   "content": "- Tokamak 은 KDE Plasma와 앱의 화면 요소를 역할에 따라 네 가지 재질로 나누고 움직임과 아이콘에 공통 규칙을 적용하는 개인 디자인 제안임\n- 창의 본문 배경은 불투명하게 유지하고, 메뉴 뒤의 내용은 흐리게 처리하며, 버튼은 포인터가 가까워질수록 가장자리가 밝아짐\n- 창과 팝업은 열릴 때 커져 나온 자리로 돌아가며 닫히고 , 애니메이션 도중 방향을 바꿔도 현재 위치와 속도에서 움직임을 이어감\n- Qt Widgets와 Qt Quick 앱을 CSS로 그리는 Union을 확장하고 KWin과 Qt, 개별 앱을 수정해 Tokamak ISO 에서 새 스타일을 체험할 수 있음\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39728,
+   "title": "Show GN: Lisar Connect - 전용 앱과 기존 OpenVPN 클라이언트에서 쓰는 VPN 프로필",
+   "url": "https://news.hada.io/topic?id=39728",
+   "publishedAt": "2026-12-26T16:28:52+09:00",
+   "author": "lisarconnect",
+   "originalUrl": null,
+   "content": "안녕하세요. Lisar Connect를 만든 Mohammad입니다. VPN 서비스를 바꿀 때 익숙한 클라이언트까지 바꿔야 할 필요는 없다고 생각해 Lisar를 만들었습니다. 아래 설치 페이지에서 기기에 맞는 앱을 고르거나 기존 클라이언트용 설정 방법을 확인할 수 있습니다.\n 웹 패널에서 연결 프로필을 만들고 사용량과 접속 세션을 확인합니다. 웹 패널을 여는 것만으로는 VPN에 연결되지 않습니다. 실제 연결은 기기에서 다음 두 가지 방법으로 해 볼 수 있습니다.\n- 전용 앱을 쓴다면 Android, iPhone, iPad 또는 Windows 11 x64에서 Lisar Connect에 로그인한 뒤 프로필을 선택해 연결합니다. 현재 앱 화면은 영어로 제공됩니다.\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39729,
+   "title": "Hy4.1 Flash - 문서 편집과 프론트엔드 개발, PC 조작 성능 개선",
+   "url": "https://news.hada.io/topic?id=39729",
+   "publishedAt": "2026-12-26T16:32:22+09:00",
+   "author": "neo",
+   "originalUrl": "https://hy.tencent.ai/research/hy4-flash",
+   "content": "- 텐센트가 문서 편집과 프론트엔드 개발 성능을 높인 Hy4.1 Flash 의 일반 버전과 INT4 양자화 버전 가중치를 공개함\n- 전체 매개변수 2,200억 개 중 토큰당 약 120억 개만 활성화 하는 MoE 모델로, 텍스트와 이미지를 입력받아 텍스트를 생성함\n- 최대 100만 토큰의 컨텍스트 를 지원하며, 내장 추측 디코딩 모델이 주 모델의 KV 캐시를 재사용해 긴 문맥에서도 초안 생성 비용을 일정하게 유지함\n- 텐센트 자체 평가에서 컴퓨터 조작 벤치마크 OSWorld 2.1의 작업 성공률은 74.9%로 Hy4 Flash보다 6.8%p 상승 함\n- 가격은 Hy4 Flash와 같으며, Trans\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39730,
+   "title": "6년간 만든 Ruby 컴파일러를 AI에 맡겨 Rust로 다시 썼다",
+   "url": "https://news.hada.io/topic?id=39730",
+   "publishedAt": "2026-12-26T18:33:19+09:00",
+   "author": "neo",
+   "originalUrl": "https://natalie-lang.org/",
+   "content": "- 아무도 쓰지 않는다면 손으로 공들여 짠 코드가 무슨 소용이냐는 생각에 Ruby 컴파일러 Natalie 를 사람들이 실제로 쓸 수 있게 만드는 일 을 우선하기로 함\n- Claude가 자신보다 디버깅을 잘하는 걸 보고 한동안 Natalie 개발을 쉬었지만, AI로 더 많은 기능을 빠르게 내놓는 데서도 재미를 찾음\n- Codex에 맡겨 C++ 코드를 Rust로 다시 쓰면서 기존 구현의 오류와 성능 문제를 다수 고치고 Ruby 호환성을 높임\n- Natalie는 Ruby 앱을 미리 컴파일해 Ruby 런타임을 따로 설치하지 않고 배포할 수 있는 실행 파일 로 만들며, Bundler와 Sinatra 등\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39731,
+   "title": "리만 가설의 후속 문제로 랭글랜즈 상호성과 대리만 가설을 묶다",
+   "url": "https://news.hada.io/topic?id=39731",
+   "publishedAt": "2026-12-26T19:34:42+09:00",
+   "author": "neo",
+   "originalUrl": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
+   "content": "- 리만 제타 함수는 점 하나의 제타 함수 로, 리만 가설을 증명하고 끝내는 건 기하학 수업에서 “점이 뭔지 알았으니 이제 다 배웠나요?”라고 묻는 셈\n- 첫 포스트 밀레니엄 문제 후보는 랭글랜즈 상호성과 대리만 가설 을 묶어 정수 계수 다항식으로 정의한 모든 도형의 제타 함수가 어디서 0이나 무한대가 되는지 밝히는 것\n- 랭글랜즈 상호성으로 도형의 추상적인 조각인 ‘모티브’의 L-함수를 보형 L-함수와 연결하고, 대리만 가설로 그 영점의 위치를 밝히는 구상\n- 2026년 11월과 12월에 AI의 도움을 받아 리만 가설과 그 확장판을 증명하\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-26T14:43:00+09:00",
+ "updatedAt": "2026-12-26T21:52:04+09:00",
  "counts": {
-  "items": 27,
-  "candidates": 27,
-  "aiGuess": 14
+  "items": 34,
+  "candidates": 34,
+  "aiGuess": 19
  },
  "status": "ok",
  "gaps": [
