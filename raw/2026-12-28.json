@@ -20,6 +20,15 @@
    "rssOldest": "2026-12-26T18:33:19+09:00",
    "rssNewest": "2026-12-27T05:36:57+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-27T14:32:50+09:00",
+   "rssUpdated": "2026-12-27T12:36:10+09:00",
+   "entries": 16,
+   "added": 16,
+   "rssOldest": "2026-12-27T03:32:11+09:00",
+   "rssNewest": "2026-12-27T12:36:10+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -70,13 +79,205 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 39753,
+   "title": "방사성 금속 제거용 알약이 첫 임상시험에서 양호한 내약성을 보였다",
+   "url": "https://news.hada.io/topic?id=39753",
+   "publishedAt": "2026-12-27T06:36:43+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "방사성 금속 제거용 알약이 첫 임상시험에서 양호한 내약성을 보였다",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39754,
+   "title": "생물학의 쓰라린 교훈 - 연산량을 늘리는 게 항상 답은 아니다",
+   "url": "https://news.hada.io/topic?id=39754",
+   "publishedAt": "2026-12-27T06:39:43+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 바둑 AI는 연산량을 늘려 스스로 수없이 대국할 수 있지만, 생물학에서는 실험 데이터의 부족 을 연산만으로 메우기 어려움\n- 후보 물질이 실험실에서 표적에 강하게 결합해도 세포 안에서는 제 기능을 못 할 수 있고, 실제 치료제는 서로 충돌하는 여러 조건을 동시에 만족해야 함\n- 시뮬레이션 결과로 학습한 모델은 계산 속도를 크게 높일 수 있어도 시뮬레이터의 근사 오차와 편향 까지 물려받음\n- 단백질 언어 모델과 AlphaFold는 각각 예측 과제에 맞는 방대한 서열 데이터와 구조 데이터가 이미 쌓여 있어 규모를 키운 효과를 봤음\n- 연산량\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39755,
+   "title": "Ask HN: 전화망은 왜 아직 뚫리지 않았을까요?",
+   "url": "https://news.hada.io/topic?id=39755",
+   "publishedAt": "2026-12-27T06:42:43+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 요즘은 너도나도 해킹을 당하는 것 같은데 기존 전화망 은 어떻게 여전히 안전한지 궁금함\n- 아직까지 전화망에서 대규모 해킹 사고 가 났다는 소식을 듣지 못한 이유도 궁금함",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39756,
+   "title": "Roughly Here - 핑 시간만으로 내 위치를 알 수 있을까?",
+   "url": "https://news.hada.io/topic?id=39756",
+   "publishedAt": "2026-12-27T07:32:04+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Roughly Here는 GPS나 IP 주소 조회 없이 브라우저에서 전 세계 서버의 응답 시간을 측정해 사용자 위치를 추정함\n- 신호가 광섬유 속 빛보다 빠르게 이동할 수 없다는 원리로 각 서버에서 떨어질 수 있는 최대 거리 를 계산해 위치 범위를 좁힘\n- 3D 지구본에 사용자가 있을 가능성이 가장 높은 영역과 빛의 속도로 계산한 한계선을 구분해 표시함\n- GPS와 비교 를 선택하면 기기가 보고한 위치와 추정 위치가 얼마나 떨어져 있는지 확인할 수 있음\n- 호기심으로 시험해 보는 도구로, 중요한 판단을 내릴 때는 추정 결과에 의존하지 말아야 함\n 응답\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39757,
+   "title": "바이브 코딩으로 만든 Go 서플리컨트로 와이파이에 접속했다",
+   "url": "https://news.hada.io/topic?id=39757",
+   "publishedAt": "2026-12-27T08:03:04+09:00",
+   "author": "neo",
+   "originalUrl": "https://github.com/gokrazy/vibe-supplicant",
+   "content": "- Go 기반 리눅스 플랫폼 gokrazy에서 코딩 에이전트로 만든 vibe-supplicant 를 쓰면 펌웨어의 인증 기능에 의존하지 않고 WPA2와 WPA3 네트워크에 접속 할 수 있음\n- 라즈베리 파이 커널이 일부 와이파이 칩의 펌웨어 인증 기능을 비활성화하자, 9년 전에는 너무 복잡해 포기했던 서플리컨트를 Go로 구현하기로 함\n- 에이전트가 가상 환경에 이어 실제 기기에서도 구현 결과를 직접 검증 할 수 있도록 와이파이 테스트 랩을 구축하고, 서로 다른 모델에 구현과 리뷰를 맡김\n- 몇 주간 노트북에서 사용한 결과, 독일 철도 열차의 와이파이를 포함해\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39758,
+   "title": "Ask HN: AI로 누구나 소프트웨어를 만드는 시대, 1인 개발자는 어떻게 먹고살 수 있을까요?",
+   "url": "https://news.hada.io/topic?id=39758",
+   "publishedAt": "2026-12-27T08:32:42+09:00",
+   "author": "neo",
+   "originalUrl": "https://news.ycombinator.com/item?id=51065733",
+   "content": "- 오늘 아침 HN 첫 화면을 보니 한 시대가 저물고, AI로 뭐든 만들 수 있지만 정작 아무도 쓰지 않는 시대가 열렸다는 이야기가 많았음\n- 이런 상황에서 혼자 개발하는 사람은 어떻게 사업을 꾸려 나갈 수 있을지 궁금함\n- 질문자는 평일 저녁과 주말에 개발 하는데, 최근 6개월간 이전 6개월과 비교도 안 될 만큼 많은 시도를 해봤지만 이걸로 생계를 꾸리는 건 여전히 꿈처럼 느껴진다고 함\n- 다들 고객에게 제품을 알리는 게 중요하다 고 하는데, SNS나 뉴스레터로 독자를 먼저 모아야 할지, 잠재 고객에게 일일이 연락해야 할지 도 고민",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39759,
+   "title": "HDLab Lightning - RTX 3060에서 30B 모델을 초당 90토큰으로 돌리는 추론 엔진",
+   "url": "https://news.hada.io/topic?id=39759",
+   "publishedAt": "2026-12-27T09:00:04+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- Rust와 CUDA로 구현한 오픈소스 LLM 추론 엔진으로, Python, PyTorch, Triton은 물론 NVIDIA의 cuBLAS, cuDNN에도 의존하지 않고 GPU 연산 커널을 직접 구현\n- 모델 가중치를 제외한 실행 파일과 라이브러리 크기가 Windows 19MiB, Linux 54.8MiB 에 불과하며, 일반적인 PyTorch/vLLM 설치 환경(6~8GB) 대비 약 99% 작음\n- 300억 파라미터 모델인 Muse-Glimmer 1.5를 실행한 자체 벤치마크 에서 \n- RTX 3060 12GB(Linux)에서 초당 91.5토큰 , RTX 5080 16GB(Windows 11)에서 초당 226.4토큰 기록(3비트급 양자화, 추측 디코딩 적용)\n- RTX 3060의 VRA\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39760,
+   "title": "Molmo3-8B - 사진에서 물체까지의 거리와 잡을 위치를 짚어 주는 비전 언어 모델",
+   "url": "https://news.hada.io/topic?id=39760",
+   "publishedAt": "2026-12-27T09:10:02+09:00",
+   "author": "xguru",
+   "originalUrl": "https://allenai.org/papers/molmo3",
+   "content": "- 80억 파라미터급 모델로, 사진에서 점 하나를 지정하면 카메라에서 그 지점까지의 거리와 표면 방향 을 추정\n- 물건을 다루는 방법을 설명할 때 어디를 잡고 어느 방향으로 움직일지 단계별로 짚어 주는 DoPoints 지원\n- 서로 다른 각도에서 찍은 사진들 사이에서 같은 지점을 찾아 연결하고 카메라의 화각도 추정 가능\n- 자연어로 설명한 물체를 점, 픽셀 영역 또는 3차원 경계 상자로 표시\n- 개발팀의 3D 물체 탐지 평가 에서 Omni3D의 AP3D 점수는 32.1 로, 같은 평가에서 Qwen3.5-4B는 26.1, GPT-6 Astra는 13.4를 기록\n- 영상 속 물체 추적, 개수\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39761,
+   "title": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
+   "url": "https://news.hada.io/topic?id=39761",
+   "publishedAt": "2026-12-27T09:20:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- NVIDIA Open Computer Agent(NOCA) 는 AI가 데스크톱 앱, 웹 브라우저, 터미널을 넘나들며 작업을 수행하는 과정을 실행하고 분석 할 수 있는 오픈소스 연구용 도구\n- 하나의 CLI에서 여러 가상 머신과 에이전트를 생성하고 관리할 수 있으며, 8개의 VM에서 서로 다른 8개 작업을 동시에 수행 하는 데모 공개\n- 작업 계획(Planner), 실행(Executor), 결과 평가(Assessor)를 분리하고 계획과 실행에 서로 다른 AI 모델을 지정할 수 있음\n- NVIDIA OpenShell 샌드박스 안에서 에이전트를 실행하고, 실제 조작 대상 컴퓨터는 별도로 격리해 파일과 네\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39762,
+   "title": "Show GN: killerwhale - 코딩 에이전트 돌려 놓고 자리 비워도 되는 데스크톱 앱 / ADE",
+   "url": "https://news.hada.io/topic?id=39762",
+   "publishedAt": "2026-12-27T09:46:52+09:00",
+   "author": "devgyurak",
+   "originalUrl": null,
+   "content": "안녕하세요. 코딩 에이전트를 여러 개 띄워 두고 쓰는 앱을 만들고 있는데, 이번에 첫 버전(0.1.0)을 냈습니다.\n 처음엔 Ghostty를 이것저것 고쳐서 쓰려고 했는데 그걸로는 안 되는 게 너무 많았습니다. 다른 ADE들은 제가 쓰기엔 무거웠고 오래 켜 두면 불편했고요. 그래서 Orca의 기능을 참고해 Rust로 새로 만들었습니다. 이름도 Orca(범고래)에서 따왔습니다.\n 워크트리마다 에이전트를 붙여서 동시에 돌리는 건 다른 앱들과 비슷합니다. 저는 돌려 놓고 딴 일 하다가 돌아왔을 때 쪽에 신경을 더 썼습니다.\n- 에이전트가 백그라운드에서\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39763,
+   "title": "아리스토텔레스가 알렉산드로스를 가르친 학교에서 150㎡ 자갈 모자이크가 나왔다",
+   "url": "https://news.hada.io/topic?id=39763",
+   "publishedAt": "2026-12-27T10:32:21+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.culture.gov.gr/el/Information/SitePages/view.aspx?nID=5875",
+   "content": "- 고고학자들이 그리스 북부 미에자의 왕립 학교 연회장에서 기원전 4세기 중엽에 만든 150㎡ 규모의 자갈 모자이크 를 발견함\n- 장인들은 여러 색의 자갈 수천 개로 중앙의 흰 꽃과 주변의 꽃, 줄기, 잎사귀에 명암을 넣어 입체감을 살림\n- 미에자 모자이크의 면적은 아이가이 왕궁에서 발견된 유사한 모자이크의 3배 이며, 두 작품의 도안은 같은 사람이 그린 것으로 추정됨\n- 그리스 문화부 장관은 고전기 그리스의 자갈 모자이크 가운데 규모가 단연 가장 큰 작품 으로 평가함\n- 발굴팀은 지금까지 모자이크 표면의 약 절반에서 딱딱하게 굳은 재와\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39764,
+   "title": "네이버클라우드, 공공기관용 NKS 관리자 정보 일부 유출…전 고객 긴급 보안 조치",
+   "url": "https://news.hada.io/topic?id=39764",
+   "publishedAt": "2026-12-27T10:50:02+09:00",
+   "author": "neo",
+   "originalUrl": "https://n.news.naver.com/mnews/article/417/0001169250",
+   "content": "- 네이버클라우드의 공공기관용 관리형 쿠버네티스 서비스(NKS)에서 일부 고객사 관리자의 이메일 주소와 전화번호 일부가 유출됨 \n- 네이버클라우드는 12월 25일 민간·금융·공공 클라우드 전체 고객 을 대상으로 긴급 보안 조치를 시행함\n- 공지 시점에 기존 STS 임시 키를 모두 비활성화 해, 임시 키를 사용하는 애플리케이션은 새 키를 발급받아 적용해야 함\n- 별도 안내가 있을 때까지 API를 통한 Access Key 생성과 하위 계정 생성·수정·비밀번호 재설정을 제한하며, 콘솔에서는 같은 작업을 계속할 수 있음 \n- 기존 Access Key는 계속 사용할 수 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39765,
+   "title": "골드만삭스, 월 1,500만 명이 쓰는 티맵 경영권 6,000억원에 인수",
+   "url": "https://news.hada.io/topic?id=39765",
+   "publishedAt": "2026-12-27T11:00:04+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.tmapmobility.com/story/pr/detail/290",
+   "content": "- 골드만삭스의 대체투자 부문이 티맵모빌리티(TMAP) 지분 81.5%를 약 6,000억원에 인수 하는 계약을 체결\n- SK스퀘어는 지분 10%를 보유한 2대 주주로 남을 예정이며, 이번 거래에서 평가된 티맵모빌리티의 기업가치는 약 7,300억원\n- 티맵모빌리티는 최대주주 변경 이후에도 개인정보와 이동 데이터를 국내 법령에 따라 관리할 방침\n [GN⁺ 추가 정보] 티맵모빌리티의 사업 규모와 지분 매각 구조\n- 티맵모빌리티의 2026년 3분기 실적 발표 에 따르면 \n- 월간 활성 이용자 1,500만 명 이상 , 누적 가입자 2,780만 명 이상\n- 연간 60억 건의 이동 데이터 를\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39766,
+   "title": "Show GN: 원리펀드(OneRefund) - 일본 면세 환급 QR 기록과 세관 확인 장소 안내",
+   "url": "https://news.hada.io/topic?id=39766",
+   "publishedAt": "2026-12-27T11:12:56+09:00",
+   "author": "ibank",
+   "originalUrl": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html",
+   "content": "안녕하세요.\n 일본 면세점에서 받은 환급 QR을 찍어 기록하고, 해당 환급 서비스를 여는 앱 원리펀드(OneRefund)를 소개합니다.\n 저는 이 앱 제작에 직접 참여했습니다.\n iOS와 Android에서 회원가입 없이 무료로 쓸 수 있는 앱입니다.\n 환급 QR이 없어도 환급 서비스 목록과 세관 지도를 볼 수 있습니다.\n 만든 이유 \n 일본의 면세 제도는 2026년 11월 1일 구매분부터 출국할 때 세관 확인을 거쳐 소비세 상당액을 돌려받는 방식으로 바뀌었습니다( 일본 관광청 안내 ). 면세점마다 쓰는 환급 서비스가 다를 수 있어서 여러 매장에서 구매하면\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39767,
+   "title": "정적 사이트 생성기로 개인 웹사이트에 Git 저장소 공개하기",
+   "url": "https://news.hada.io/topic?id=39767",
+   "publishedAt": "2026-12-27T12:02:07+09:00",
+   "author": "neo",
+   "originalUrl": "https://alexwlchan.net/projects/",
+   "content": "- 개인 Git 저장소를 GitHub에서 로컬로 옮기고, 공개할 프로젝트는 개인 웹사이트 에 블로그 글과 같은 템플릿을 쓰는 정적 페이지 로 게시함\n- 외부 기여를 받기보다 다른 사람이 코드를 읽고 배울 수 있도록 공유하는 게 목적이라 GitHub의 협업 기능은 필요하지 않았음\n- 저장소에 푸시하면 Git 훅이 테스트를 실행하고, 공개 대상이면 정적 사이트 생성기가 README와 커밋 이력, 파일 트리, 변경 내역을 HTML로 만듦\n- Git의 Dumb Protocol로 별도 Git 서버 없이 전체 이력을 복제할 수 있고, 최신 버전은 압축 파일로도 내려받을 수 있음\n- HTM\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39769,
+   "title": "Show GN: ViewShelf – 꿀뷰·반디뷰 대안, 설치 없이 exe 하나로 쓰는 이미지 컬렉션 및 문서 뷰어 (오픈소스, Rus...",
+   "url": "https://news.hada.io/topic?id=39769",
+   "publishedAt": "2026-12-27T12:36:10+09:00",
+   "author": "perhapsspy",
+   "originalUrl": null,
+   "content": "압축파일(ZIP/RAR/7z/TAR 계열, 분할·중첩 포함)과 이미지 폴더, EPUB/TXT/DOCX/HWPX를 책장처럼 훑어보고 페이지 넘김/세로 스크롤로 읽는 Windows 포터블 뷰어입니다.\n- 매우 빠릅니다. Tarui v2, Rust로 구현되었습니다.\n- 설치 없이 exe 파일 하나이며, 상태 저장을 위한 db 파일과 디버깅을 위한 log 파일 하나 생성됩니다.\n- 프라이버시 우선: 네트워크 전송 없음, 썸네일 캐시 조차 기본 암호화, 로그에 파일명 없습니다.\n- 확장자가 내용과 달라도 시그니처로 판정하며, 비밀번호 압축파일 지원합니다.\n- 표지 목록에 검색, 분류, 이어보기\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-27T06:42:01+09:00",
+ "updatedAt": "2026-12-27T14:32:50+09:00",
  "counts": {
-  "items": 4,
-  "candidates": 4,
-  "aiGuess": 3
+  "items": 20,
+  "candidates": 20,
+  "aiGuess": 10
  },
  "status": "ok"
 }
