@@ -11,6 +11,15 @@
    "rssOldest": "2026-12-28T17:50:08+09:00",
    "rssNewest": "2026-12-29T03:34:37+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-29T07:20:21+09:00",
+   "rssUpdated": "2026-12-29T05:32:38+09:00",
+   "entries": 4,
+   "added": 4,
+   "rssOldest": "2026-12-28T21:39:06+09:00",
+   "rssNewest": "2026-12-29T05:32:38+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -49,6 +58,54 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 39885,
+   "title": "Three.js로 만드는 클레이 애니메이션",
+   "url": "https://news.hada.io/topic?id=39885",
+   "publishedAt": "2026-12-29T03:37:38+09:00",
+   "author": "neo",
+   "originalUrl": "https://fournarin.github.io/claymation/",
+   "content": "- claymation은 외부 3D 모델이나 영상 생성 AI 없이 모든 형상을 코드로 빚는 Three.js 기반 클레이 애니메이션 키트\n- 브라우저에서 그림을 그리면 점토 캐릭터로 살아나고, 코딩 에이전트에 장면을 문장으로 설명하면 영상으로 제작\n- 손가락으로 누른 자국과 지문을 표현하고 초당 12번 자세를 바꿀 때마다 표면도 조금씩 변형 해 스톱모션 특유의 질감을 재현\n- 코드 한 줄로 원하는 부분만 수정할 수 있고, 첫 자세와 마지막 자세가 일치하는 루프를 만들거나 웹페이지에서 실시간으로 상호작용 할 수 있음\n- 작은 세트와 소수의 캐릭터를 가까\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39886,
+   "title": "로컬망 접속만으로 Starlink 단말기의 루트 권한을 얻기까지",
+   "url": "https://news.hada.io/topic?id=39886",
+   "publishedAt": "2026-12-29T03:40:38+09:00",
+   "author": "neo",
+   "originalUrl": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal",
+   "content": "- 연구팀이 Starlink 사용자 단말기(Dish)에 물리적으로 접근하지 않고 로컬 네트워크 접속만으로 루트 권한을 획득 한 과정을 40C3에서 발표 \n- 기존 연구에서는 보안 부팅(Secure Boot)을 우회하려면 단말기 하드웨어에 직접 손을 대야 했음\n- SpaceX는 서명된 펌웨어만 실행하고 외부에 노출하는 서비스 수를 제한하며 AppArmor로 서비스를 격리해 왔음\n- 연구팀은 원격 코드 실행 취약점과 기존 커널 취약점을 결합 해 애플리케이션 샌드박스를 벗어남\n- SpaceX에 취약점을 제보한 과정과 유사한 공격을 막기 위해 SpaceX가 도입한 보안 강화 조치\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39887,
+   "title": "Lava가 Ansible 공식 레지스트리 침해 사실을 확인",
+   "url": "https://news.hada.io/topic?id=39887",
+   "publishedAt": "2026-12-29T04:32:04+09:00",
+   "author": "neo",
+   "originalUrl": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041",
+   "content": "- Lava는 공격자가 제로데이 취약점을 악용해 Ansible Galaxy 운영 인프라에 침입 한 사실을 2026년 12월 26일 발견함\n- 12월 28일 발표 당시 Red Hat은 사건을 조사 중이었으며, Ansible 커뮤니티 팀은 보안 사고를 공식 확인 하고 조사 기간에는 Galaxy 서비스를 재개하지 않겠다고 밝힘\n- Lava는 신뢰받는 컬렉션을 통해 악성 업데이트가 배포될 위험을 경고했으나, 실제 배포나 사용자 조직의 피해 사례를 보고하지는 않음\n- Lava는 공격이 발생한 12월 7일부터 내려받은 모든 컬렉션 의 무결성을 점검하도록 권고했으며, 미러나 캐시를 거쳐 받\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39888,
+   "title": "제프리 힌튼이 최신 고성능 AI 모델의 가중치 공개 금지를 제안함",
+   "url": "https://news.hada.io/topic?id=39888",
+   "publishedAt": "2026-12-29T05:32:38+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.youtube.com/watch?v=JB5VULMRP5I",
+   "content": "- 노벨 물리학상 수상자 제프리 힌튼이 ABC 뉴스 인터뷰 에서 최신 고성능 AI 모델의 가중치 공개를 금지 하되, 소스 코드 공개에는 반대하지 않는다고 밝힘\n- 가중치를 공개하면 악의적인 사용자도 수억 달러에 달하는 초기 학습 비용 을 들이지 않고 모델을 내려받아 추가 학습할 수 있음\n- AWS CEO 는 가중치를 핵물질에 비유하는 데 반대하며, 소수의 민간 기업에만 AI 기술을 맡기는 것 역시 위험하다고 반박함\n- 힌튼은 대형 AI 기업에도 신약 허가를 받는 제약사처럼 출시 전에 편익이 위험보다 크다는 점을 입증할 의무 를 부과하자고 제안함\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
  "gaps": [
@@ -59,11 +116,11 @@
    ]
   }
  ],
- "updatedAt": "2026-12-29T03:58:04+09:00",
+ "updatedAt": "2026-12-29T07:20:21+09:00",
  "counts": {
-  "items": 3,
-  "candidates": 3,
-  "aiGuess": 1
+  "items": 7,
+  "candidates": 7,
+  "aiGuess": 3
  },
  "status": "ok"
 }
