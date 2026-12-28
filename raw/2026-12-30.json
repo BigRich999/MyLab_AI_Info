@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-30",
+ "window": "2026-12-29 03:00 ~ 2026-12-30 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-29T03:58:04+09:00",
+   "rssUpdated": "2026-12-29T03:34:37+09:00",
+   "entries": 3,
+   "added": 3,
+   "rssOldest": "2026-12-28T17:50:08+09:00",
+   "rssNewest": "2026-12-29T03:34:37+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 39882,
+   "title": "Show GN: 법령 개정 일괄 점검 - 개정으로 깨지는 인용 조문(법령·조례·서식)을 찾아주는 도구",
+   "url": "https://news.hada.io/topic?id=39882",
+   "publishedAt": "2026-12-29T03:07:17+09:00",
+   "author": "hosungseo2026",
+   "originalUrl": null,
+   "content": "입법예고나 공포된 개정안을 고르면, 삭제되거나 번호가 바뀐 조항을 인용하는 법령·행정규칙·조례·규칙·서식 을 양쪽 원문과 함께 보여주는 도구를 만들었습니다. 가입 없이 바로 써볼 수 있습니다.\n 왜 만들었나 \n 한국의 법령 체계는 수십만 개의 문서가 서로 얽혀 있는 거대한 의존성 그래프(상호 참조 구조)입니다. 한 법령에 모든 기준을 일일이 복사해 적지 않고, 다른 부처의 규칙이나 지자체 조례, 민원 서식에서 \"「건축법 시행령」 제86조제1항에 따라\"처럼 특정 조문 번호를 직접 가리켜 기준을 끌어다 쓰는 방식으로 연결되어 있습니다. 코드로 치면 수많은 외부 레포지토리가 남의 모듈 내부의 특정 줄 번호를 하드코딩해 참조하고 있는데, 컴파일러나 CI 체크는 없는 상태에 가깝습니다.\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39883,
+   "title": "Show GN: AI에 붙여 쓰는 한국 데이터 API 3개 (키워드 트렌드, 화장품 랭킹, 쇼핑 순위)",
+   "url": "https://news.hada.io/topic?id=39883",
+   "publishedAt": "2026-12-29T03:16:26+09:00",
+   "author": "qpemfh11",
+   "originalUrl": null,
+   "content": "클로드 같은 AI나 자동화 코드에서 한국 데이터를 바로 불러 쓸 수 있게 만들었습니다. Apify에 올려 뒀고 지금은 3개입니다.\n 네이버 키워드 트렌드\n 검색어를 넣으면 검색이 늘었는지 줄었는지 추이가 나와요. 자동완성 검색어도 같이 나와요. 클로드를 넣어 보니 올해 9~11월 검색이 작년 같은 때의 14배쯤 되더라고요. 챗GPT라고 치는 검색은 절반쯤으로 줄었는데 챗지피티는 2.4배로 늘었어요. 1,000개에 2달러예요.\n https://apify.com/lavendered_washhouse/naver-keyword-research\n 화해 화장품 랭킹\n 급상승, 카테고리, 피부 타입\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39884,
+   "title": "MTG와 D&D 제작진이 투표자 85%의 찬성으로 노조를 결성함",
+   "url": "https://news.hada.io/topic?id=39884",
+   "publishedAt": "2026-12-29T03:34:37+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.nlrb.gov/case/19-RC-396537",
+   "content": "- Wizards of the Coast에서 매직: 더 개더링(MTG)과 던전 앤 드래곤(D&D)을 만드는 직원들이 투표자 85%의 찬성 으로 노조를 결성함\n- 미국 전국노동관계위원회(NLRB)가 공개한 투표 결과, 찬성률은 Studio X 에서 83%, D&D 팀 에서 93%에 달함\n- 두 팀 모두 투표권이 있는 직원의 과반 이 노조 결성에 찬성함\n- 사측은 10월에 노조를 자발적으로 인정해 달라는 직원들의 요청을 거부하고 NLRB에 비밀투표를 요청하겠다고 밝힘\n- 사측은 투표 결과가 나오기 전부터 노조와의 협력에 대비해 노사관계 담당 이사 채용 에 나섬\n 두 팀 모두 전체 유권자의 과\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  }
+ ],
+ "gaps": [
+  {
+   "between": [
+    "2026-12-28T13:00:04+09:00",
+    "2026-12-28T17:50:08+09:00"
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-29T03:58:04+09:00",
+ "counts": {
+  "items": 3,
+  "candidates": 3,
+  "aiGuess": 1
+ },
+ "status": "ok"
+}
