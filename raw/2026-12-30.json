@@ -20,6 +20,15 @@
    "rssOldest": "2026-12-28T21:39:06+09:00",
    "rssNewest": "2026-12-29T05:32:38+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-29T15:57:30+09:00",
+   "rssUpdated": "2026-12-29T15:01:12+09:00",
+   "entries": 20,
+   "added": 20,
+   "rssOldest": "2026-12-29T07:42:32+09:00",
+   "rssNewest": "2026-12-29T15:01:12+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -106,6 +115,246 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 39894,
+   "title": "체스를 다섯 판씩 둬 보니 Astra는 2승, Fable은 전패",
+   "url": "https://news.hada.io/topic?id=39894",
+   "publishedAt": "2026-12-29T07:42:32+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- FIDE 클래식 레이팅 약 2100인 체스 선수가 Astra 6.2에 3승 2패, Fable 5.2에 5전 전승 을 거둠\n- 두 모델 모두 오프닝 정석에 강했지만, 정석을 벗어나자 Astra는 한 판을 거의 완벽하게 둔 반면 Fable은 번번이 무너짐\n- Astra는 다섯 판을 통틀어 불가능한 수를 한 번만 시도했지만, Fable은 매 판 체스 규칙이나 UCI 표기 형식을 어김 \n- 복기에서 Fable은 상대가 한 수 만에 체크메이트할 수 있다는 사실 을 놓쳤고, Astra는 규칙상 불가능한 수를 체크라고 해설함\n- 체스처럼 답을 검증하기 쉬운 문제에서도 자신 있게 엉뚱한 해설을 내놓는 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39895,
+   "title": "SELECT FOR UPDATE 없이, UPDATE 위치만 바꿔서 중복 요청 막기",
+   "url": "https://news.hada.io/topic?id=39895",
+   "publishedAt": "2026-12-29T08:23:54+09:00",
+   "author": "letnaturebe",
+   "originalUrl": null,
+   "content": "Slack 연차 관리 앱을 만들고 있는데, 승인 코드를 보다가 race condition을 하나 발견했습니다. 승인 요청이 \"따닥\" 두 번 들어오면 연차가 두 번 차감될 수 있는 구조였어요.\n- 상태를 검사하는 코드가 있어도, 두 요청이 동시에 pending을 읽으면 둘 다 통과합니다\n- 보통은 SELECT ... FOR UPDATE로 줄을 세우는데, 저는 UPDATE 위치만 바꿔서 막았습니다\n- UPDATE도 어차피 그 행에 exclusive lock을 잡으니, 연차 차감보다 앞으로 옮기고 WHERE에 status = 'pending'을 넣었습니다\n- 바뀐 행(affected)이 1이면 진행하고, 0이면 이미 처리된\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39896,
+   "title": "어차피 AI가 나를 대체한다면, 내 손으로 만들고 싶다 - DeepSeek 엔지니어의 회고",
+   "url": "https://news.hada.io/topic?id=39896",
+   "publishedAt": "2026-12-29T08:37:17+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- DeepSeek V4.1의 핵심 어텐션 커널을 개발한 엔지니어가 자신의 전문 기술을 AI에 가르치며 스스로 일자리를 잃을 날을 앞당기고 있는 심경 을 담은 연말 회고\n- 2026년 상반기만 해도 세상에 못 짤 GPU 커널이 없다고 자신했지만, 불과 반년 만에 AI가 커널 설계와 구현까지 맡기 시작함\n- 더 좋은 AI가 나올 때까지 푹 자면서 기다리자는 ‘큰잠 이론(Big Sleep Theory)’ 이 유행하지만, 정작 자신이 지금 일을 멈추면 그 AI도 세상에 나오지 못함\n- 어차피 누군가 자신을 대체할 AI를 만든다면 태평양 건너편의 누군가보다 자신의 손으로 직접 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39897,
+   "title": "Fraude - Anthropic의 각종 논란을 기록하는 ‘수치의 전당’",
+   "url": "https://news.hada.io/topic?id=39897",
+   "publishedAt": "2026-12-29T08:40:17+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anthropic을 둘러싼 정책 변경, 서비스 장애, 성능 저하, 과금 문제, 저작권 소송 등을 한곳에 모은 공개 아카이브\n- 2023년 10월부터 2026년 12월까지 52건의 논란을 정책, 법률, 신뢰성, 품질, 안전 5개 분야 로 분류\n- 경쟁사의 Claude 접근 차단, 구독 요금제 혜택 축소, Claude Code 성능 저하, 캐시 정책 변경에 따른 추가 과금 의혹 등을 기록\n- 공식 발표와 법원 문서, 당사자의 GitHub 이슈 등 1차 자료 26건과 커뮤니티 보고 26건 을 구분하고 원문과 증빙 자료를 함께 제공\n- 누구나 GitHub 이슈로 제보할 수 있으며, 프로젝트 자체에도\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39898,
+   "title": "FastAPI에 FastMCP 기반 MCP 서버 기능 추가",
+   "url": "https://news.hada.io/topic?id=39898",
+   "publishedAt": "2026-12-29T08:43:17+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- FastAPI를 mcp 옵션과 함께 설치하면 app.mcp() 로 FastMCP 기반 MCP 서버 를 만들 수 있음\n- 파이썬 함수에 @mcp.tool 을 붙이면 AI 애플리케이션이 도구를 발견하고 호출할 수 있음\n- 의존성이 없는 함수에 데코레이터 두 개를 붙여 HTTP 엔드포인트와 MCP 도구로 동시에 등록 할 수 있음\n- FastAPI의 인증 의존성은 MCP 도구에 적용되지 않으므로 MCP 서버를 보호하려면 FastMCP 인증 제공자를 별도로 설정해야 함\n- 두 프레임워크의 Depends() 를 하나의 Annotated 타입에 함께 선언하면 동일한 의존성 함수를 재사용할 수 있음\n MCP 서버 생성과 도\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39899,
+   "title": "Show GN: tinykey - 모바일 로컬추론 음성인식 키보드",
+   "url": "https://news.hada.io/topic?id=39899",
+   "publishedAt": "2026-12-29T08:48:16+09:00",
+   "author": "rayinclay",
+   "originalUrl": null,
+   "content": "안녕하세요, 이전에 vvrite 라는 음성인식 맥 앱을 만들었었습니다(https://news.hada.io/topic?id=27728).\n 어제 긱뉴스에서 소개해주신 tinyasr(https://news.hada.io/topic?id=39826) 을 테스트해 봤는데 너무 괜찮더라고요? 그래서 vvrite도 업데이트하고, 모바일버전도 만들었습니다.\n 무료로 구독없이 서버없이 전부 폰에서 돌아가는 음성인식 키보드 tinykey 입니다. 영상 보시면 아시겠지만 성능이 꽤 만족스럽습니다.\n 안드로이드는 출시되었고, 아이폰은 testflight 중입니다. 원본모델 라이선스따라 소스 공개 중입니다(https://\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39900,
+   "title": "Traccar - 2,000종 넘는 GPS 기기의 위치 데이터를 한 서버와 API로 관리하는 플랫폼",
+   "url": "https://news.hada.io/topic?id=39900",
+   "publishedAt": "2026-12-29T09:00:03+09:00",
+   "author": "xguru",
+   "originalUrl": "https://github.com/traccar/traccar-client",
+   "content": "- 제조사마다 다른 200여 개 GPS 통신 프로토콜 을 Java 서버에서 처리해 여러 기종을 섞어 써도 하나의 REST API로 위치 조회 가능\n- 전용 추적기와 함께 스마트폰에 Traccar Client 를 설치해 위치를 보내는 방식도 지원\n- 브라우저 대시보드 와 모바일 관리 앱에서 차량이나 장비의 현재 위치와 이동 기록 확인 가능\n- 지도에 구역을 지정하고 진입과 이탈 같은 이벤트에 이메일이나 문자 알림 연결 가능\n- 운행 내역과 운전 습관을 상세 보고서 또는 요약 보고서로 확인\n- Docker Compose로 서버와 MySQL을 함께 실행할 수 있고 다른 주요 SQL 데이터\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39902,
+   "title": "30년 만에 Linux와 오픈소스를 떠나 나만의 배포판을 만들기로 했다",
+   "url": "https://news.hada.io/topic?id=39902",
+   "publishedAt": "2026-12-29T09:02:54+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 1996년부터 SuSE, Debian, NixOS를 거쳐 30년간 Linux를 사용해 온 개발자가 Linux와 자유 오픈소스 소프트웨어(FLOSS)를 모두 떠나기로 결심 \n- 2027년부터 서버 두 대를 NetBSD로 이전할 계획으로, BSD 계열 가운데 AI가 생성한 코드에 가장 엄격한 정책을 적용한다고 판단해 선택\n- 다만 NixOS처럼 원하는 시스템 상태를 설정 파일로 정의하는 선언적 구성 방식 은 포기할 수 없어 데스크톱과 홈랩은 당분간 NixOS를 유지\n- 원하는 운영체제가 존재하지 않으니 패키지 관리자부터 선언적 시스템 구성 도구까지 직접 개발해 자신만의 배포판을 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39903,
+   "title": "FLiTo - 사진 한 장에서 한 번의 생성 단계로 3D 물체를 만드는 Apple의 모델",
+   "url": "https://news.hada.io/topic?id=39903",
+   "publishedAt": "2026-12-29T09:10:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 기존 LiTo 모델의 25단계 생성 과정을 지식 증류를 통해 한 단계로 압축 해 애플실리콘 Mac에서도 몇 초 만에 3D 물체 생성 가능\n- 이미지에서 물체의 형태와 외관을 표현하는 토큰을 예측하고, LiTo 디코더를 통해 시점에 따라 외관이 달라지는 3D 가우시안 또는 메시로 복원\n- 로컬 데모에서 생성한 물체를 자유롭게 돌려볼 수 있으며, 3D 편집 도구에서 사용할 수 있도록 GLB 파일로 내보내기 지원\n- Apple이 Objaverse 물체 50개의 518×518 이미지를 사용해 측정한 평균 생성 시간은 M5 Max에서 3.2초, NVIDIA B200에서 0.2초 \n- 같은 M5 Max에서\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39904,
+   "title": "fframes - Rust 코드로 애니메이션과 동영상을 만드는 오픈소스 프레임워크",
+   "url": "https://news.hada.io/topic?id=39904",
+   "publishedAt": "2026-12-29T09:20:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- Rust 코드로 도형과 텍스트를 배치하고 움직임을 지정해 애니메이션, 차트, 자막, 제품 시연 영상 등을 제작\n- 특정 시간에 도형이 어디에 있고 크기가 얼마인지만 지정하면, 중간 과정은 자동으로 계산 해 자연스럽게 움직이는 영상으로 만들어 줌\n- SVG 벡터 그래픽과 GPU 셰이더를 조합해 도형 안에 시각 효과를 넣거나 움직이는 배경을 만들 수 있음\n- 실시간 미리보기 에서 타임라인을 앞뒤로 이동하며 결과를 확인하거나, frame 1s 처럼 특정 시점의 한 장만 렌더링 가능\n- Skia 기반으로 macOS에서는 Metal, Linux에서는 Vulkan을 이용해 GPU \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39909,
+   "title": "자금 부족으로 Linux man-pages의 유지보수가 중단됐다",
+   "url": "https://news.hada.io/topic?id=39909",
+   "publishedAt": "2026-12-29T09:55:31+09:00",
+   "author": "neo",
+   "originalUrl": "https://lwn.net/Articles/989215/",
+   "content": "- Linux man-pages 유지보수 담당자가 자금 부족으로 man-pages와 shadow에서 맡은 작업을 무기한 중단 하기로 함\n- 지난 2년간 물가는 올랐지만 후원금 인상은 없었고, 후원사가 5곳에서 3곳으로 줄어 후원금 총액도 크게 감소\n- 매년 계약 갱신에 수개월이 걸리는 데다 갱신 여부도 불확실한 상황\n- Google이 보안 개선 지원 프로그램에서 shadow를 제외하면서 관련 지원금도 끊긴 것으로 보임\n- 두 프로젝트 중 하나에라도 관심이 있는 기업에 다시 한번 작업 후원을 요청 함\n 후원금이 줄어든 경위\n- 2년여 전 후원을 요청한 뒤 여러 후원사와 계약을\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39910,
+   "title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
+   "url": "https://news.hada.io/topic?id=39910",
+   "publishedAt": "2026-12-29T10:56:13+09:00",
+   "author": "galapagos",
+   "originalUrl": null,
+   "content": "LogoPure는 AI로 만든 로고 PNG를 브라우저에서 깔끔한 SVG와 실사용 파일 묶음(투명 PNG, PDF, 파비콘, 다크/라이트 버전 등 최대 20개)으로 변환해 주는 도구입니다. 회원가입이나 이메일 입력 없이 바로 로고 이미지를 올려 변환 결과를 미리보고, 원본과 확대 비교해 볼 수 있습니다.\n 제주에서 혼자 앱과 웹 툴을 만들고 있는 제작자입니다. 로고를 맡기자니 비용이 꽤 들어 ChatGPT나 Ideogram으로 직접 만들어 봤는데, 막상 사이트 헤더나 명함, 스티커에 쓰려니 배경이 안 빠지거나 확대하면 계단이 생기고, 작은 오타가 섞이거나 커팅기(Cricut)에서 글자 안쪽 구멍이 겹쳐 망가지는 일이 잦았습니다. 이 과정을 매번 수작업으로 고치기 번거로워서 만들었습니다.\n 미리보기는 무료이며, 전체 파일 묶음 다운로드만 베타 기간 $9~$19 일회성 결제(구독 없음)로 열어 뒀습니다.\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39913,
+   "title": "카카오클라우드, 관리자 계정 탈취로 개인정보 유출 - 액세스 키 등 인증정보도 유출 정황",
+   "url": "https://news.hada.io/topic?id=39913",
+   "publishedAt": "2026-12-29T11:20:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 카카오엔터프라이즈가 운영하는 카카오클라우드에서 외부 공격에 의한 내부 시스템 무단 접근과 개인정보 유출 이 발생\n- 12월 24일 오후 8시 16분경 비정상적인 외부 접근을 통해 관리자 계정이 탈취된 정황을 확인\n- 유출된 개인정보는 이메일 주소(ID), 사용자명, 비밀번호 로, 일방향 암호화해 저장한 비밀번호 중 일부가 해독된 정황도 확인됨\n- 클라우드 자원에 접근하는 데 사용하는 액세스 키(AccessKey), 시크릿(Secret) 등 인증정보까지 유출된 정황 이 있어 기존 인증정보의 폐기 및 교체를 진행 중\n- 한국인터넷진흥원(KISA)에 침해사고\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39915,
+   "title": "Show GN: Social Bench - 실제 사용 후기로 매긴 AI 모델 순위",
+   "url": "https://news.hada.io/topic?id=39915",
+   "publishedAt": "2026-12-29T12:58:02+09:00",
+   "author": "poleewer",
+   "originalUrl": null,
+   "content": "AI 모델을 직접 써 본 사람들의 후기를 모아 점수와 순위로 보여 주는 사이트입니다.\n AI 모델 여론 조사 느낌으로 봐 주시면 될 것 같아요. 가입 없이 바로 보실 수 있습니다.\n 새 모델이 나올 때마다 회사들이 발표하는 벤치마크를 어느 순간부터 흐린 눈으로 보게 되더라구요.\n 벤치마크와 실제로 써 본 체감 사이에 괴리가 느껴져서, 다른 사람들은 각 모델을 어떻게 받아들이고 있는지 알고 싶어 만들어 봤습니다.\n 실제로도 성능 시험 순위와 사용자 평이 실제로 꽤 다르게 나오더라구요.\n- 12월 29일 기준으로 Opus 5.6은 순위에 있는\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39916,
+   "title": "거의 모든 인간이 영구적으로 고용 불가능한 상태가 될 것",
+   "url": "https://news.hada.io/topic?id=39916",
+   "publishedAt": "2026-12-29T13:08:14+09:00",
+   "author": "dongho42",
+   "originalUrl": null,
+   "content": "개요\n- Anthropic에서 AI 정렬(Alignment), 통제(Control), 안전장치(Safeguards) 연구를 담당해 온 Tao Lin이 Palisade Research와의 인터뷰에서 초지능의 등장과 인류의 미래에 대한 개인적 전망을 밝힘\n- 2027년 말경 거의 모든 분야에서 인간 최고 전문가와 동등하거나 그 이상의 능력을 갖춘 AI가 등장할 것 으로 예상\n- 장기적으로 거의 모든 인간이 영구적으로 고용 불가능한 상태에 놓이고, 생존을 위해 전적으로 정부 복지에 의존하게 될 가능성이 매우 높다고 전망\n- 인류의 직접적인 멸종보다는 AI가 인간의 욕구를 충족시키면서도 인류 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39917,
+   "title": "FreeInkType - 한글 11,172자를 포함한 28,515자를 1.12MB에 담은 ESP32용 폰트 엔진",
+   "url": "https://news.hada.io/topic?id=39917",
+   "publishedAt": "2026-12-29T13:45:53+09:00",
+   "author": "hambuga",
+   "originalUrl": null,
+   "content": "- ESP32 기반 전자책 리더를 위해 개발한 경량 벡터 폰트 엔진\n- 1.12MB의 폰트 데이터로 28,515개 문자를 자유롭게 크기 조절하며 렌더링 가능 \n- 동일한 문자를 15가지 크기의 비압축 2비트 비트맵으로 저장하면 약 114.06MB가 필요해, 저장 공간을 약 99% 절약\n- 새로운 글자 크기를 추가해도 별도의 폰트 데이터가 필요 없음\n- FreeType이나 외부 RAM 없이 ESP32-C3에서 안티앨리어싱 지원 \n- 글자의 너비를 먼저 계산해 줄바꿈을 처리하고, 필요한 글자를 몇 픽셀 행씩 나눠 렌더링\n- 현대 한글 11,172자 전체를 약 73KB에 저장 \n- 한자와 가나 10,89\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39918,
+   "title": "Show GN: 콜비 - 통화가 끝나면 예약 내용을 정리해 캘린더에 넣어 주는 안드로이드 비서 앱",
+   "url": "https://news.hada.io/topic?id=39918",
+   "publishedAt": "2026-12-29T14:00:20+09:00",
+   "author": "kyhwin2000",
+   "originalUrl": null,
+   "content": "에이닷 전화를 쓰다가 통화 녹음 결제하라길래 귀찮아서 직접 만들었네요...\n 통화가 끝나면 통화 녹음을 글로 바꿔 예약 내용을 정리하고 캘린더에 넣어 주는 안드로이드 앱입니다.\n 이름은 콜 비서 줄여서 콜비입니다. (제가 만든 앱입니다.)\n 전화로 예약을 받는 1인 사업자, 미용실·네일숍·식당·학원처럼 예약 전화가 많은 가게를 위해 만들었습니다.\n 화가 끝나면 1~2분 안에 누가·언제·무엇을·얼마에 이야기했는지 노트로 정리되고,\n 통화에서 잡힌 예약은 캘린더에 자동으로 올라갑니다.\n 전화가 오거나 걸 때는 그 번호와의 지난\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39919,
+   "title": "OpenAI용 Amazon Bedrock 관리형 에이전트 (preview)",
+   "url": "https://news.hada.io/topic?id=39919",
+   "publishedAt": "2026-12-29T14:23:42+09:00",
+   "author": "axis0",
+   "originalUrl": null,
+   "content": "- Amazon Bedrock Managed Agents for OpenAI(BMA)를 사용하면 OpenAI 모델을 사용하는 상태 저장형 장기 실행 에이전트를 구축하고 실행할 수 있습니다.\n- 추론 및 세션 상태는 Amazon Bedrock에 유지되고, 도구 실행은 사용자가 제어하는 ​​컴퓨팅 환경에서 수행되며, 기존 ID 및 권한이 그대로 적용됩니다.\n- 예전 방식 vs BMA에서 달라진 점\n- 에이전트 루프와 하네스: 예전에는 도구 호출·반복·실패 재시도·하위 에이전트 위임을 코드로 직접 관리해야 했지만, BMA는 OpenAI 모델에 맞춘 하네스(Codex 계열 실행 루프)를 돌리고 턴 도중 방\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39920,
+   "title": "Claude Desktop에서 부정 사용 방지용 기기 검사 코드 제거",
+   "url": "https://news.hada.io/topic?id=39920",
+   "publishedAt": "2026-12-29T14:31:51+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Anthropic이 Claude Desktop에서 기기 정보 수집 테스트를 전면 중단 하고 관련 코드를 제거한 업데이트를 배포함\n- 2026년 12월 15일부터 27일까지 Claude Desktop을 사용한 Free, Pro, Max, Ultra 계정의 10% 미만 이 대상이었으며 Team과 Enterprise는 제외됨\n- 하드웨어 일련번호와 보안 칩 공개 키의 해시값, 디스크 암호화 상태, VPN 사용 여부 등을 수집했으며 채팅이나 문서, 사용자가 입력한 내용은 읽지 않음\n- Anthropic은 검사 코드의 범위가 필요 이상으로 넓어 실제로 수집하지 않은 데이터에도 접근할 여지가 있었다고 인정함\n- 법적\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39921,
+   "title": "OpenBSD가 Game of Trees를 기본 시스템으로 옮기고 포트를 제거",
+   "url": "https://news.hada.io/topic?id=39921",
+   "publishedAt": "2026-12-29T15:01:12+09:00",
+   "author": "neo",
+   "originalUrl": "https://mail-archive.com/source-changes@openbsd.org/msg166867.html",
+   "content": "- OpenBSD가 버전 관리 시스템 Game of Trees( got )를 기본 시스템에 통합 해 별도 패키지 설치 없이 사용 할 수 있게 됨\n- 기존 devel/got 포트와 패키지는 제거되며, 통합된 버전은 조만간 새 OpenBSD 스냅샷에 포함될 예정\n- 기존에는 클라이언트만 기본으로 빌드했지만 이제는 서버를 포함한 모든 프로그램을 기본으로 빌드 함\n- 서비스 계정 3개의 사용자 ID와 그룹 ID가 바뀌므로 기존 설치 환경에서는 해당 계정 설정을 조정해야 함\n- 앞으로는 변경 사항을 OpenBSD CVS에 먼저 커밋 한 뒤 got.git 저장소에 동기화하며, 독립 릴리스도 계속 제공\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
   }
  ],
  "gaps": [
@@ -114,13 +363,19 @@
     "2026-12-28T13:00:04+09:00",
     "2026-12-28T17:50:08+09:00"
    ]
+  },
+  {
+   "between": [
+    "2026-12-29T05:32:38+09:00",
+    "2026-12-29T07:42:32+09:00"
+   ]
   }
  ],
- "updatedAt": "2026-12-29T07:20:21+09:00",
+ "updatedAt": "2026-12-29T15:57:30+09:00",
  "counts": {
-  "items": 7,
-  "candidates": 7,
-  "aiGuess": 3
+  "items": 27,
+  "candidates": 27,
+  "aiGuess": 17
  },
  "status": "ok"
 }
