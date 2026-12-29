@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-31",
+ "window": "2026-12-30 03:00 ~ 2026-12-31 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-30T03:58:10+09:00",
+   "rssUpdated": "2026-12-30T03:36:24+09:00",
+   "entries": 2,
+   "added": 2,
+   "rssOldest": "2026-12-29T15:57:39+09:00",
+   "rssNewest": "2026-12-30T03:36:24+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 39958,
+   "title": "2.6 GB Marlin-4B, 6개 평가 평균에서 Gemma 3 12B를 앞서",
+   "url": "https://news.hada.io/topic?id=39958",
+   "publishedAt": "2026-12-30T03:33:24+09:00",
+   "author": "neo",
+   "originalUrl": "https://huggingface.co/spaces/SimeronAI/Marlin-4B-Demo",
+   "content": "- Simeron Technologies가 Qwen3.5-4B를 기반으로 수학 문제 풀이와 코드 생성에 쓸 수 있는 4비트 양자화 모델 Marlin-4B(2.6 GB) 가중치를 공개\n- 자체 벤치마크 6개 평균은 66.0%로 Gemma 3 12B의 63.9% 를 웃돌고 Mistral Small 3.2 24B도 앞섰지만, Qwen3.5-9B의 68.8%에는 못 미침\n- Apple M4 Max에서 4비트 모델의 생성 속도는 초당 114.9토큰 으로 측정됨\n- 모델 파라미터를 늘리지 않고 반복 추론 중간 상태를 별도 KV 메모리에 저장해 다음 추론 단계에서 활용\n- 브라우저 데모 나 Ollama로 파이썬 코드 생성 등을 시험할 수 있지만, 최신 코\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 39959,
+   "title": "수체 위 GLₙ의 랭글랜즈 상호성과 대 리만 가설을 다룬 익명의 Lean 코드",
+   "url": "https://news.hada.io/topic?id=39959",
+   "publishedAt": "2026-12-30T03:36:24+09:00",
+   "author": "neo",
+   "originalUrl": "https://github.com/constantterm/gln",
+   "content": "- 익명의 작성자가 constantterm/gln 저장소의 Challenge.lean 에 수체 위 GLₙ의 랭글랜즈 상호성 과 대 리만 가설을 함께 담음\n- 같은 범위의 라마누잔 추측과 셀베르그 추측도 다룸\n- 고윳값이 λ = 1/4인 마스 형식의 대수성 도 포함\n- 모티브에 대한 리만 가설과 보형성, 아벨 다양체에 대한 퐁텐-마주르 추측까지 다룸\n- README는 각 주제를 나열하지만 증명 완성 여부나 검증 결과 는 명시하지 않음\n Challenge.lean 이 다루는 수학 문제\n- 수체 위의 일반선형군 GLₙ 을 대상으로 랭글랜즈 상호성, 라마누잔 추측, 셀베르그 추측을 다룸\n- 마스 형식(Ma\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  }
+ ],
+ "gaps": [
+  {
+   "between": [
+    "2026-12-29T15:01:12+09:00",
+    "2026-12-29T15:57:39+09:00"
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-30T03:58:10+09:00",
+ "counts": {
+  "items": 2,
+  "candidates": 2,
+  "aiGuess": 1
+ },
+ "status": "ok"
+}
