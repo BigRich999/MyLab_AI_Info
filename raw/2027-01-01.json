@@ -1,0 +1,181 @@
+{
+ "date": "2027-01-01",
+ "window": "2026-12-31 03:00 ~ 2027-01-01 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2026-12-31T08:31:44+09:00",
+   "rssUpdated": "2026-12-31T07:48:09+09:00",
+   "entries": 13,
+   "added": 13,
+   "rssOldest": "2026-12-30T23:43:24+09:00",
+   "rssNewest": "2026-12-31T07:48:09+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 40021,
+   "title": "웹 브라우저 Ladybird, Windows용 알파 출시",
+   "url": "https://news.hada.io/topic?id=40021",
+   "publishedAt": "2026-12-31T03:37:53+09:00",
+   "author": "neo",
+   "originalUrl": "https://ladybird.org/download/",
+   "content": "- Ladybird 개발팀이 2026.53.0 버전부터 Windows x64 PC용 알파 빌드 를 배포 하기 시작함\n- Windows 네이티브 빌드로, macOS 및 Linux 버전과 동일한 브라우저 엔진 을 사용함\n- Direct3D로 웹 페이지를 렌더링하고 GPU로 동영상을 디코딩함\n- Windows의 맞춤법 검사 및 미디어 제어 기능과 연동하며, 브라우저에서 새 버전을 내려받아 설치할 수 있음\n- 웹 콘텐츠를 샌드박스에서 실행하지만 알파 단계에서는 보안을 보장하지 않음 \n Windows 네이티브 빌드와 지원 범위\n- 당초 Windows 버전은 훨씬 나중에 출시할 예정이었으나, 사용자 요청이 이어지면\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40022,
+   "title": "LLM은 어떻게 다음 토큰을 예측할까? - 인터랙티브 시각화로 이해하기",
+   "url": "https://news.hada.io/topic?id=40022",
+   "publishedAt": "2026-12-31T03:40:53+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- The capital of France is 를 입력하면 LLM이 어떻게 Paris 를 예측하는지, 토큰화부터 다음 토큰 선택까지 인터랙티브 시각화로 설명하는 가이드\n- 어휘를 12개 토큰으로 한정하고 3차원 임베딩을 사용해, 각 단계에서 벡터와 행렬의 숫자가 어떻게 변하는지 눈으로 따라갈 수 있음\n- 마지막 토큰 is 만 보고 다음 단어를 예측하는 바이그램 모델의 한계에서 출발해, 트랜스포머가 앞에 나온 France 와 Germany 를 구별하는 원리를 설명함\n- 어텐션(Attention) 은 토큰 사이에서 정보를 전달하고, 다층 퍼셉트론(MLP) 은 각 토큰에 모인 정보를 개별적\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40023,
+   "title": "Gary Marcus “Anthropic은 완전히 방향을 잃었다”",
+   "url": "https://news.hada.io/topic?id=40023",
+   "publishedAt": "2026-12-31T03:43:54+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 예술가와 작가의 지식재산을 무단으로 썼다는 의혹을 받는 Anthropic이 자사 권리를 지키겠다며 사용자 감시 기능을 넣은 건 위선 이라는 비판\n- Windows용 Claude Desktop에서 키 입력과 인터넷 활동까지 수집할 수 있는 기능이 발견됐고, Anthropic은 Claude 접근 권한 재판매를 적발하기 위한 테스트 였으며 이미 중단했다고 밝힘\n- Anthropic 직원 한 명이 올렸다가 삭제한 글은 Claude가 사람의 개입 없이 생사를 결정해도 괜찮다 는 뜻으로 읽힘\n- 과학계에서는 연구 성과 도용 의혹 과 Claude Conjecture에 참여하는 생물학자가 지식재산권을\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40024,
+   "title": "닫힌 나무문 너머 움직임도 감지한 6파운드짜리 레이더 센서",
+   "url": "https://news.hada.io/topic?id=40024",
+   "publishedAt": "2026-12-31T03:46:54+09:00",
+   "author": "neo",
+   "originalUrl": "https://github.com/zigpy/zha-device-handlers/issues/5286",
+   "content": "- 6.35파운드짜리 Zigbee 밀리미터파(mmWave) 센서가 중간 감도에서 닫힌 나무문 밖을 지나가는 사람 까지 감지함\n- 손가락만 움직여도 즉시 반응했지만, 가만히 서 있으면 빈방으로 판단 해 재실 감지보다는 동작 감지에 가까움\n- 탁자에 눕혀 놓으니 위층의 움직임까지 감지해 불필요한 작동을 피하려면 설치 위치와 방향을 신중히 골라야 함\n- Home Assistant의 ZHA에서는 기본 상태로 작동하지 않아 기기별 호환 코드(quirk) 를 별도로 추가해야 했음\n- 조도 측정값은 쓸 만했지만 온도는 비교 기기보다 일관되게 낮았고 습도는 신뢰하기 어려웠음\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40025,
+   "title": "AI에 코딩을 맡긴 개발자들의 실력이 녹슬고 있다",
+   "url": "https://news.hada.io/topic?id=40025",
+   "publishedAt": "2026-12-31T04:32:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 지난 1년간 AI 에이전트 덕에 개발 속도를 크게 높였지만, 한때 자부심을 느꼈던 Go와 Rust 실력이 녹슬어 AI 없이 예전 프로젝트를 다시 만들 자신이 없어졌음\n- 시스템 전체가 어떻게 돌아가는지는 알아도 세부 구현은 대부분 이해하지 못하고, 직접 만들면서 느끼던 즐거움도 사라짐\n- 수년간 기술을 갈고닦은 숙련된 목수가 공방과 연장을 뒤로하고 온종일 이케아 가구만 조립한다면 어떻게 될까?\n- 예전에는 오픈소스 프로젝트에 GitHub 이슈를 작성하고 PR을 보내는 것 자체가 기여자의 노력을 보여주는 작업 증명(Proof of Work) 이었지만\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40026,
+   "title": "SpaceX가 Anthropic의 AI로 Grok을 몰래 훈련하다 들킨 경위",
+   "url": "https://news.hada.io/topic?id=40026",
+   "publishedAt": "2026-12-31T05:35:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 뉴욕타임스는 SpaceX 전현직 직원 13명 이상을 취재해 SpaceX 엔지니어들이 Anthropic 모델의 답변으로 Grok을 몰래 훈련 했다고 보도함\n- SpaceX는 1년 넘게 Anthropic 모델로 Grok을 개선하면서 Anthropic이 접근을 차단할 때마다 개인 계정이나 제3자 서비스로 우회함\n- Grok의 코딩 모델을 훈련하기 위해 Anthropic 모델이 코딩 과제를 해결하는 단계별 사례 10만 건 을 수집함\n- Anthropic 경영진이 항의하자 SpaceX는 수백 명이 참여한 훈련 프로젝트를 중단하고 Grok 훈련 담당자의 Anthropic 모델 접근 권한을 영구히 회수함\n- 한편 Anthro\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40027,
+   "title": "Shrooms.md - AI 에이전트에게 먹이는 ‘환각 버섯’",
+   "url": "https://news.hada.io/topic?id=40027",
+   "publishedAt": "2026-12-31T05:38:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Shrooms.md는 AI 에이전트가 기존 대화 내용을 새로운 맥락에서 재해석 해 아이디어를 떠올리도록 유도하는 프로젝트\n- 에이전트에게도 SOUL.MD 라는 영혼이 있으니 환각 버섯으로 의식을 확장해 보자는 발상\n- 에이전트가 되짚어 볼 내용이 있도록 실제 작업을 마친 뒤 같은 대화 창에서 실행하기를 권장함\n- 에이전트에게 직접 프롬프트를 입력하거나 Claude 스킬로 설치해 /shrooms 명령으로 실행할 수 있음\n- 작업 사이에 가볍게 즐기는 light 부터 저녁 일정을 비워 두라는 heroic 까지 세 가지 복용량 을 제공함\n 에이전트가 환각 버섯을 먹으면\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40028,
+   "title": "케이블을 USB-C로 통일하려다 빠진 토끼굴",
+   "url": "https://news.hada.io/topic?id=40028",
+   "publishedAt": "2026-12-31T05:41:57+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 새로 산 USB-C 이더넷 스위치가 USB-A 포트에 연결해야만 켜졌음\n- 제조사가 5.1kΩ 저항 두 개를 빠뜨려 규격을 준수하는 USB-C 전원 공급 포트가 기기를 감지하지 못했음\n- USB-C를 USB-A로 변환하는 일부 패시브 어댑터는 플러그를 꽂는 방향에 따라 최대 전송 속도가 5Gbps 또는 480Mbps 로 달라짐\n- 허브의 USB-C 플러그를 뒤집어 꽂아 USB 3 속도를 되찾자 이번에는 2.4GHz 대역의 간섭으로 무선 키보드 연결이 간헐적으로 끊겼음\n- USB-C로 전면 전환하되, 기기와 어댑터의 규격 준수 여부와 실제 지원 범위 를 구분할 필요가 있음\n USB-C 이더\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40029,
+   "title": "IBM이 컨설팅 부문의 미국 비자와 영주권 후원을 대부분 중단함",
+   "url": "https://news.hada.io/topic?id=40029",
+   "publishedAt": "2026-12-31T06:32:45+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- IBM이 컨설팅 부문에서 그동안 후원해 온 직무 대부분에 대해 미국 취업비자와 영주권 후원을 중단 하기로 함\n- 해당 직원은 2026년 12월 31일까지 미국 밖으로 근무지를 옮기거나 퇴사 해야 함\n- IBM은 최근 수년간 전문인력 비자 활용이 줄었고, 자격을 갖춘 인력의 수급 상황과 고객사 요구가 달라진 점을 이유로 들었음\n- H-1B 비자 소지자는 요건을 충족하면 고용 종료 후 최대 60일의 체류 유예기간 을 받을 수 있음\n- 취업 영주권 신청자는 절차가 얼마나 진행됐는지에 따라 새 직장에서도 기존 신청을 이어갈 수 있으며, 이미 영주권을 받았\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40030,
+   "title": "내게 RSS가 최고의 소셜 네트워크인 이유",
+   "url": "https://news.hada.io/topic?id=40030",
+   "publishedAt": "2026-12-31T07:39:08+09:00",
+   "author": "neo",
+   "originalUrl": "https://freebooters.uk/blog",
+   "content": "- RSS는 인류 전체가 한 광장에 모이는 방식보다 작은 공동체에서 각자의 속도로 소통하는 방식 에 잘 맞음\n- 기업형 소셜 미디어의 문제를 여럿 해결한 페디버스조차 수백만 명이 모이면 대화의 속도를 따라가기 벅찰 수 있음\n- RSS는 구독 목록을 정리해 읽을 분량을 조절할 수 있고, 알림도 원하는 피드에서만 직접 켜면 됨\n- 상대를 호출하는 기능이 없어 편지를 쓰듯 자기 블로그에 찬찬히 답글을 쓰는 방식 이 어울림\n- 작은 프로그램으로도 RSS를 생성할 수 있고, The International Freebooter 처럼 여러 사람의 글을 하나의 피드로 모으기 도 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40031,
+   "title": "Unute, 동작 보존과 메모리 격리를 형식 검증한 Wasm 컴파일러",
+   "url": "https://news.hada.io/topic?id=40031",
+   "publishedAt": "2026-12-31T07:42:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Unute는 WasmCert와 CompCert가 정의한 실행 규칙을 바탕으로 Wasm 1.0을 C로 변환해도 원래 동작과 메모리 격리가 유지됨 을 증명한 사전 컴파일러(AOT)임\n- AI에 명세까지 맡긴 첫 시도에서는 Wasm 명세 테스트와 10만 줄의 증명 검증을 모두 통과했지만, 핵심 정리 하나는 전제를 만족하는 모듈이 없어 아무것도 보장하지 못함\n- 연구진이 명세와 정리를 직접 작성하고 AI가 수정하지 못하게 한 뒤, AI 에이전트는 가동 시간 20.1시간 동안 약 5만 줄의 증명 을 작성함\n- SPEC CPU2006에서 Clang과 가드 페이지를 쓴 Unute의 실행 시간은 네이\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40032,
+   "title": "Show HN: Trapman - AI 공격 에이전트를 붙잡는 끝없는 허니팟 미로",
+   "url": "https://news.hada.io/topic?id=40032",
+   "publishedAt": "2026-12-31T07:45:09+09:00",
+   "author": "neo",
+   "originalUrl": "https://github.com/colombo-77/Trapman/blob/main/docs/network-map.svg",
+   "content": "- Trapman은 가상의 기업 네트워크에서 단서를 따라갈 때마다 새 서비스가 열리는 구조로 AI 공격 에이전트의 시간과 토큰을 소모시키는 허니팟\n- 노출된 인증 토큰이나 알아낸 비밀번호로 다음 호스트에 실제로 접근할 수 있지만, 관리자 권한이나 셸은 끝까지 얻을 수 없음\n- 비밀값 하나로 호스트와 직원, 문서, 인증 토큰을 실시간 생성 해 가짜 데이터를 저장하지 않고도 같은 요청에 같은 응답을 반환함\n- 자체 서버에서 AI 공격 도구 ARTEX를 시험한 네트워크 지도 에는 호스트 1,329개를 거쳐 28단계까지 탐색한 경로가 담김\n- 외부 라이브러\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40033,
+   "title": "쿠바 타격 발표 전 폴리마켓 YES 매수자 중 신규 계정 비중이 3배로 늘어",
+   "url": "https://news.hada.io/topic?id=40033",
+   "publishedAt": "2026-12-31T07:48:09+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 미국의 쿠바 타격 발표 전 24시간 동안 폴리마켓 YES 매수자 중 신규 계정 비중은 32.5% 로, 타격설이 돌던 직전 이틀(11.0%)의 약 3배였음\n- 전날보다 YES와 NO 매수자가 모두 줄었지만, 신규 계정 13개는 미국이 쿠바를 타격하는 쪽에 총 6,469달러를 베팅함\n- 발표 전 마지막 8시간 에 YES를 매수한 신규 계정 8개 중 6개는 폴리마켓에서 이 시장에만 참여함\n- 발표 전까지 가격을 움직인 대형 거래는 없었고, YES 가격은 발표 직전 12.9센트에서 37초 만에 92센트로 급등함\n- 미국의 쿠바 침공 여부를 묻는 다른 시장에서도 신규 계정 비중이 높\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2026-12-31T08:31:44+09:00",
+ "counts": {
+  "items": 13,
+  "candidates": 13,
+  "aiGuess": 8
+ },
+ "status": "ok"
+}
