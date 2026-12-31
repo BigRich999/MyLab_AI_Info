@@ -1,0 +1,157 @@
+{
+ "date": "2027-01-02",
+ "window": "2027-01-01 03:00 ~ 2027-01-02 03:00 (KST, 게시 시각 기준)",
+ "source": "GeekNews RSS (GitHub Actions 6시간 간격 누적)",
+ "runs": [
+  {
+   "at": "2027-01-01T08:28:23+09:00",
+   "rssUpdated": "2027-01-01T07:38:47+09:00",
+   "entries": 11,
+   "added": 11,
+   "rssOldest": "2027-01-01T00:32:59+09:00",
+   "rssNewest": "2027-01-01T07:38:47+09:00",
+   "htmlOk": null
+  }
+ ],
+ "items": [
+  {
+   "id": 40088,
+   "title": "미국이 예측시장에서 전쟁과 테러에 대한 베팅을 금지하는 첫 법률을 제정",
+   "url": "https://news.hada.io/topic?id=40088",
+   "publishedAt": "2027-01-01T03:36:34+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4035/text?s=3&r=1&hl=s4035",
+   "content": "- 미국이 DEATH BETS Act 를 제정해 상품선물거래위원회(CFTC)에 등록된 예측시장 이 전쟁이나 테러를 언급하는 계약을 제공하지 못하도록 함\n- 암살이나 미군 작전을 언급하는 계약뿐 아니라 개인의 사망 여부가 주된 정산 기준이 될 것으로 합리적으로 예상되는 계약 도 금지 대상\n- 미국의 쿠바 공격 직전 Polymarket에서 신규 계정 60여 개가 미국이 쿠바를 공격하는 쪽에 베팅했으며, 당시 시장이 반영한 공격 확률은 약 13%였음\n- CFTC 관할 밖에 있는 Polymarket의 해외 사업부 는 비슷한 계약을 계속 제공할 수 있어 새 법으로도 이런 베팅을\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40089,
+   "title": "주요 AI 코딩 도구는 통계 수집을 꺼도 고정 식별자를 보낸다",
+   "url": "https://news.hada.io/topic?id=40089",
+   "publishedAt": "2027-01-01T03:39:34+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Codex CLI와 Claude Code는 사용 통계 수집을 꺼도 프롬프트 요청에 고정 식별자 를 포함해 여러 요청을 같은 설치 환경이나 프로필과 연결할 수 있음\n- Codex CLI는 Git 저장소에서 실행하면 작업 디렉터리의 절대 경로와 원격 저장소 URL, 최신 커밋 해시까지 요청에 포함함\n- 텔레메트리를 끈 Google Antigravity IDE에서는 민감 정보를 지웠다고 표시한 이벤트에도 기기 ID 가 남았지만, Gemini CLI의 API 키 테스트에서는 설치 ID가 사라짐\n- Cursor의 두 버전은 Claude Code와 Codex의 사용 기록 을 읽어 세션 ID와 프롬프트 길이 등을 수집\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40090,
+   "title": "아이콘 속 1px 이미지로 작동하는 카드 스키머를 발견함",
+   "url": "https://news.hada.io/topic?id=40090",
+   "publishedAt": "2027-01-01T03:42:34+09:00",
+   "author": "neo",
+   "originalUrl": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+   "content": "- 웹사이트 아이콘 안에 카드 정보를 훔치는 스키머 가 숨어 있던 사례가 보고됨\n- 보이지 않는 1px 이미지의 onload 속성을 이용해 ‘폰트’를 JavaScript로 실행함\n- 실제 Stripe 결제 폼을 숨기고 가짜 결제 폼 을 대신 표시함\n- 고객이 입력한 카드 정보를 모두 훔친 뒤 Stripe를 통해 결제까지 완료함\n- 고객은 주문한 상품을 정상적으로 받기 때문에 카드 정보가 유출된 사실을 알아차리기 어려움\n 아이콘에 숨은 스키머의 작동 방식\n- 우리가 아이콘 안에서 발견한 카드 스키머 는 눈에 보이지 않는 1px 이미지 를 이용함\n- 이미지가 로드되면 onload \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40091,
+   "title": "OpenAI의 한 분기 영업손실이 Anthropic의 누적 영업손실을 넘어섬",
+   "url": "https://news.hada.io/topic?id=40091",
+   "publishedAt": "2027-01-01T04:32:37+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 파이낸셜타임스가 보도한 OpenAI의 2026년 3분기 영업손실은 135억 달러 로, Anthropic이 2021년 설립 이후 기록한 영업손실을 모두 합친 금액보다 큼\n- 같은 분기 OpenAI는 Anthropic보다 매출이 적었지만 영업손실은 Anthropic의 약 24배 에 달함\n- OpenAI의 매출 증가세가 둔화하는 가운데 2026년 현금 소진 전망치는 당초 예상보다 80% 늘어난 450억 달러\n- Anthropic은 11월 기업공개로 1,000억 달러 넘게 조달한 반면, OpenAI는 2027년 상반기 상장을 목표로 하고 있음\n- OpenAI가 2030년까지 계획한 약 6,000억 달러 규모의 인프라 투자 를 줄\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40092,
+   "title": "Anthropic 직원들이 미 하원 민주당 초선 74명 전원을 후원",
+   "url": "https://news.hada.io/topic?id=40092",
+   "publishedAt": "2027-01-01T05:38:30+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 미국 연방선거위원회(FEC) 신고 자료를 집계한 결과, Anthropic을 직장으로 기재한 개인들이 민주당 초선 74명 전원을 후원 한 반면 공화당 초선 33명에게는 한 건도 후원하지 않음\n- 2026년 11월 3일 선거일까지 후원받은 민주당 초선은 50명이었으나, 열흘 뒤 AI 연구원 한 명이 초선 73명을 포함한 민주당 인사 83명 에게 2028년 선거 후원금으로 총 58만 1,000달러를 기부함\n- 이 연구원의 기부를 제외하면 Anthropic 직원에게 후원받은 민주당 초선은 74명 중 51명 으로 줄어듦\n- 2025년 1월부터 2026년 11월 23일까지 민주당 초선들이 받은 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40093,
+   "title": "M4 맥의 로컬 추론, 간단한 코딩엔 ‘이 정도면 충분’",
+   "url": "https://news.hada.io/topic?id=40093",
+   "publishedAt": "2027-01-01T05:41:30+09:00",
+   "author": "neo",
+   "originalUrl": "https://github.com/incoai/splash",
+   "content": "- 일반 M4 맥에서도 한 사람이 한 세션에서 함수 구현과 간단한 리팩터링 에 활용할 만한 로컬 추론 환경을 구축할 수 있음\n- Splash 에서 Q2로 양자화한 Qwen3.6-35B-A3B를 실행하고 오픈소스 코딩 도구 Pi 를 연결한 구성\n- 24GB M4 맥 미니에서 평균 초당 70~80토큰 을 처리했고, 세션을 1~2개만 돌리면 다른 작업도 비교적 원활했음\n- 16GB M4 맥북 에어에서는 더 작은 컨텍스트 창으로 평균 초당 25토큰을 처리했고 시스템이 다소 느려짐\n- 체감 성능은 약 6~9개월 전 프런티어 모델 수준으로, 유료 구독을 대체하기보다 보완하는 용도 에 적합하다\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40094,
+   "title": "Show HN: Picgrep - 객체 수와 위치로 검색하는 이미지용 ripgrep",
+   "url": "https://news.hada.io/topic?id=40094",
+   "publishedAt": "2027-01-01T05:44:31+09:00",
+   "author": "neo",
+   "originalUrl": "https://sunmodza.github.io/picgrep/benchmarks.html",
+   "content": "- Picgrep은 cat{2} on sofa -dog 처럼 소파 위에 고양이 두 마리가 있고 개는 없는 사진 을 로컬에서 찾는 CLI 도구\n- 객체 탐지 조건에 OCR 정규식과 CLIP 자연어 검색을 조합할 수 있으며, SigLIP 2 모델은 한국어를 포함한 100개 이상의 언어를 지원\n- 처리 비용이 낮은 조건부터 검사 해 일치 여부가 결정되면 나머지 모델 실행을 건너뛰고, 탐지 결과를 로컬에 캐싱\n- AI 코딩 에이전트는 CLI나 MCP 서버를 통해 원본 이미지 수십 장을 여는 대신 일치하는 파일 경로, JSON 또는 미리보기 이미지 한 장을 받을 수 있음\n- 개발자의 CPU 전용 비교 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40095,
+   "title": "River AI, 4명이 60일 만에 개발한 2.66조 매개변수 AI 모델 공개",
+   "url": "https://news.hada.io/topic?id=40095",
+   "publishedAt": "2027-01-01T06:34:57+09:00",
+   "author": "neo",
+   "originalUrl": "https://huggingface.co/riverai-org/River-1-Base",
+   "content": "- River AI의 4인 팀이 약 60일 만에 모델 설계부터 자체 학습 엔진 개발, 데이터 구성과 사전 학습까지 마친 River-1-Base의 전체 가중치 를 공개함\n- 전체 매개변수 2조 6,600억 개 중 토큰당 약 2%인 528억 개만 활성화 하는 MoE 구조로 최대 100만 토큰 문맥을 지원함\n- NVIDIA GB300 GPU 2,304개로 15.42조 토큰을 학습했으며, 시장 대여 요금으로 환산한 전체 학습 비용은 약 750만 달러\n- DeepSeek-V4-Pro-Base의 절반에 해당하는 사전 학습 연산량으로 River 자체 평가에서 코딩과 수학, 긴 문맥 이해 성능을 앞섰지만 사실 지식 평가에서는\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40096,
+   "title": "SpaceX, 코딩과 엔지니어링용 AI Grok 5 베타 출시",
+   "url": "https://news.hada.io/topic?id=40096",
+   "publishedAt": "2027-01-01T06:37:57+09:00",
+   "author": "neo",
+   "originalUrl": "https://spacexsi.com/news/grok-5#demos",
+   "content": "- SpaceX Super Intelligence가 차량 제어 소프트웨어 수정부터 브라우저용 3D 세계 제작 까지 맡길 수 있는 Grok 5를 베타로 출시함\n- SpaceX 자체 로켓 유도, 항법, 제어 평가에서 Grok 4.7보다 적은 토큰을 출력하고도 61.7%p 높은 94.8% 를 기록함\n- 전문 지식 업무 평가인 AA Briefcase에서 GPT-6.3 Astra보다 높은 점수를 내면서 작업당 비용은 55% 낮았음 \n- 1.8조 매개변수의 루프형 트랜스포머로, NVIDIA GPU 22만 개를 동원해 100조 토큰을 11일 만에 학습 하고 GPU당 추론 처리량을 Grok 4.7의 5배로 높임\n- 베타 참여 신청 을 받아 Grok Bui\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40097,
+   "title": "AI 공격 도구 ARTEX가 로그에 남기는 흔적과 대응법",
+   "url": "https://news.hada.io/topic?id=40097",
+   "publishedAt": "2027-01-01T07:35:47+09:00",
+   "author": "neo",
+   "originalUrl": "https://stopartex.com/",
+   "content": "- ARTEX 는 공격 대상과 목표를 지정하면 AI 에이전트가 작업 대부분을 수행하는 오픈소스 모의 침투 테스트 도구 로, 2026년 7월 GitHub에 공개된 뒤 한 달 만에 실제 무단 침입에 악용되기 시작함\n- ARTEX는 nmap 과 curl 같은 일반 도구를 사용하므로, 도구 이름보다 요청 순서와 간격, 오류에 따른 재시도 패턴 이 탐지에 유용함\n- 존재하지 않는 페이지나 파일을 먼저 요청해 서버의 응답을 확인한 뒤, 몇 초 안에 실제로 쓰일 법한 이름을 연달아 시도함\n- 짧은 간격으로 요청을 몰아서 보낸 뒤 한동안 멈추는 패턴이 반복되며, 이때 모델이 다\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40098,
+   "title": "암호학의 ‘주인공 증후군’이 보안을 해치는 이유",
+   "url": "https://news.hada.io/topic?id=40098",
+   "publishedAt": "2027-01-01T07:38:47+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 암호학 연구자 피터 구트만(Peter Gutmann) 이 암호학 메일링 리스트에 올린 글로, 공격자는 암호를 깨지 않고도 침입하는데 보안 업계는 더 강한 암호를 고르는 일에 지나치게 매달리고 있다는 비판\n- 2012년 조사한 DKIM 사용 도메인 약 1만 2천 개 중 4천 개 이상에서 개인도 깰 수 있을 만큼 약한 키 를 썼지만, 누군가 그 키를 공격했다는 증거는 없었음\n- 10여 년 뒤 평가에서도 조사 대상 이메일 서비스와 소프트웨어 모두 암호 강도와 무관하게 발신자를 사칭할 수 있는 허점이 있었음\n- IETF에 새 암호 규격 제안과 우열 논쟁이 쏟아지면\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  }
+ ],
+ "updatedAt": "2027-01-01T08:28:23+09:00",
+ "counts": {
+  "items": 11,
+  "candidates": 11,
+  "aiGuess": 8
+ },
+ "status": "ok"
+}
