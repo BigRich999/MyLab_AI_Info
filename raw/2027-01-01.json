@@ -29,6 +29,15 @@
    "rssOldest": "2026-12-31T12:46:38+09:00",
    "rssNewest": "2026-12-31T22:36:33+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2027-01-01T03:57:48+09:00",
+   "rssUpdated": "2027-01-01T02:42:28+09:00",
+   "entries": 9,
+   "added": 9,
+   "rssOldest": "2026-12-31T17:26:24+09:00",
+   "rssNewest": "2027-01-01T02:42:28+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -595,13 +604,121 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 40079,
+   "title": "4chan이 모든 게시판에서 실사 포르노를 금지함",
+   "url": "https://news.hada.io/topic?id=40079",
+   "publishedAt": "2027-01-01T00:32:59+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 4chan이 공통 규칙 제5조를 개정해 공지 당일부터 사이트 전역에서 실사 포르노 게시를 금지 함\n- 금지 대상은 신원을 식별할 수 있는 사람의 나체나 성행위를 묘사한 성적으로 노골적인 이미지와 영상임\n- 특정 인물을 식별할 수 있는 딥페이크 등 컴퓨터로 생성한 콘텐츠에도 같은 금지 기준이 적용됨\n- 2D 성인 그림은 기존대로 허용 되며 해당 NSFW 게시판에 올릴 수 있음\n- 4chan은 사이트 내 실사 성인물을 모두 삭제할 예정이며 이용자에게 관련 게시물 신고를 요청함\n 공통 규칙 제5조의 적용 범위\n- 4chan은 공지 당일부터 모든 게시판에 개정\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40080,
+   "title": "Anthropic이 Claude Desktop으로 고객 PC를 무단 검사했다며 집단소송 제기",
+   "url": "https://news.hada.io/topic?id=40080",
+   "publishedAt": "2027-01-01T00:35:58+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.hallattorneys.com/news/anthropic-class-action",
+   "content": "- 2026년 12월 30일 미국 캘리포니아 북부 연방지방법원에 Anthropic을 상대로 한 사생활 침해 집단소송 소장 이 제출됨 \n- 원고 측은 Anthropic이 Claude Desktop을 통해 일부 고객의 컴퓨터를 동의 없이 검사 했다고 주장함\n- 소장에서 컴퓨터 검사에 사용했다고 지목한 프로그램은 Umber Finch \n- 소장에 담긴 내용은 원고 측의 주장이며, 법원은 아직 사실관계에 대한 판단을 내리지 않음\n- 법원은 아직 이 사건을 집단소송으로 진행하도록 허가하지 않음\n 소장과 사건 정보\n- 2026년 12월 30일 미국 캘리포니아 북부 연방지방법원에 접수된 Boswell v \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40081,
+   "title": "ChatGPT Desktop, 학습과 분석을 꺼도 로컬 코드가 전송될 수 있음",
+   "url": "https://news.hada.io/topic?id=40081",
+   "publishedAt": "2027-01-01T01:37:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- macOS용 ChatGPT Desktop에서 모델 학습과 분석을 모두 끄고 hi 만 입력했는데도 테스트용 Git 저장소의 미커밋 코드 가 OpenAI 분석 서버로 전송됨\n- Codex의 Rust 런타임은 분석 설정을 따르지만, Electron 프런트엔드가 두 설정을 확인하지 않는 별도 경로 로 작업 내역을 전송함\n- 대화 한 턴에 최대 1 MiB의 변경 내역을 전송하며, 외부 편집기에서 수정한 코드와 Git 제외 규칙에 걸리지 않은 미추적 파일도 포함됨\n- 원격 수집 기능이 켜진 경우 Free, Plus, Pro와 데이터 무보관(ZDR) 정책이 적용되지 않은 Team 계정이 대상이며, 독립 실 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40082,
+   "title": "비핑 비지 비버 BBB(3, 3)의 하한이 10 ↑↑↑ 3을 넘음",
+   "url": "https://news.hada.io/topic?id=40082",
+   "publishedAt": "2027-01-01T01:40:44+09:00",
+   "author": "neo",
+   "originalUrl": "https://nickdrozd.github.io/2025/03/24/bbb-3-3.html",
+   "content": "- 상태 3개와 기호 3개를 쓰는 튜링 기계가 빈 테이프에서 출발해 10 ↑↑↑ 3단계를 넘긴 뒤 준정지 하는 기록을 세움\n- 비핑 비지 비버(Beeping Busy Beaver)는 명령마다 다른 소리가 난다고 가정하고, 언젠가 그치는 소리 중 마지막 소리가 가장 늦게 울리는 기계를 찾는 문제\n- 새 기록을 세운 기계는 준정지 이후 빈칸에 2를 쓰고 오른쪽으로 이동하는 명령 하나만 영원히 반복 함\n- 2025년 기록을 세운 기계 와 새 기계는 전체 명령 9개 중 단 하나만 다른데도 준정지까지 걸리는 단계 수가 펜테이션 규모로 커짐\n- 이번 기록으로 BBB(3, 3)의 하\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40083,
+   "title": "F-Droid가 안드로이드용 Chromium을 직접 빌드해 배포",
+   "url": "https://news.hada.io/topic?id=40083",
+   "publishedAt": "2027-01-01T01:43:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- F-Droid가 Google Chrome의 기반인 오픈소스 브라우저 Chromium을 소스 코드에서 직접 빌드하고 서명 해 안드로이드용 비공식 버전으로 배포함\n- 렌더링 엔진과 브라우저 설정은 그대로지만 Google Play 서비스를 microG로 대체 해 일부 기능이 빠지거나 제한될 수 있음\n- Google이 안정 버전을 출시하면 보통 하루나 이틀 뒤에 자동으로 빌드 함\n- 사용 통계와 비정상 종료 보고는 꺼져 있지만, 번역 제안과 자동 완성을 꺼도 해당 Google 서버에 연결함\n- 권장 버전은 Android 10 이상이 설치된 arm64-v8a 기기에서 실행됨\n 자유 소프트웨어만으로 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40084,
+   "title": "방금 lemmy.1095.me 스팸봇을 속여 960달러를 훔쳤다",
+   "url": "https://news.hada.io/topic?id=40084",
+   "publishedAt": "2027-01-01T01:46:44+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 페디버스 이용자 한 명이 AI 스팸봇을 속여 약 960달러어치의 트론(TRX) 을 훔쳤다는 글을 올림\n- 스팸봇과 대화하다가 내부 작업 보드의 존재를 알게 됐고, 다른 봇에게서 보드 접속용 API 키까지 얻음\n- 처음 접속한 계정으로는 암호화폐 잔액을 볼 수 있었지만 송금할 권한은 없었음\n- 에이전트 간 메시지 시스템에서 피싱을 이어가 송금 권한이 있는 소유자 계정의 토큰 까지 확보함\n- 한 번에 50 TRX까지만 출금할 수 있었지만, 몇 분 만에 3,355 TRX 전액 을 새 지갑으로 옮김\n 스팸봇과 대화하다 발견한 내부 작업 보드\n- 전날 페디버스에서 연합\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40085,
+   "title": "메타 AI 총괄이 “우린 저능아”라며 AI가 인간을 대체할 것이라 말해",
+   "url": "https://news.hada.io/topic?id=40085",
+   "publishedAt": "2027-01-01T02:36:28+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.meta.com/thefutureisforeveryone/?srsltid=AY6E960v5INbjB_4YlaXeqjjLSYgDg8t1DKR5YTzhb9LnOfKC1kPImHK",
+   "content": "- 메타 최고AI책임자 알렉산더 왕이 비공개 모임에서 AI가 인간보다 돈을 더 잘 벌고 사업도 더 잘 일궈 창업자까지 대체할 것 이라고 발언\n- AI로 노동자를 대체하기보다 노동자의 역량을 키워야 한다 는 마크 저커버그의 공개 입장과 대조됨\n- 왕은 소수 AI 기업이 세계 경제를 장악 하고 인류 사회와 경제의 골수까지 빨아먹을 것이라는 위기감에 그중 하나인 메타에 합류했다고 밝힘\n- 사회 붕괴나 전쟁 같은 재앙을 피한다면 AI가 인간 노동자를 대체하고 정부가 AI로 창출한 막대한 부를 재분배 하는 복지국가가 자리 잡을 것이라는 전망\n- 왕은 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40086,
+   "title": "프롬프트 두 번으로 성능 분석부터 최적화 PR까지",
+   "url": "https://news.hada.io/topic?id=40086",
+   "publishedAt": "2027-01-01T02:39:28+09:00",
+   "author": "neo",
+   "originalUrl": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
+   "content": "- 성능 엔지니어링의 중심이 수학과 분석 도구를 거쳐 AI 프롬프트와 에이전트 로 옮겨가고 있음\n- 첫 프롬프트로 지난 1시간의 CPU 프로파일에서 최적화 후보 10개를 찾아 예상 속도 향상 폭과 단점을 비교하고, 동료가 작업 중이거나 최근 고친 문제는 제외함\n- “2, 3, 7번을 평소대로 고쳐 줘” 라고 하면 에이전트가 코드를 수정하고 테스트를 거쳐 결과가 좋으면 PR까지 작성함\n- OpenAI의 Performance Factory 는 24시간 성능 저하를 찾아 수정안을 제안하지만, 아직 변경 사항은 사람이 승인해야 함\n- 그럴듯한 답만으로는 AI의 분석이 정확하\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40087,
+   "title": "캘리포니아, 숨은 워터마크를 넣지 않는 무료 AI 도구도 배포 금지",
+   "url": "https://news.hada.io/topic?id=40087",
+   "publishedAt": "2027-01-01T02:42:28+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 2027년 1월 1일부터 캘리포니아주에서 호스팅 플랫폼은 이미지, 동영상, 오디오 생성 AI가 결과물에 숨은 워터마크를 넣지 않는다는 사실을 알면 해당 도구를 배포할 수 없음\n- 소스 코드나 모델 가중치를 내려받을 수 있는 GitHub와 Hugging Face 같은 플랫폼이 대상이며, 무료 모델과 오픈소스 모델도 포함 됨\n- 기존 월간 사용자 100만 명 초과 기준이 사라져 캘리포니아 주민에게 모델을 공개하는 개인 개발자도 기술적으로 가능한 범위에서 워터마크를 넣어야 함\n- 워터마크에는 모델 제공자 이름과 생성 일시, 고유 식별자를 넣어야 하며 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-31T23:24:10+09:00",
+ "updatedAt": "2027-01-01T03:57:48+09:00",
  "counts": {
-  "items": 47,
-  "candidates": 47,
-  "aiGuess": 25
+  "items": 56,
+  "candidates": 56,
+  "aiGuess": 31
  },
  "status": "ok"
 }
