@@ -11,6 +11,15 @@
    "rssOldest": "2026-12-30T23:43:24+09:00",
    "rssNewest": "2026-12-31T07:48:09+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-31T15:05:04+09:00",
+   "rssUpdated": "2026-12-31T14:35:56+09:00",
+   "entries": 19,
+   "added": 19,
+   "rssOldest": "2026-12-31T07:48:09+09:00",
+   "rssNewest": "2026-12-31T14:35:56+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -169,13 +178,241 @@
    "via": "rss",
    "aiGuess": false,
    "alreadyPublished": false
+  },
+  {
+   "id": 40034,
+   "title": "초지능 연구소들의 수학적 발견으로 위협받는 공개키 암호들",
+   "url": "https://news.hada.io/topic?id=40034",
+   "publishedAt": "2026-12-31T07:51:32+09:00",
+   "author": "dongho42",
+   "originalUrl": null,
+   "content": "개요\n- 미국 정부는 지난 12월 2일, 자국의 최첨단 초지능(SI) 연구소들이 이뤄낸 수학적 발견이 기존 공개키 암호 일부에 위협이 된다는 공동성명을 발표한 바 있음\n- 12월 30일 발표한 후속 공동성명에서 기존의 위험 평가에는 변함이 없음을 재확인하고, 양자내성암호(PQC)로의 전환이 시급한 알고리즘을 구체적으로 명시\n 가장 취약하며 즉각적인 조치가 필요한 알고리즘\n- DSA (Digital Signature Algorithm)\n- 이미 사용 중단이 권고된 Diffie-Hellman 그룹 (IKE 그룹 22, 23, 24 등)\n- 타원곡선 페어링 기반 암호 (Elliptic Curve Pairing-ba\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40036,
+   "title": "Show GN: NexDrive - NAS와 클라우드를 Finder·탐색기 드라이브로 붙이고, 내 기기끼리 파일을 보내는 앱",
+   "url": "https://news.hada.io/topic?id=40036",
+   "publishedAt": "2026-12-31T08:04:02+09:00",
+   "author": "lpicine",
+   "originalUrl": null,
+   "content": "NexDrive는 NAS와 클라우드를 Finder나 윈도우 탐색기에 드라이브로 붙여 쓰는 앱입니다. 홈페이지에서 맥·윈도우 앱을 받으면 결제수단 없이 14일 동안 써 볼 수 있습니다.\n 영상 만드는 일을 주로 하는데, 원본은 NAS에 있고 주고받는 파일은 클라우드 몇 곳에 흩어져 있어서 만들게 됐습니다. 그런데 정작 저희가 매일 쓰는 건 기기끼리 보내는 기능(NexDrop)입니다. PC 여러 대를 두고 AI로 개발하다 보니, 복사한 글자나 캡처를 옆 PC로 넘길 일이 계속 생깁니다.\n- NAS(WebDAV, SMB, SFTP), Google Drive™, OneDrive, Dropbox, S3 호환 저장소 등을 연결합니다\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40037,
+   "title": "Withings가 대체 안드로이드 OS에서도 앱을 다시 쓸 수 있게 한다",
+   "url": "https://news.hada.io/topic?id=40037",
+   "publishedAt": "2026-12-31T08:33:00+09:00",
+   "author": "neo",
+   "originalUrl": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+   "content": "- Withings가 안드로이드 앱 26.50에서 보안 강화를 위해 도입한 변경 사항을 철회하기로 함 \n- 이 변경으로 플레이 스토어를 사용하지 않는 이용자 들이 앱 사용에 어려움을 겪음\n- Withings는 대체 안드로이드 OS 사용자들이 겪은 불편에 사과하고, 고객의 기기 사용을 막으려는 의도는 없었다고 밝힘\n- 2027년 1월 4일 출시 예정인 27.01 버전 에서는 업데이트 이전처럼 앱을 다시 쓸 수 있게 됨\n- 새 버전은 단계적으로 배포하므로 출시 당일 기기에서 업데이트가 보이지 않으면 며칠 더 기다려야 함",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40038,
+   "title": "EWM - Wayland 앱 창을 Emacs 버퍼로 관리하기",
+   "url": "https://news.hada.io/topic?id=40038",
+   "publishedAt": "2026-12-31T08:36:00+09:00",
+   "author": "neo",
+   "originalUrl": "https://codeberg.org/ezemtsov/ewm",
+   "content": "- EWM은 Wayland 앱 창마다 Emacs 버퍼를 하나씩 만들어 기존 명령과 단축키로 창을 관리할 수 있게 함\n- Rust와 Smithay로 구현한 Wayland 컴포지터가 Emacs 세션 안에서 동적 모듈로 실행 되는 리눅스 데스크톱 환경\n- EXWM의 창 관리 방식과 niri의 디스플레이 백엔드 구조를 참고함\n- 다중 모니터와 소수 배율 설정을 지원하며, xdg-desktop-portal과 PipeWire를 통해 화면을 공유할 수 있음\n- 현재는 TTY에서 직접 실행 해야 하며 다른 데스크톱 환경 안에서 중첩 실행하는 모드는 지원하지 않음\n Wayland 창을 Emacs 버퍼로 다루는 방식\n- EWM 은 R\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40040,
+   "title": "Motty - SSH, SFTP, 원격 데스크톱을 한 창에 통합한 오픈소스 서버 관리 앱",
+   "url": "https://news.hada.io/topic?id=40040",
+   "publishedAt": "2026-12-31T09:00:03+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 하나의 SSH 연결로 터미널과 SFTP 파일 탐색기를 나란히 열고, 터미널에서 디렉터리를 이동하면 파일 창도 자동으로 이동 \n- Go와 네이티브 GUI 프레임워크 Viva 로 구현해 빠른 실행 및 자원 사용량 최소화\n- 맥/리눅스/윈도우 에서 각각 Metal/Vulkan/Direct3D로 화면을 직접 렌더링하며 유휴 상태에서는 추가 작업을 스케줄링하지 않음\n- 내장 편집기로 원격 파일을 직접 수정하거나 VS Code, Zed에서 해당 폴더를 열 수 있으며, 대용량 파일의 백그라운드 전송과 이어받기 지원\n- 터미널을 가로세로로 분할하고 여러 서버에 같은 명령을 동시에 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40041,
+   "title": "Gleam v1.20.0 - v0 패키지 배포는 차단하고 SemVer 위반은 경고",
+   "url": "https://news.hada.io/topic?id=40041",
+   "publishedAt": "2026-12-31T09:04:05+09:00",
+   "author": "neo",
+   "originalUrl": "https://github.com/gleam-lang/gleam/releases/tag/v1.20.0",
+   "content": "- Gleam v1.20.0 부터 gleam publish 로 Hex 패키지 저장소에 v1 이상인 패키지만 배포 할 수 있음\n- gleam publish 가 공개 API를 이전 버전과 비교해 변경 내용과 버전 번호가 맞지 않으면 경고 하고 적절한 버전을 제안함\n- 프로토타입과 실험용 코드는 v1로 올려 배포하는 대신, 실제 사용 준비가 끝날 때까지 Git 의존성으로 공유 하도록 권장\n- Erlang 디버거 edb 를 지원해 Gleam 소스 코드에 중단점을 설정하고 디버깅할 수 있음\n- 새 gleam audit 명령으로 보안 권고가 있거나 사용 중단으로 표시된 의존성 버전을 CI에서도 감지할 수 있음\n v0 패\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40042,
+   "title": "GitHub을 떠납니다, 회사 일은 빼고요",
+   "url": "https://news.hada.io/topic?id=40042",
+   "publishedAt": "2026-12-31T09:07:05+09:00",
+   "author": "neo",
+   "originalUrl": "https://tangled.org",
+   "content": "- 2027년 1월 1일부터 GitHub은 업무에만 쓰고 개인 작업은 Tangled 로 옮길 예정\n- 수년간 업무에 GitHub을 써 본 경험에 비춰 보면 코드 리뷰와 이슈 관리 등 핵심 기능 은 잘해야 제자리걸음이라는 판단\n- 저장소부터 CI/CD와 릴리스까지 한곳에 모여 있어 장애 한 번에 개발 전반이 멈출 수 있음 \n- 대규모 코드 변경 내역을 보는 데 지나치게 오래 걸리고, 강제 푸시를 하면 기존 리뷰 댓글과 코드의 연결이 끊겨 리베이스 대신 병합 커밋을 쓰게 됨\n- 개인 개발자와 오픈소스 재단, 기업의 요구가 서로 달라 GitHub Projects처럼 개인에게는 불필\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40043,
+   "title": "Comfy Tatami - 표면 사진 한 장을 조명에 따라 달라지는 3D 재질로 바꾸는 ComfyUI 모델",
+   "url": "https://news.hada.io/topic?id=40043",
+   "publishedAt": "2026-12-31T09:10:02+09:00",
+   "author": "xguru",
+   "originalUrl": null,
+   "content": "- 벽돌이나 나무 바닥을 찍은 사진에서 표면의 색, 요철, 빛을 반사하는 정도 를 추정해 게임이나 3D 장면에 입힐 재질을 만들 수 있음\n- 원본에 찍힌 조명과 그림자를 덜어낸 기본색, 표면 방향, 높이, 거칠기, 틈새에 빛이 덜 닿는 정도를 각각 이미지로 생성\n- 이 다섯 장을 3D 렌더러에 연결하면 조명이 움직일 때마다 돌출된 부분의 음영이나 표면의 반사광이 달라짐 \n- ComfyUI의 타일링 기능을 함께 쓰면 벽이나 바닥에 같은 무늬를 반복해서 붙여도 경계가 자연스럽게 이어지는 재질을 만들 수 있음\n- Qwen-Image-Edit-2509 기반의 Marigold \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40044,
+   "title": "Show GN: Foxl - 내 컴퓨터에서 도는 개인용 AI 에이전트",
+   "url": "https://news.hada.io/topic?id=40044",
+   "publishedAt": "2026-12-31T09:49:17+09:00",
+   "author": "foxladmin",
+   "originalUrl": null,
+   "content": "제가 쓰려고 만들다가 일이 좀 커졌습니다. 챗봇은 답만 해주고 일은 결국 제가 하길래, 남는 ChatGPT 구독으로 그냥 제 컴퓨터에서 직접 일하게 만들었습니다.\n- 로그인해 둔 제 크롬으로 웹 작업을 하고, 파일이랑 터미널, 다른 앱도 씁니다.\n- 스케줄 걸어두면 알아서 돌고, 폰에서도 시킬 수 있습니다.\n- 회의 녹음하면 받아쓰고 요약합니다. 받아쓰기는 로컬로도 됩니다. (인텔 맥 제외)\n- 맥이랑 아이폰이 있으면 전화도 대신 걸어줍니다. 제일 쓸데없어 보였는데 의외로 재밌습니다.\n 구독이 없으면 API 키나 로컬 모델, 가입하면 주는 무료\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40046,
+   "title": "GitHub SSH 키를 Ed25519에서 RSA-4096으로 교체하기",
+   "url": "https://news.hada.io/topic?id=40046",
+   "publishedAt": "2026-12-31T10:01:49+09:00",
+   "author": "neo",
+   "originalUrl": "https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent",
+   "content": "- 양자내성 SSH 키를 아직 만들 수 없다면 P-384를 우선 고려 하고, 사용 중인 도구가 P-384를 지원하지 않으면 RSA-4096을 대안으로 쓸 수 있음\n- GitHub의 SSH 키 생성 가이드 도 2026년 12월 9일 기준 같은 순서로 권장함\n- ssh-add -L 로 SSH 에이전트에 등록된 키 유형을 확인하고 ssh -Q key 로 ML-DSA 지원 여부를 점검할 수 있음\n- GitHub는 P-384를 지원했지만 1Password에서 P-384 키를 가져올 수 없어 RSA-4096을 선택함\n- IdentitiesOnly 설정으로 새 키만 사용해 GitHub 인증과 Git 작업을 확인한 뒤 기존 키를 제거함\n 양자내성 암호로 전\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40047,
+   "title": "NIST, 384비트 미만 타원곡선 암호 사용 중단 권고",
+   "url": "https://news.hada.io/topic?id=40047",
+   "publishedAt": "2026-12-31T10:32:28+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 미국 국립표준기술연구소(NIST)가 P-256과 Ed25519를 포함한 384비트 미만 타원곡선 암호 를 사용 비권장(deprecated)으로 분류하고 지금부터 교체할 것을 권고함\n- 2028년부터 해당 곡선의 사용을 금지 하며, 이미 보호된 정보의 서명 검증과 키 재계산만 예외로 허용함\n- RSA와 P-384 이상 타원곡선 암호는 2029년부터 사용 비권장으로 분류됨\n- 2033년부터는 양자 공격에 취약한 공개키 알고리듬을 원칙적으로 금지 할 계획임\n- 양자컴퓨터 개발 진전과 미국의 선도적인 SI 연구소들이 최근 공개한 암호 분석 성과를 근거로 양자내성암호(PQC) 전\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40049,
+   "title": "거짓말, 새빨간 거짓말, 그리고 TERM=xterm-256color - 터미널 지문 채취",
+   "url": "https://news.hada.io/topic?id=40049",
+   "publishedAt": "2026-12-31T11:32:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Ryan Castellucci의 초기 실험에서 SSH 세션의 약 78% 가 TERM=xterm-256color 를 썼지만, 다른 속성까지 합치면 거의 모든 세션을 구별할 수 있었음\n- 24비트 색상 지원 여부를 알아보려다 만든 SSH 서버 Hoopsnake는 터미널의 자동 응답을 통해 버전, 화면 크기, 색상 테마, 글꼴까지 파악\n- 일부 터미널에서는 그래픽 프로토콜의 오류 응답으로 로컬 파일의 존재 여부와 크기 까지 알아낼 수 있었지만, 파일 내용 자체를 추출하는 방법은 찾지 못했음\n- 터미널은 브라우저와 달리 출처별로 상태를 격리하지 않아, 같은 창에서 Tor를 거쳐 재접속\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40050,
+   "title": "정부, 2조 파라미터급 프론티어 AI 개발에 4조 6450억 원 출자 추진",
+   "url": "https://news.hada.io/topic?id=40050",
+   "publishedAt": "2026-12-31T11:36:02+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 과학기술정보통신부가 프론티어 AI 사업 추진계획을 의결하고, 2027년 7월 민간 주도의 AI 기업 출범 을 목표로 사업자 선정에 나섬\n- 여러 기업에 GPU와 학습 데이터를 나눠 지원하던 기존 방식에서 나아가 하나의 민관 합작사에 정부가 4조 6450억 원을 직접 출자 하고 민간 자본과 개발 인력을 집중하는 구조\n- 참여 컨소시엄은 엔비디아 베라루빈 GPU 1만 장 확보 방안과 2조 파라미터 이상 모델 개발에 착수할 기술과 인력 확보 계획을 제시해야 함\n- 단기적으로 세계 최상위 개방형 모델과 대등한 성능을 확보하고, 중장기적으로는 세계 최\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40051,
+   "title": "밀과 사과, 당근의 일부 영양소 함량이 60년 전의 절반까지 줄어",
+   "url": "https://news.hada.io/topic?id=40051",
+   "publishedAt": "2026-12-31T12:32:08+09:00",
+   "author": "neo",
+   "originalUrl": "http://go.redirectingat.com/?id=44681X1458326&xcust=b3110058&url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F14IRruoOfEJ1xN3oyvQWptcKnp1ICwUbi%2Fview&sref=/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+   "content": "- Deep Science Ventures(DSV)의 연구 보고서 에 따르면 곡물과 당근, 사과, 완두콩 등에서 일부 주요 영양소 함량이 1960년대보다 20~50% 감소 \n- 연구진은 수십 년간 수확량을 높이는 데 집중한 품종 개량과 농법, 토양의 질 저하를 영양소 감소의 원인으로 지목함\n- 같은 기간 헥타르당 곡물 수확량은 215% 증가 했고 개발도상국의 영양 부족 인구 비율은 35%에서 12%로 하락함\n- 칼륨, 마그네슘, 구리 같은 미네랄을 60년 전과 같은 양으로 섭취하려면 지금은 과일과 채소를 두 배로 먹어야 한다는 추산임\n- 작물의 영양 밀도가 낮아진 상황에서 G\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 26590,
+   "title": "2026년, 개발자들은 AI의 시대를 어떻게 받아들이고 있을까?",
+   "url": "https://news.hada.io/topic?id=26590",
+   "publishedAt": "2026-12-31T12:46:38+09:00",
+   "author": "GeekNews",
+   "originalUrl": null,
+   "content": "올해 2월 긱뉴스에 7살에 프로그래밍을 시작해 50세가 된 지금, 내가 사랑했던 것이 변했어요 라는 글이 올라왔습니다.\n AI 덕분에 어느 때보다 빨리 소프트웨어를 만들고 있지만, 직접 코드를 짜며 퍼즐을 풀던 재미가 사라져 간다는 얘기였는데요.\n 긱뉴스에도 비슷한 시기에 프로그래밍을 시작하신 분들이 꽤 많더군요. 글쓴이의 심정이 이해된다는 이야기부터 BASIC으로 시작해 40년이 넘었는데 요즘 돌아가는 게 그저 재미있다 는 이야기까지, 50대 개발자분들의 댓글이 여럿 달렸습니다.\n 그런데 그렇게 수십 년간 코딩을 해 오신 분들 \n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40053,
+   "title": "성당과 시장, 29년 만의 두 번째 전쟁",
+   "url": "https://news.hada.io/topic?id=40053",
+   "publishedAt": "2026-12-31T12:53:54+09:00",
+   "author": "jaehune",
+   "originalUrl": null,
+   "content": "- 『성당과 시장』의 저자이자 오픈소스 이니셔티브(OSI) 공동 설립자인 에릭 레이먼드(ESR)가 앤트로픽에 대한 대응 계획을 발표\n- 앤트로픽은 차기 Claude Opus부터 LLM 사전학습 데이터, 토크나이저, 모델 아키텍처, 학습 최적화 등에 관한 연구 지원을 제한 \n- 모델 규모와 관계없이 적용되지만 자사 내부 연구용 모델은 예외\n- 공개된 논문과 오픈소스 생태계의 수혜자가 후발 주자의 연구를 제한한다는 ‘사다리 걷어차기’ 비판이 제기됨\n- 앤트로픽은 동일한 성능을 구현하는 데 필요한 연산량을 획기적으로 줄이는 기술(Compute Multiplie\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40054,
+   "title": "Anthropic이 스파이웨어를 Umber Finch에서 Glistening Summit으로 바꿨다",
+   "url": "https://news.hada.io/topic?id=40054",
+   "publishedAt": "2026-12-31T13:30:49+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "Anthropic이 스파이웨어를 Umber Finch에서 Glistening Summit으로 바꿨다",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40056,
+   "title": "과학 계산을 하며 Julia에 반한 7가지 이유",
+   "url": "https://news.hada.io/topic?id=40056",
+   "publishedAt": "2026-12-31T14:02:28+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Julia의 매력은 과학 계산에서 수식처럼 읽히는 코드와 빠른 실행 속도 를 함께 누릴 수 있다는 점\n- 내장 패키지 관리자 Pkg 로 프로젝트별 실행 환경을 구성하고, 다른 컴퓨터에서도 스크립트 실행 시 필요한 의존성을 설치할 수 있음\n- 행렬 곱( * )과 원소별 덧셈( .+ )을 조합하면 두 층짜리 신경망의 출력을 한 줄로 계산 할 수 있음\n- 첫 실행에는 컴파일 비용이 크지만, REPL에서 같은 함수를 다시 호출하거나 모듈을 미리 컴파일하면 부담을 줄일 수 있음\n- 반복문에 Threads.@threads 를 붙여 여러 CPU 코어로 작업을 분산 할 수 있고, GPU용 커\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40057,
+   "title": "AI 업계가 약속한 이런 미래를 원한 사람은 없다",
+   "url": "https://news.hada.io/topic?id=40057",
+   "publishedAt": "2026-12-31T14:35:56+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- AI 연구소가 약속하는 최선의 시나리오 가 실현되더라도 대다수는 일이 사라진 세상을 원하지 않음\n- AI의 도움으로 더 창의적이고 보람 있게 일하는 것과 AI가 창업자보다도 사업을 더 잘해 인간을 대체하는 건 전혀 다른 이야기임\n- AI 개발 경쟁을 이끄는 이들이 경쟁은 불가피하다고 말하는 사이, 정작 그 미래를 살아갈 사람들에게는 선택할 기회 가 주어지지 않음\n- 인간이 주도권을 잃더라도 AI 연구소 지분을 가진 이들은 오히려 큰돈을 벌고 구명정에 가장 먼저 올라탈 가능성이 큼\n- AI 연구소가 직면한 건 홍보가 아니라 정치의 문제로,\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-31T08:31:44+09:00",
+ "updatedAt": "2026-12-31T15:05:04+09:00",
  "counts": {
-  "items": 13,
-  "candidates": 13,
-  "aiGuess": 8
+  "items": 32,
+  "candidates": 32,
+  "aiGuess": 18
  },
  "status": "ok"
 }
