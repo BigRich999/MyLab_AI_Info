@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T04:01+09:00",
+  "updated": "2027-01-01T04:02+09:00",
   "categories": [
     "모델 출시",
     "에이전트·개발도구",
@@ -10,6 +10,51 @@
     "사회·영향"
   ],
   "dates": [
+    {
+      "date": "2027-01-01",
+      "headline": "Claude Desktop의 숨은 검사 모듈이 집단소송으로 번지고 ChatGPT Desktop의 코드 전송 문제까지 드러나 AI 데스크톱 앱의 데이터 경로가 도마에 올랐고, SpaceX의 Claude 증류 보도와 한국 정부의 4조 6450억 원 프론티어 AI 출자 계획이 모델 경쟁의 치열함을 보여 줬습니다.",
+      "top3": [
+        "Anthropic이 Claude Desktop으로 고객 PC를 무단 검사했다며 집단소송 제기",
+        "SpaceX가 Anthropic의 AI로 Grok을 몰래 훈련하다 들킨 경위",
+        "정부, 2조 파라미터급 프론티어 AI 개발에 4조 6450억 원 출자 추진"
+      ],
+      "catCounts": {
+        "안전·정책": 3,
+        "산업·비즈니스": 2,
+        "에이전트·개발도구": 1,
+        "연구": 1
+      },
+      "tags": [
+        "Anthropic",
+        "Claude Desktop",
+        "Umber Finch",
+        "개인정보",
+        "SpaceX",
+        "Grok",
+        "증류",
+        "Anthropic",
+        "과학기술정보통신부",
+        "프론티어 AI",
+        "소버린 AI",
+        "GPU",
+        "OpenAI",
+        "ChatGPT Desktop",
+        "Codex",
+        "개인정보",
+        "캘리포니아",
+        "AI 워터마크",
+        "오픈소스",
+        "Hugging Face",
+        "OpenAI",
+        "Performance Factory",
+        "성능 엔지니어링",
+        "코딩 에이전트",
+        "초지능 연구소",
+        "공개키 암호",
+        "양자내성암호",
+        "보안"
+      ]
+    },
     {
       "date": "2026-12-31",
       "headline": "Claude Opus 5.6이 묻지 않고 코드를 지웠다는 제보와 캘리포니아의 '사람 상담권' 법이 AI의 재량과 투명성 문제를 함께 부각했고, 코딩 에이전트가 신경망 없이 AlexNet을 넘고 Copilot 런타임을 Rust로 옮기는 등 에이전트가 소프트웨어를 다시 짜는 흐름도 뚜렷했습니다.",
