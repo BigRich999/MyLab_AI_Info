@@ -20,6 +20,15 @@
    "rssOldest": "2026-12-31T07:48:09+09:00",
    "rssNewest": "2026-12-31T14:35:56+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2026-12-31T23:24:10+09:00",
+   "rssUpdated": "2026-12-31T22:36:33+09:00",
+   "entries": 15,
+   "added": 15,
+   "rssOldest": "2026-12-31T12:46:38+09:00",
+   "rssNewest": "2026-12-31T22:36:33+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -406,13 +415,193 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 40058,
+   "title": "미 정부, 양자내성암호로 우선 전환할 알고리즘 공개",
+   "url": "https://news.hada.io/topic?id=40058",
+   "publishedAt": "2026-12-31T14:38:56+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+   "content": "- 미국 국가안보국(NSA) 등 5개 기관이 후속 공동성명 을 통해 민간 부문의 양자내성암호(PQC) 전환 우선순위 를 제시함\n- 미국 내 주요 SI 연구소의 새로운 수학적 발견이 기존 공개키 암호 일부를 위협한다는 미 정부의 판단에 따른 조치\n- DSA, 사용 중단이 권고된 Diffie-Hellman 그룹, 타원곡선 페어링 기반 암호 를 가장 취약한 대상으로 분류해 즉각적인 대응을 권고함\n- P-256, Ed25519 등 소수체 기반 타원곡선 암호의 신속한 전환을 권고하되 P-384와 P-521은 전환 대상에서 제외 함\n- 알고리즘의 취약성뿐 아니라 시스템의 중요도, 장기 기밀\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40059,
+   "title": "Niri 26.12 출시 – 전역 단축키, 10비트 색상 출력 및 원격 접속 개선",
+   "url": "https://news.hada.io/topic?id=40059",
+   "publishedAt": "2026-12-31T14:44:59+09:00",
+   "author": "worshiper",
+   "originalUrl": null,
+   "content": "- Niri는 스크롤형 타일링(Scrollable Tiling) 방식을 사용하는 Wayland 컴포지터\n- 창이 오른쪽으로 무한히 이어지는 공간에 열(Column) 단위로 배치됨\n- 새로운 창을 열어도 기존 창의 크기가 변경되지 않음\n- 이번 릴리스에서는 전역 단축키, 키를 뗄 때 실행되는 단축키, 워크스페이스 간 이동 애니메이션, 원격 접속, 10비트 색상 출력 등을 지원\n- 울트라와이드 모니터 사용성 개선과 VRAM 누수 문제 수정도 포함됨.\n 키 누름과 해제에 따른 단축키 설정\n- 기존에는 키를 누르는 순간에만 동작을 실행할 수 있었지만, 이제 키를 뗄 때도 실행 가\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40063,
+   "title": "Declaude로 Claude 데이터 열람과 보존 요청하기",
+   "url": "https://news.hada.io/topic?id=40063",
+   "publishedAt": "2026-12-31T15:31:41+09:00",
+   "author": "neo",
+   "originalUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "content": "- Declaude는 Claude 개인 계정 사용자의 거주지에 맞춰 데이터 열람과 보존을 요청하는 이메일 을 사용자 기기에서 작성하는 도구\n- Anthropic은 Umber Finch 기기 테스트 에서 얻은 데이터 중 법적으로 보관해야 하는 기록을 제외한 나머지를 삭제 중이며, 삭제 완료 시점은 공개하지 않음\n- Anthropic에 따르면 데스크톱 테스트 대상은 Claude Desktop을 쓰는 개인 계정의 10% 미만 으로, 관련 파일만으로는 데이터 수집 여부를 알 수 없음\n- 이메일 초안에는 해당 계정이 테스트 대상이었는지 확인하고, 기본 내보내기에 포함되지 않은 기록도 있\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40065,
+   "title": "Show GN: Doocom Office - AI에게 말로 고치게 하는 Mac용 hwp/hwpx 편집기",
+   "url": "https://news.hada.io/topic?id=40065",
+   "publishedAt": "2026-12-31T17:11:23+09:00",
+   "author": "chunghun1",
+   "originalUrl": null,
+   "content": "안녕하세요. hwp/hwpx를 열고 Claude, GPT, Gemini에게 말로 고쳐 달라고 할 수 있는 Mac용 편집기를 만들었습니다. 무료 오픈소스(MIT/Apache-2.0)이고, 한컴오피스가 없어도 됩니다.\n 메뉴를 눌러 쓰는 기존 화면에 AI를 덧붙이기보다, 말로 맡기고 바뀐 곳을 확인하는 흐름이 중심인 편집기가 필요하다고 생각해 만들었습니다.\n 주요 기능 \n- \"이 메모로 보고서 써 줘, 예산은 표로\"처럼 요청하면 문서를 바로 고칩니다.\n- 바뀐 곳이 종이 위에 표시되고, 하나씩 수락하거나 되돌릴 수 있습니다.\n- 받은 형식(hwp/hwpx) 그대로 저장하며, 고치지\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40066,
+   "title": "Show GN: Agent Dog - Claude Code, Codex 사용량과 한도를 보여주는 앱",
+   "url": "https://news.hada.io/topic?id=40066",
+   "publishedAt": "2026-12-31T17:26:24+09:00",
+   "author": "torisdev",
+   "originalUrl": null,
+   "content": "안녕하세요, Agent Dog 개발자입니다.\n AI 코딩 도구를 여러 개 쓰면 남은 한도, 초기화 시각, 사용 비용을 도구마다 따로 확인해야 합니다. Agent Dog는 이 정보를 한 화면에 모아 보여주는 앱입니다.\n 동작 방식\n- 코딩 도구가 내 컴퓨터에 남긴 기록을 읽어 토큰 사용량을 집계합니다. API 키나 프록시 설정은 필요 없습니다.\n- 한도는 Codex의 경우 바로 표시됩니다. 다른 도구는 계정을 연결하면, 내 컴퓨터에 있는 해당 도구의 로그인으로 제공사에 직접 조회합니다.\n 주요 기능\n- 한도 및 초기화 시각: Claude Code, Codex, Cursor, GitHub\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40067,
+   "title": "Computer, please - SSH 키 하나로 쓰는 개인용 리눅스 컴퓨터",
+   "url": "https://news.hada.io/topic?id=40067",
+   "publishedAt": "2026-12-31T18:31:33+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Computer, please는 SSH 키만 있으면 별도 가입 없이 ssh ssh.computerplease.dev 한 줄로 접속할 수 있는 리눅스 컴퓨터\n- 사용자명 대신 SSH 키 지문으로 컴퓨터를 구분 해 같은 키로 다시 접속하면 이전 파일이 그대로 남음\n- Cloudflare Durable Object 안에서 WebAssembly로 컴파일한 리눅스를 실행하고 SQLite에 디스크를 저장함\n- Alpine Linux와 Bash를 제공하며 가상 머신에서 인터넷에 접속할 수 있음\n- API 키 없이 코딩 에이전트 를 쓸 수 있으며, 컴퓨터 한 대당 시간당 30회, 하루 150회까지 프롬프트를 보낼 수 있음\n SSH 키가 곧 계\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40068,
+   "title": "WhatsApp의 메타데이터 수집이 종단간 암호화의 취지를 훼손한다",
+   "url": "https://news.hada.io/topic?id=40068",
+   "publishedAt": "2026-12-31T19:32:29+09:00",
+   "author": "neo",
+   "originalUrl": "https://blog.whatsapp.com/introducing-advanced-chat-privacy",
+   "content": "- Mac용 WhatsApp은 대화방별로 198개 항목 을 기록할 수 있어 메시지 내용을 읽지 않고도 두 사람의 관계 변화를 파악할 수 있음\n- 상대방의 프로필을 몇 번 열어봤는지, 두 사람 중 누가 채팅 개인정보 보호 강화 기능 을 켰는지도 기록 가능\n- 분석 보고서 7종에 같은 월별 대화방 ID 를 쓸 수 있어 전화를 거절한 횟수와 상대방 차단 여부를 연결할 수 있음\n- 종단간 암호화 자체가 깨진 흔적은 없으며, WhatsApp이 서버에서 이들 보고서를 실제로 결합하는지는 확인되지 않음\n- 기자가 받은 제보 50건 중 한 건만 두 시간 통화로 이어졌다면, 대화\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40069,
+   "title": "Show GN: cargo-msrv-floor - 컴파일 없이 Rust 프로젝트의 MSRV 하한과 그 원인 찾기",
+   "url": "https://news.hada.io/topic?id=40069",
+   "publishedAt": "2026-12-31T19:47:19+09:00",
+   "author": "imagination12357",
+   "originalUrl": null,
+   "content": "cargo-msrv-floor는 Rust 프로젝트의 MSRV 하한을 정적 분석으로 찾는 도구입니다.\n 설치\n cargo install cargo-msrv-floor \n 실행\n cargo msrv-floor \n 예시 결과\n $ cargo msrv-floor floor: >= 1.80 (table: Rust 1.101.0) 1.80 std::sync::LazyLock src/lib.rs:1 (+2) 1.65 let-else src/lib.rs:6 1.56 edition 2021 Cargo.toml 실제 사례로는, MSRV로 1.57이 적혀 있는 axum-core 0.4.5가 실제로는 1.65 이상이 필요하다는 것을 찾아냈습니다. (다만 0.5.0부터는 고쳐졌습니다.)\n 최신 Rust로만 개발하면 rust-version 에 적은 값이 틀려도 알\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40071,
+   "title": "Claude Desktop이 개인 대화 제목을 외부 사기 탐지 업체에 전송한 기록 발견",
+   "url": "https://news.hada.io/topic?id=40071",
+   "publishedAt": "2026-12-31T20:31:31+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 한 macOS 사용자가 Claude Desktop의 로컬 캐시에서 개인 대화 제목이 외부 사기 탐지 업체 Sift Science로 전송된 기록 을 발견하고 원본 파일을 공개\n- 건강 관련 질문이 드러나는 대화 제목과 Claude 계정 UUID, 대화 URL, 기기 및 브라우저 지문 약 75개 항목이 하나의 요청에 포함됐으며, 메시지 본문은 없었음\n- 대화 제목은 HTTPS 요청의 URL 매개변수에 별도 암호화 없이 포함돼 수신 업체가 내용을 읽을 수 있는 형태였음\n- Sift 스크립트는 DNS의 CNAME을 이용해 Anthropic 자체 하위 도메인인 s-cdn.anthropic.com 을 통해 로드됨\n- Ant\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40072,
+   "title": "Show GN: Wishway - 새해에 전하는 마음을 하나의 그래프로 연결하는 서비스",
+   "url": "https://news.hada.io/topic?id=40072",
+   "publishedAt": "2026-12-31T21:00:41+09:00",
+   "author": "ilez0",
+   "originalUrl": null,
+   "content": "안녕하세요. 연말을 맞아 Wishway라는 작은 프로젝트를 만들었습니다.\n 한 해를 돌아보며 나를 버틸 수 있게 해준 사람에게도, 그 사람을 버틸 수 있게 해준 누군가가 있었을 거라는 생각이 들었습니다.\n 그렇게 서로에게 감사한 마음과 잘되기를 바라는 마음을 이어가다 보면 전 세계 사람들을 하나로 연결할 수도 있지 않을까 궁금했습니다.\n 사용 방법은 간단합니다.\n- 2027년에 가장 잘됐으면 하는 사람\n- 10년 뒤에도 지금처럼 지내고 싶은 사람\n- 올해 사실 조금은 좋아했던 사람\n 등등의 27가지 문구 중 하나를 선택해 떠오르는 사람에게 링\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40073,
+   "title": "스리랑카 학원에서 수백 명이 영국을 겨냥한 AI 혐오 영상 제작을 배운다",
+   "url": "https://news.hada.io/topic?id=40073",
+   "publishedAt": "2026-12-31T21:33:38+09:00",
+   "author": "neo",
+   "originalUrl": "https://www.thetimes.com/uk/technology-uk/article/sri-lanka-academy-britain-ai-hate-machine-0zhhzwxd9",
+   "content": "- The Times의 취재 에 따르면 스리랑카의 한 인플루언서가 영국 Facebook 이용자를 겨냥해 인종차별적 AI 영상으로 돈 버는 법 을 가르치고 있음\n- 취재진이 참관한 온라인 강의 한 번에 약 300명이 1인당 17파운드 를 내고 참여함\n- Meta가 AI 생성물에도 이용자 반응에 따라 보상금을 지급하면서, 수강생들은 조회당 수익이 높은 영국과 미국, 캐나다 이용자를 공략하는 법을 배움\n- 한 수강생은 영국 현지에서 운영하는 페이지처럼 보이도록 아무 관련 없는 런던 자동차 정비소의 주소와 전화번호를 도용함\n- Meta가 관련 페이지를 삭제했다고 밝힌\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40074,
+   "title": "Show GN: sori-mp3 – 순수 Rust로 만든 MP3 인코더/디코더, 브라우저에서 바로 써 보기",
+   "url": "https://news.hada.io/topic?id=40074",
+   "publishedAt": "2026-12-31T22:08:11+09:00",
+   "author": "p14jeffwest",
+   "originalUrl": null,
+   "content": "안녕하세요. C 라이브러리(LAME 등)에 대한 FFI 바인딩 없이, 순수 Rust로 구현한 MP3 인코더와 디코더 sori-mp3 를 공개합니다.\n 개발 배경\n Rust 생태계에서는 MP3를 다룰 때, 특히 인코딩은 여전히 C 기반의 LAME이나 FFmpeg를 FFI로 감싸서 쓰는 경우가 많습니다. 그러다 보니 크로스 컴파일의 번거로움, 메모리 안전성 이슈, WebAssembly(WASM)나 임베디드 환경으로의 확장에서 제약이 생깁니다.\n \"메모리 안전하면서도 외부 의존성이 없는 순수 Rust 코덱으로, 실제로 LAME 수준의 음질을 낼 수 있을까?\"라는 질문에서 시작해 심리음향\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40075,
+   "title": "Show GN: 사이트 색인 설정을 크롤러 순서대로 확인하는 파이썬 스크립트를 만들었습니다",
+   "url": "https://news.hada.io/topic?id=40075",
+   "publishedAt": "2026-12-31T22:16:06+09:00",
+   "author": "ktw2378",
+   "originalUrl": null,
+   "content": "제작했던 사이트 두 곳에서 사이트맵 수정일이 전부 오늘 날짜로 찍혀있고 canonical도 빠져있더라고요. 매번 손으로 보던 걸 seo-index-check로 옮겼는데 원래 전자책 부록으로 만들다가 따로 올렸습니다. 파이썬 3.9 이상이면 따로 설치할건 없어요!\n python3 seo-index-check/scripts/check_site.py https://example.com\n 결과는 높음, 중간, 낮음, 참고로 나눴는데 공개 사이트 세 곳에 돌려보면서 기준을 잡았습니다. noindex가 걸렸거나 사이트맵에 있는데 안 열리는 페이지는 높음으로 뜹니다. robots.txt가 사이트 전체를 막고 있을 때도 마찬가지고요. 파일이 아예 없는 건 크롤링이 막히지는 않고 사이트맵 주소를 알릴 곳이 없을 뿐이라 중간으로 뒀습니다..!\n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40076,
+   "title": "Tell HN: 새해 복 많이 받으세요",
+   "url": "https://news.hada.io/topic?id=40076",
+   "publishedAt": "2026-12-31T22:33:33+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- from sympy import nextprime 으로 함수를 불러와 print(nextprime(2017)) 로 2017 다음 소수 를 출력함",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40077,
+   "title": "tgk - 터미널과 코딩 에이전트에 대화형 그래픽을 띄우는 도구",
+   "url": "https://news.hada.io/topic?id=40077",
+   "publishedAt": "2026-12-31T22:36:33+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- Terminal Graphics Kit(tgk)는 로컬이나 SSH 연결을 통해 터미널로 픽셀을 직접 전송 해 셸에서 차트를 탐색하고 웹사이트와 WebGL 앱을 조작할 수 있는 오픈소스 도구\n- tg CLI, Claude Code 플러그인, Rust 라이브러리로 무료 제공\n- Claude Code 플러그인으로 대화 안에 차트와 웹 페이지를 표시 하고 새 데이터가 들어올 때마다 기존 차트를 실시간으로 갱신할 수 있음\n- Rust 라이브러리로 터미널이 직접 그리는 텍스트와 실시간 그래픽을 결합 해 글자 뒤나 위, 옆에 그래픽을 배치할 수 있음\n- 터미널에 맞춰 프레임 전송 속도를 조절하고 변\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
- "updatedAt": "2026-12-31T15:05:04+09:00",
+ "updatedAt": "2026-12-31T23:24:10+09:00",
  "counts": {
-  "items": 32,
-  "candidates": 32,
-  "aiGuess": 18
+  "items": 47,
+  "candidates": 47,
+  "aiGuess": 25
  },
  "status": "ok"
 }
