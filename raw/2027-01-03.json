@@ -11,6 +11,15 @@
    "rssOldest": "2027-01-01T17:33:35+09:00",
    "rssNewest": "2027-01-02T03:26:36+09:00",
    "htmlOk": null
+  },
+  {
+   "at": "2027-01-02T04:45:18+09:00",
+   "rssUpdated": "2027-01-02T04:42:13+09:00",
+   "entries": 3,
+   "added": 3,
+   "rssOldest": "2027-01-01T20:56:36+09:00",
+   "rssNewest": "2027-01-02T04:42:13+09:00",
+   "htmlOk": null
   }
  ],
  "items": [
@@ -25,6 +34,42 @@
    "via": "rss",
    "aiGuess": true,
    "alreadyPublished": false
+  },
+  {
+   "id": 40153,
+   "title": "마이크로소프트, 3D 생성과 부분 편집을 통합한 TRELLIS.3 공개",
+   "url": "https://news.hada.io/topic?id=40153",
+   "publishedAt": "2027-01-02T04:36:13+09:00",
+   "author": "neo",
+   "originalUrl": "https://microsoft.github.io/TRELLIS.3/#workflows",
+   "content": "- 마이크로소프트가 공개한 TRELLIS.3로 컵 전체를 만들거나 몸통은 그대로 두고 손잡이만 다시 만들 수 있음\n- 3D 공간에서 생성할 영역과 입력 조건을 바꾸면 같은 모델 가중치 로 표면을 정교하게 다듬거나 부품을 따로 만들고 장면을 확장할 수 있음\n- 기존 형상과 새로 생성한 형상을 같은 표면 변위장으로 표현해 이전 작업의 결과를 다음 작업에서 직접 읽을 수 있음\n- 모델 학습과 작업 흐름 설계를 분리 해 제작자나 에이전트가 추론 단계에서 매번 결과를 확인하고 다음 작업 영역과 참고 자료를 선택함\n- 공식 시연 에서는 에이전트가 시장\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40154,
+   "title": "소프트웨어의 병목이 공급이 아니라 수요에 있다면?",
+   "url": "https://news.hada.io/topic?id=40154",
+   "publishedAt": "2027-01-02T04:39:13+09:00",
+   "author": "neo",
+   "originalUrl": "https://futigo.io/insights/app-downloads-vs-new-apps",
+   "content": "- 앱 스토어 데이터 를 보면 새 앱이 출시되는 속도는 빨라지는데 앱 다운로드와 사용량은 거의 늘지 않음 \n- 수십 년간 소프트웨어 개발의 병목은 공급에 있다고 봤음. 개발 비용을 낮추고 속도를 높이면 그동안 충족하지 못한 수요가 늘어난 공급을 모두 흡수하리라는 가정이었음\n- 하지만 소프트웨어로 가치를 창출하는 데 걸림돌은 처음부터 수요의 한계 였을 수 있음\n- 사용자 수도, 각 사용자가 앱에 쏟을 수 있는 관심도 한정돼 있어 모든 앱이 사용자의 관심을 두고 경쟁함\n- 수요가 없다면 코드를 더 빨리 생성해도 소용없고, 아무리 강력한 \n…",
+   "via": "rss",
+   "aiGuess": false,
+   "alreadyPublished": false
+  },
+  {
+   "id": 40155,
+   "title": "조명 제어를 넘어선 Home Assistant 자동화 레시피를 오픈소스로 공개",
+   "url": "https://news.hada.io/topic?id=40155",
+   "publishedAt": "2027-01-02T04:42:13+09:00",
+   "author": "neo",
+   "originalUrl": null,
+   "content": "- 집에서 Home Assistant로 직접 구현해 쓰는 자동화 레시피 24가지를 오픈소스로 공개 함\n- 충전 완료를 감지하는 충전기, 태양의 움직임을 따라 조절되는 블라인드, 잠들면 꺼지는 음악 등이 포함됨\n- 각 레시피에는 AI 어시스턴트에 복사해 넣을 수 있는 설정 지침 이 있어 자기 집에 맞게 구현하는 데 도움을 받을 수 있음\n- 여러 제조사의 기기를 연동할 수 있고, 로컬에서 작동하는 기기 를 선택하면 제조사가 지원을 중단해도 계속 쓸 수 있음\n- 24개 레시피를 어드벤트 캘린더처럼 구성해 1월부터 11월까지는 방문일마다 4개씩, 12월에는 24일\n…",
+   "via": "rss",
+   "aiGuess": true,
+   "alreadyPublished": false
   }
  ],
  "gaps": [
@@ -35,11 +80,11 @@
    ]
   }
  ],
- "updatedAt": "2027-01-02T03:58:04+09:00",
+ "updatedAt": "2027-01-02T04:45:18+09:00",
  "counts": {
-  "items": 1,
-  "candidates": 1,
-  "aiGuess": 1
+  "items": 4,
+  "candidates": 4,
+  "aiGuess": 3
  },
  "status": "ok"
 }
